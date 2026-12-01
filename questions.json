@@ -1077,6 +1077,545 @@
      "source": "https://en.wikipedia.org/wiki/Continuous_casting"
     }
    ]
+  },
+  {
+   "date": "2026-12-05",
+   "questions": [
+    {
+     "id": 85,
+     "question": "Tempering is done after quench-hardening steel mainly to?",
+     "option_1": "Melt out the impurities",
+     "option_2": "Reduce the brittleness",
+     "option_3": "Add carbon",
+     "option_4": "Remove all hardness",
+     "correct_answer": 2,
+     "category": "Heat treatment in practice",
+     "note": "Tempering reheats hardened steel below the eutectoid temperature to trade a little hardness for much less brittleness.",
+     "source": "https://en.wikipedia.org/wiki/Tempering_(metallurgy)"
+    },
+    {
+     "id": 86,
+     "question": "Quenching hot steel in oil instead of water cools it?",
+     "option_1": "More slowly",
+     "option_2": "More quickly",
+     "option_3": "At exactly the same rate",
+     "option_4": "Only at the surface",
+     "correct_answer": 1,
+     "category": "Heat treatment in practice",
+     "note": "Water pulls heat out faster than oil, so oil quenches are milder and kinder to crack-prone steels.",
+     "source": "https://en.wikipedia.org/wiki/Quenching"
+    },
+    {
+     "id": 87,
+     "question": "Normalizing cools hot steel in?",
+     "option_1": "A sealed furnace",
+     "option_2": "A water spray",
+     "option_3": "Undisturbed air",
+     "option_4": "An oil bath",
+     "correct_answer": 3,
+     "category": "Heat treatment in practice",
+     "note": "Air cooling is faster than furnace cooling, so normalized steel ends up a little stronger than annealed steel.",
+     "source": "https://en.wikipedia.org/wiki/Heat_treating"
+    },
+    {
+     "id": 88,
+     "question": "The Jominy end-quench test is used to compare steels'?",
+     "option_1": "Corrosion resistance",
+     "option_2": "Melting points",
+     "option_3": "Electrical conductivity",
+     "option_4": "Hardenability",
+     "correct_answer": 4,
+     "category": "Heat treatment in practice",
+     "note": "One end of a standard bar is quenched and hardness is measured along its length to show how deeply the steel hardens.",
+     "source": "https://en.wikipedia.org/wiki/Hardenability"
+    },
+    {
+     "id": 89,
+     "question": "Induction hardening heats the steel's surface using?",
+     "option_1": "Open gas flames",
+     "option_2": "A high-frequency electromagnetic field",
+     "option_3": "A laser beam",
+     "option_4": "A salt bath",
+     "correct_answer": 2,
+     "category": "Heat treatment in practice",
+     "note": "An induction coil carrying alternating current heats only the surface layer, which is then quenched.",
+     "source": "https://en.wikipedia.org/wiki/Induction_hardening"
+    },
+    {
+     "id": 90,
+     "question": "Stress-relief annealing is used to remove unwanted?",
+     "option_1": "Internal residual stresses",
+     "option_2": "Surface rust",
+     "option_3": "Excess carbon from the melt",
+     "option_4": "Grain boundaries",
+     "correct_answer": 1,
+     "category": "Heat treatment in practice",
+     "note": "A moderate reheat lets locked-in stresses relax without changing the steel's structure much.",
+     "source": "https://en.wikipedia.org/wiki/Residual_stress"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "questions": [
+    {
+     "id": 91,
+     "question": "Over 60% of all metal castings are made in molds of?",
+     "option_1": "Plaster",
+     "option_2": "Sand",
+     "option_3": "Rubber",
+     "option_4": "Glass",
+     "correct_answer": 2,
+     "category": "Casting and solidification",
+     "note": "Sand molds are cheap and tolerate high temperatures; in 2003, over 60% of all metal castings were made by sand casting.",
+     "source": "https://en.wikipedia.org/wiki/Sand_casting"
+    },
+    {
+     "id": 92,
+     "question": "Investment casting is also known as?",
+     "option_1": "Lost-wax casting",
+     "option_2": "Permanent-mold casting",
+     "option_3": "Slush casting",
+     "option_4": "Spin casting",
+     "correct_answer": 1,
+     "category": "Casting and solidification",
+     "note": "A wax pattern is coated in ceramic, melted out, and replaced with metal, giving fine detail.",
+     "source": "https://en.wikipedia.org/wiki/Investment_casting"
+    },
+    {
+     "id": 93,
+     "question": "A riser in a casting mold supplies extra molten metal to compensate for?",
+     "option_1": "Gas bubbles rising from the melt",
+     "option_2": "Misaligned mold halves",
+     "option_3": "Slow pouring speed",
+     "option_4": "Shrinkage as the casting solidifies",
+     "correct_answer": 4,
+     "category": "Casting and solidification",
+     "note": "The riser stays molten longest and feeds the casting as it contracts, preventing shrinkage voids.",
+     "source": "https://en.wikipedia.org/wiki/Riser_(casting)"
+    },
+    {
+     "id": 94,
+     "question": "Die casting fills the mold by forcing molten metal in under?",
+     "option_1": "Gravity",
+     "option_2": "Vacuum alone",
+     "option_3": "High pressure",
+     "option_4": "Hand ladling",
+     "correct_answer": 3,
+     "category": "Casting and solidification",
+     "note": "Reusable steel dies and high pressure make die casting fast and precise for zinc, aluminium and magnesium parts.",
+     "source": "https://en.wikipedia.org/wiki/Die_casting"
+    },
+    {
+     "id": 95,
+     "question": "In a solidifying alloy, crystals often grow in a tree-like branching form called?",
+     "option_1": "Dendrites",
+     "option_2": "Platelets",
+     "option_3": "Whiskers",
+     "option_4": "Spherulites",
+     "correct_answer": 1,
+     "category": "Casting and solidification",
+     "note": "Dendrite arms grow outward from many nuclei and lock together as the casting freezes.",
+     "source": "https://en.wikipedia.org/wiki/Dendrite_(crystal)"
+    },
+    {
+     "id": 96,
+     "question": "Grey cast iron is named for the grey colour of its?",
+     "option_1": "Molten, glowing state",
+     "option_2": "Raw ore",
+     "option_3": "Cast surface",
+     "option_4": "Fracture surface",
+     "correct_answer": 4,
+     "category": "Casting and solidification",
+     "note": "Its graphite flakes give a broken grey cast iron surface its characteristic grey look.",
+     "source": "https://en.wikipedia.org/wiki/Gray_iron"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "questions": [
+    {
+     "id": 97,
+     "question": "In MIG welding, the filler metal comes from?",
+     "option_1": "A fixed, non-consumable tungsten rod",
+     "option_2": "Loose metal pellets",
+     "option_3": "A continuously fed wire electrode",
+     "option_4": "The earth clamp",
+     "correct_answer": 3,
+     "category": "Welding and joining",
+     "note": "The wire melts into the joint as it feeds, while shielding gas keeps the arc and pool clean.",
+     "source": "https://en.wikipedia.org/wiki/Gas_metal_arc_welding"
+    },
+    {
+     "id": 98,
+     "question": "In brazing, the molten filler metal is drawn into the thin gap between the parts by?",
+     "option_1": "High pressure",
+     "option_2": "Capillary action",
+     "option_3": "Strong magnets",
+     "option_4": "Vacuum suction",
+     "correct_answer": 2,
+     "category": "Welding and joining",
+     "note": "Brazed joints are held to a few hundredths of a millimetre so capillary action pulls the filler through the whole gap.",
+     "source": "https://en.wikipedia.org/wiki/Brazing"
+    },
+    {
+     "id": 99,
+     "question": "Friction stir welding joins metals?",
+     "option_1": "By vaporising their edges",
+     "option_2": "Only by melting their surfaces",
+     "option_3": "With molten filler wire",
+     "option_4": "In the solid state, without melting",
+     "correct_answer": 4,
+     "category": "Welding and joining",
+     "note": "A spinning tool stirs the joint line hot and soft, so the metals forge together below their melting point.",
+     "source": "https://en.wikipedia.org/wiki/Friction_stir_welding"
+    },
+    {
+     "id": 100,
+     "question": "The band of base metal next to a weld, altered by the welding heat, is called the?",
+     "option_1": "Heat-affected zone",
+     "option_2": "Weld pool",
+     "option_3": "The fusion bead face",
+     "option_4": "Spatter field",
+     "correct_answer": 1,
+     "category": "Welding and joining",
+     "note": "The HAZ is not melted, but its structure and properties can change enough to control the joint's strength.",
+     "source": "https://en.wikipedia.org/wiki/Heat-affected_zone"
+    },
+    {
+     "id": 101,
+     "question": "The flux coating on a stick electrode shields the molten weld metal mainly from?",
+     "option_1": "Air",
+     "option_2": "Dust",
+     "option_3": "Vibration",
+     "option_4": "Sunlight",
+     "correct_answer": 1,
+     "category": "Welding and joining",
+     "note": "The burning flux gives off shielding gas and forms a slag skin that keeps oxygen and nitrogen out of the pool.",
+     "source": "https://en.wikipedia.org/wiki/Shielded_metal_arc_welding"
+    },
+    {
+     "id": 102,
+     "question": "Resistance spot welding, common on car bodies, heats the joint by?",
+     "option_1": "An open oxy-acetylene flame on the joint",
+     "option_2": "Spinning friction pins",
+     "option_3": "A large current through the sheets",
+     "option_4": "Focused infrared lamps",
+     "correct_answer": 3,
+     "category": "Welding and joining",
+     "note": "Copper electrodes clamp the sheets and a heavy current makes a small molten nugget at the interface.",
+     "source": "https://en.wikipedia.org/wiki/Spot_welding"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "questions": [
+    {
+     "id": 103,
+     "question": "In a polycrystalline metal, each small crystal of uniform orientation is called a?",
+     "option_1": "Phase",
+     "option_2": "Dendrite",
+     "option_3": "Dislocation",
+     "option_4": "Grain",
+     "correct_answer": 4,
+     "category": "Atoms, grains and defects",
+     "note": "Most metals are made of countless tiny grains packed together, each with its own crystal orientation.",
+     "source": "https://en.wikipedia.org/wiki/Crystallite"
+    },
+    {
+     "id": 104,
+     "question": "The line defects that let metals deform plastically as they move through the crystal are?",
+     "option_1": "Point vacancies",
+     "option_2": "Dislocations",
+     "option_3": "Grains",
+     "option_4": "Domains",
+     "correct_answer": 2,
+     "category": "Atoms, grains and defects",
+     "note": "Metals bend instead of shattering because dislocations glide through their crystals under stress.",
+     "source": "https://en.wikipedia.org/wiki/Dislocation"
+    },
+    {
+     "id": 105,
+     "question": "By the Hall-Petch relationship, making a metal's grains finer makes the metal?",
+     "option_1": "Stronger",
+     "option_2": "Softer",
+     "option_3": "Heavier",
+     "option_4": "More noble",
+     "correct_answer": 1,
+     "category": "Atoms, grains and defects",
+     "note": "Grain boundaries block dislocation motion, so more boundary area means a stronger metal.",
+     "source": "https://en.wikipedia.org/wiki/Grain_boundary_strengthening"
+    },
+    {
+     "id": 106,
+     "question": "In steel, small carbon atoms sit between the iron atoms, at sites called?",
+     "option_1": "Slip planes",
+     "option_2": "Interstitial sites",
+     "option_3": "Twin boundaries",
+     "option_4": "Stacking faults",
+     "correct_answer": 2,
+     "category": "Atoms, grains and defects",
+     "note": "Carbon is small enough to squeeze into the gaps of the iron lattice, distorting it and hardening the steel.",
+     "source": "https://en.wikipedia.org/wiki/Interstitial_defect"
+    },
+    {
+     "id": 107,
+     "question": "A vacancy defect in a crystal is simply?",
+     "option_1": "A trapped gas bubble",
+     "option_2": "A folded grain boundary",
+     "option_3": "A cracked surface layer",
+     "option_4": "A missing lattice atom",
+     "correct_answer": 4,
+     "category": "Atoms, grains and defects",
+     "note": "Vacancies are how atoms shuffle through solids, so they make diffusion possible.",
+     "source": "https://en.wikipedia.org/wiki/Vacancy_defect"
+    },
+    {
+     "id": 108,
+     "question": "Slip in a crystal happens most easily along planes that are?",
+     "option_1": "Randomly oriented to the stress",
+     "option_2": "Nearly empty of atoms",
+     "option_3": "Densely packed with atoms",
+     "option_4": "Coated with oxide",
+     "correct_answer": 3,
+     "category": "Atoms, grains and defects",
+     "note": "Close-packed planes and directions offer the easiest path for dislocations to glide.",
+     "source": "https://en.wikipedia.org/wiki/Slip_(materials_science)"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "questions": [
+    {
+     "id": 109,
+     "question": "The green patina on old copper roofs is mostly?",
+     "option_1": "Moss growing on the roof",
+     "option_2": "Copper carbonate compounds",
+     "option_3": "Iron oxide washed from nearby",
+     "option_4": "Faded green paint",
+     "correct_answer": 2,
+     "category": "Everyday metals around us",
+     "note": "Decades of weathering turn copper's surface into green basic copper carbonate, like the Statue of Liberty's skin.",
+     "source": "https://en.wikipedia.org/wiki/Patina"
+    },
+    {
+     "id": 110,
+     "question": "In a lead-acid battery, the electrolyte between the lead-based electrodes is?",
+     "option_1": "Sulfuric acid",
+     "option_2": "Salt water",
+     "option_3": "Hydrochloric acid",
+     "option_4": "Distilled water",
+     "correct_answer": 1,
+     "category": "Everyday metals around us",
+     "note": "The reactions between lead, lead dioxide and sulfuric acid provide a reliable source of voltage.",
+     "source": "https://en.wikipedia.org/wiki/Lead"
+    },
+    {
+     "id": 111,
+     "question": "Zamak die-casting alloys are based on which metal?",
+     "option_1": "Aluminium",
+     "option_2": "Tin",
+     "option_3": "Zinc",
+     "option_4": "Magnesium",
+     "correct_answer": 3,
+     "category": "Everyday metals around us",
+     "note": "Zamak (zinc with aluminium, magnesium and copper) casts easily into parts like zippers, handles and carburettors.",
+     "source": "https://en.wikipedia.org/wiki/Zamak"
+    },
+    {
+     "id": 112,
+     "question": "Sterling silver is what fraction pure silver?",
+     "option_1": "75%",
+     "option_2": "50%",
+     "option_3": "100%",
+     "option_4": "92.5%",
+     "correct_answer": 4,
+     "category": "Everyday metals around us",
+     "note": "The rest is usually copper, added to harden the otherwise too-soft pure metal.",
+     "source": "https://en.wikipedia.org/wiki/Sterling_silver"
+    },
+    {
+     "id": 113,
+     "question": "Pure gold is rated as how many karats?",
+     "option_1": "18",
+     "option_2": "24",
+     "option_3": "14",
+     "option_4": "9",
+     "correct_answer": 2,
+     "category": "Everyday metals around us",
+     "note": "Karat counts twenty-fourths of gold, so 18-karat jewellery is 75% gold.",
+     "source": "https://en.wikipedia.org/wiki/Fineness"
+    },
+    {
+     "id": 114,
+     "question": "Aluminium bronze is copper alloyed mainly with?",
+     "option_1": "Manganese",
+     "option_2": "Nickel",
+     "option_3": "Zinc",
+     "option_4": "Aluminium",
+     "correct_answer": 4,
+     "category": "Everyday metals around us",
+     "note": "Despite the name it is a copper alloy, valued for strength and corrosion resistance in marine parts.",
+     "source": "https://en.wikipedia.org/wiki/Aluminium_bronze"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "questions": [
+    {
+     "id": 115,
+     "question": "Metal additive manufacturing builds parts?",
+     "option_1": "Layer by layer",
+     "option_2": "From single castings",
+     "option_3": "By carving solid blocks",
+     "option_4": "Inside giant presses",
+     "correct_answer": 1,
+     "category": "Advanced processing",
+     "note": "Each thin layer of powder is fused on top of the last, so shapes impossible to cast or machine can be printed.",
+     "source": "https://en.wikipedia.org/wiki/3D_printing"
+    },
+    {
+     "id": 116,
+     "question": "In selective laser melting, the metal powder is fused by a?",
+     "option_1": "Hot gas jet",
+     "option_2": "Rolling mill",
+     "option_3": "Laser beam",
+     "option_4": "Induction coil",
+     "correct_answer": 3,
+     "category": "Advanced processing",
+     "note": "A laser scans each powder layer and melts only where the part's cross-section lies.",
+     "source": "https://en.wikipedia.org/wiki/Selective_laser_melting"
+    },
+    {
+     "id": 117,
+     "question": "Single-crystal turbine blades are grown to eliminate?",
+     "option_1": "All dislocations",
+     "option_2": "Grain boundaries",
+     "option_3": "Surface oxidation",
+     "option_4": "Cooling channels",
+     "correct_answer": 2,
+     "category": "Advanced processing",
+     "note": "Without grain boundaries, the blade resists creep at temperatures that would creep ordinary cast blades.",
+     "source": "https://en.wikipedia.org/wiki/Single_crystal"
+    },
+    {
+     "id": 118,
+     "question": "Metallic glasses keep an amorphous, non-crystalline structure because the melt is cooled?",
+     "option_1": "Very slowly",
+     "option_2": "Under high pressure",
+     "option_3": "In a vacuum",
+     "option_4": "Extremely fast",
+     "correct_answer": 4,
+     "category": "Advanced processing",
+     "note": "Cool too fast for atoms to order themselves and the liquid's jumbled structure freezes in place.",
+     "source": "https://en.wikipedia.org/wiki/Amorphous_metal"
+    },
+    {
+     "id": 119,
+     "question": "Hot isostatic pressing squeezes parts evenly from all sides using?",
+     "option_1": "High-pressure inert gas at high temperature",
+     "option_2": "Water jets at room temperature",
+     "option_3": "Steam in an open tank",
+     "option_4": "Mechanical hammers",
+     "correct_answer": 1,
+     "category": "Advanced processing",
+     "note": "HIP closes internal pores in castings and powder parts, raising their fatigue life.",
+     "source": "https://en.wikipedia.org/wiki/Hot_isostatic_pressing"
+    },
+    {
+     "id": 120,
+     "question": "Metal injection moulding shapes fine metal powder by first mixing it with?",
+     "option_1": "Molten lead",
+     "option_2": "Ceramic slurry",
+     "option_3": "Polymer binder",
+     "option_4": "Water glass",
+     "correct_answer": 3,
+     "category": "Advanced processing",
+     "note": "The feedstock moulds like plastic; the binder is then removed and the metal skeleton is sintered solid.",
+     "source": "https://en.wikipedia.org/wiki/Metal_injection_molding"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "questions": [
+    {
+     "id": 121,
+     "question": "Recycling aluminium saves about how much of the energy needed to make new metal?",
+     "option_1": "About 20%",
+     "option_2": "About 50%",
+     "option_3": "About 95%",
+     "option_4": "About 5%",
+     "correct_answer": 3,
+     "category": "Recycling and the energy transition",
+     "note": "Remelting skips electrolysis entirely, which is why aluminium cans are so valuable to recycle.",
+     "source": "https://en.wikipedia.org/wiki/Aluminium_recycling"
+    },
+    {
+     "id": 122,
+     "question": "The most recycled material in the world by mass is?",
+     "option_1": "Paper",
+     "option_2": "Steel",
+     "option_3": "Glass",
+     "option_4": "Concrete",
+     "correct_answer": 2,
+     "category": "Recycling and the energy transition",
+     "note": "Steel's magnetism makes it easy to recover, and more steel is recycled each year than aluminium, copper, paper, glass and plastic combined.",
+     "source": "https://en.wikipedia.org/wiki/Recycling"
+    },
+    {
+     "id": 123,
+     "question": "Copper can be recycled over and over because recycling does not?",
+     "option_1": "Degrade its properties",
+     "option_2": "Save much energy overall",
+     "option_3": "Work on its alloys",
+     "option_4": "Need any sorting",
+     "correct_answer": 1,
+     "category": "Recycling and the energy transition",
+     "note": "Recycled copper performs like newly mined copper, unlike many materials that downcycle.",
+     "source": "https://en.wikipedia.org/wiki/Copper"
+    },
+    {
+     "id": 124,
+     "question": "Urban mining means recovering metals from?",
+     "option_1": "City park soil",
+     "option_2": "Abandoned skyscrapers",
+     "option_3": "Old subway tunnels",
+     "option_4": "Discarded products like electronics",
+     "correct_answer": 4,
+     "category": "Recycling and the energy transition",
+     "note": "A tonne of old phones can hold far more gold than a tonne of ore from a real mine.",
+     "source": "https://en.wikipedia.org/wiki/Urban_mining"
+    },
+    {
+     "id": 125,
+     "question": "Zirconium alloys clad nuclear fuel rods mainly because zirconium?",
+     "option_1": "Is cheaper than stainless steel",
+     "option_2": "Glows in the dark",
+     "option_3": "Absorbs very few neutrons",
+     "option_4": "Never heats up",
+     "correct_answer": 3,
+     "category": "Recycling and the energy transition",
+     "note": "Low neutron absorption lets the chain reaction run while the alloy keeps the fuel sealed in.",
+     "source": "https://en.wikipedia.org/wiki/Zirconium_alloy"
+    },
+    {
+     "id": 126,
+     "question": "The strongest common permanent magnets are made of neodymium, iron and?",
+     "option_1": "Cobalt",
+     "option_2": "Boron",
+     "option_3": "Carbon",
+     "option_4": "Nickel",
+     "correct_answer": 2,
+     "category": "Recycling and the energy transition",
+     "note": "Nd2Fe14B magnets power everything from headphones to wind-turbine generators.",
+     "source": "https://en.wikipedia.org/wiki/Neodymium_magnet"
+    }
+   ]
   }
  ]
 }
