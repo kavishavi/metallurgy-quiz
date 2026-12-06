@@ -98,6 +98,31 @@
     <p>Daily Metallurgy Quiz: six multiple-choice questions a day about artificial intelligence. This quiz needs JavaScript to run.</p>
   </noscript>
 <a href="https://kavishavi.github.io/quizzes/" style="position:fixed;top:12px;right:12px;z-index:9999;background:#ffffff;color:#1a1a2e;border:1px solid #e2e8f0;border-radius:999px;padding:7px 14px;font:600 13px -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;text-decoration:none;box-shadow:0 2px 8px rgba(15,23,42,.12)">All quizzes</a>
+<!-- how-to-play -->
+<style>
+#kvHelpBtn{position:fixed;top:12px;left:12px;z-index:9999;background:#fff;color:#1a1a2e;border:1px solid #e2e8f0;border-radius:999px;padding:7px 14px;font:600 13px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+#kvHelpOv{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:100000;display:none;align-items:flex-start;justify-content:center;overflow-y:auto;padding:56px 12px 16px;box-sizing:border-box;-webkit-overflow-scrolling:touch}
+#kvHelpCard{background:#fff;color:#1a1a2e;border-radius:12px;max-width:420px;width:100%;padding:18px 18px 16px;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;position:relative;box-sizing:border-box}
+#kvHelpCard h2{margin:0 36px 10px 0;font-size:20px}
+#kvHelpCard ul{margin:0;padding-left:20px}
+#kvHelpCard li{margin:0 0 9px}
+#kvHelpX{position:absolute;top:6px;right:6px;width:40px;height:40px;border:0;background:none;font-size:22px;cursor:pointer;color:inherit}
+#kvHelpOk{display:block;margin:6px auto 0;background:#111827;color:#fff;border:0;border-radius:8px;padding:9px 22px;font:600 15px inherit;cursor:pointer}
+</style>
+<script>
+(function () {
+  var b = document.createElement('button'); b.id = 'kvHelpBtn'; b.type = 'button'; b.textContent = '? How to play';
+  var o = document.createElement('div'); o.id = 'kvHelpOv'; o.setAttribute('role', 'dialog'); o.setAttribute('aria-modal', 'true');
+  o.innerHTML = '<div id="kvHelpCard"><button id="kvHelpX" type="button" aria-label="Close">&times;</button><h2>How to play</h2><ul><li>Each day has <b>6 multiple-choice questions</b>. Pick an answer, then tap Submit. You get <b>3 tries</b> per question.</li><li>Score: <b>10</b> points if you are right first try, <b>9</b> on the second, <b>8</b> on the third, 0 if you run out. Top score is 60.</li><li><b>Learn more:</b> once a question is finished, tap its number at the top to see the explanation and a <b>View source</b> link to the page behind that answer.</li><li><b>Past days:</b> tap <b>Past days 📅</b> at the top to open a calendar. Only dates that have a quiz can be picked.</li><li>A new set of questions arrives every day at midnight, your local time. When you finish, share your result with the share button.</li></ul><button id="kvHelpOk" type="button">Close</button></div>';
+  function open() { o.style.display = 'flex'; }
+  function close() { o.style.display = 'none'; }
+  b.addEventListener('click', open);
+  o.addEventListener('click', function (e) { if (e.target === o || e.target.id === 'kvHelpX' || e.target.id === 'kvHelpOk') close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+  function add() { document.body.appendChild(b); document.body.appendChild(o); }
+  if (document.body) add(); else document.addEventListener('DOMContentLoaded', add);
+})();
+</script>
 <!-- quiz-crosslink -->
 <script>
 /* Quiet "next game" link shown on the end-of-game screen. Same file on every game.
