@@ -1,1621 +1,2160 @@
 {
- "days": [
-  {
-   "date": "2026-11-21",
-   "questions": [
+  "days": [
     {
-     "id": 1,
-     "question": "Which metal is liquid at room temperature?",
-     "option_1": "Sodium",
-     "option_2": "Lead",
-     "option_3": "Mercury",
-     "option_4": "Aluminium",
-     "correct_answer": 3,
-     "category": "Metals around us",
-     "note": "Mercury is the only metallic element that is liquid at standard conditions; gallium and caesium melt just above room temperature.",
-     "source": "https://en.wikipedia.org/wiki/Mercury_(element)"
+      "date": "2026-11-21",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Which metal is liquid at room temperature?",
+          "option_1": "Sodium",
+          "option_2": "Lead",
+          "option_3": "Mercury",
+          "option_4": "Aluminium",
+          "correct_answer": 3,
+          "category": "Metals around us",
+          "note": "Mercury is the only metallic element that is liquid at standard conditions; gallium and caesium melt just above room temperature.",
+          "source": "https://en.wikipedia.org/wiki/Mercury_(element)"
+        },
+        {
+          "id": 2,
+          "question": "Which is the most abundant metal in the Earth's crust?",
+          "option_1": "Iron",
+          "option_2": "Aluminium",
+          "option_3": "Copper",
+          "option_4": "Zinc",
+          "correct_answer": 2,
+          "category": "Metals around us",
+          "note": "Aluminium makes up about 8% of the Earth's crust, more than any other metal.",
+          "source": "https://en.wikipedia.org/wiki/Aluminium"
+        },
+        {
+          "id": 3,
+          "question": "Which metal has the highest electrical conductivity of all metals?",
+          "option_1": "Mercury",
+          "option_2": "Platinum",
+          "option_3": "Aluminium",
+          "option_4": "Silver",
+          "correct_answer": 4,
+          "category": "Metals around us",
+          "note": "Silver beats copper, which is the more common (and cheaper) conductor in wires.",
+          "source": "https://en.wikipedia.org/wiki/Silver"
+        },
+        {
+          "id": 4,
+          "question": "Bronze is traditionally an alloy of copper and which metal?",
+          "option_1": "Tin",
+          "option_2": "Zinc",
+          "option_3": "Nickel",
+          "option_4": "Lead",
+          "correct_answer": 1,
+          "category": "Metals around us",
+          "note": "Modern bronze is typically about 88% copper and 12% tin.",
+          "source": "https://en.wikipedia.org/wiki/Bronze"
+        },
+        {
+          "id": 5,
+          "question": "Brass is an alloy of copper and which metal?",
+          "option_1": "Copper",
+          "option_2": "Nickel",
+          "option_3": "Zinc",
+          "option_4": "Aluminium",
+          "correct_answer": 3,
+          "category": "Metals around us",
+          "note": "The copper-to-zinc ratio is varied to get different colours and properties.",
+          "source": "https://en.wikipedia.org/wiki/Brass"
+        },
+        {
+          "id": 6,
+          "question": "When zinc reacts with dilute sulfuric acid, which gas is released?",
+          "option_1": "Oxygen",
+          "option_2": "Carbon dioxide",
+          "option_3": "Chlorine",
+          "option_4": "Hydrogen",
+          "correct_answer": 4,
+          "category": "Metals around us",
+          "note": "The acid strips zinc's protective layer and the reaction releases hydrogen gas.",
+          "source": "https://en.wikipedia.org/wiki/Zinc"
+        }
+      ]
     },
     {
-     "id": 2,
-     "question": "Which is the most abundant metal in the Earth's crust?",
-     "option_1": "Iron",
-     "option_2": "Aluminium",
-     "option_3": "Copper",
-     "option_4": "Zinc",
-     "correct_answer": 2,
-     "category": "Metals around us",
-     "note": "Aluminium makes up about 8% of the Earth's crust, more than any other metal.",
-     "source": "https://en.wikipedia.org/wiki/Aluminium"
+      "date": "2026-11-22",
+      "questions": [
+        {
+          "id": 7,
+          "question": "Which mineral is the main ore of iron?",
+          "option_1": "Bauxite",
+          "option_2": "Galena",
+          "option_3": "Hematite",
+          "option_4": "Chalcopyrite",
+          "correct_answer": 3,
+          "category": "Iron and steel",
+          "note": "Hematite (Fe2O3) is the main ore of iron; bauxite is the ore of aluminium.",
+          "source": "https://en.wikipedia.org/wiki/Hematite"
+        },
+        {
+          "id": 8,
+          "question": "Cast iron typically contains how much carbon?",
+          "option_1": "More than 2%",
+          "option_2": "0.1-0.3%",
+          "option_3": "Less than 0.05%",
+          "option_4": "Exactly 0%",
+          "correct_answer": 1,
+          "category": "Iron and steel",
+          "note": "Cast iron has more than 2% carbon, which makes it hard but brittle; steel has less.",
+          "source": "https://en.wikipedia.org/wiki/Cast_iron"
+        },
+        {
+          "id": 9,
+          "question": "Stainless steels contain a minimum of about how much chromium?",
+          "option_1": "1.5%",
+          "option_2": "10.5%",
+          "option_3": "25%",
+          "option_4": "50%",
+          "correct_answer": 2,
+          "category": "Iron and steel",
+          "note": "At least about 10.5% chromium is needed to form the protective surface layer.",
+          "source": "https://en.wikipedia.org/wiki/Stainless_steel"
+        },
+        {
+          "id": 10,
+          "question": "In a blast furnace, what is the main role of coke?",
+          "option_1": "A flux that removes impurities from the melt",
+          "option_2": "A reducing agent for the iron ore",
+          "option_3": "A coolant for the furnace",
+          "option_4": "A lining material for the furnace",
+          "correct_answer": 2,
+          "category": "Iron and steel",
+          "note": "Coke (carbon) reduces the iron oxide to molten iron and also burns as fuel.",
+          "source": "https://en.wikipedia.org/wiki/Blast_furnace"
+        },
+        {
+          "id": 11,
+          "question": "In basic oxygen steelmaking, what is blown into molten pig iron to lower its carbon content?",
+          "option_1": "Compressed air",
+          "option_2": "Superheated steam",
+          "option_3": "Nitrogen",
+          "option_4": "Oxygen",
+          "correct_answer": 4,
+          "category": "Iron and steel",
+          "note": "Pure oxygen blown through the melt burns off excess carbon, turning pig iron into steel.",
+          "source": "https://en.wikipedia.org/wiki/Basic_oxygen_steelmaking"
+        },
+        {
+          "id": 12,
+          "question": "Wrought iron is best described as iron with what?",
+          "option_1": "Very low carbon content",
+          "option_2": "High carbon content",
+          "option_3": "Added chromium",
+          "option_4": "Added nickel and chromium",
+          "correct_answer": 1,
+          "category": "Iron and steel",
+          "note": "Wrought iron has less than about 0.05% carbon plus fibrous slag, making it soft and easy to forge.",
+          "source": "https://en.wikipedia.org/wiki/Wrought_iron"
+        }
+      ]
     },
     {
-     "id": 3,
-     "question": "Which metal has the highest electrical conductivity of all metals?",
-     "option_1": "Mercury",
-     "option_2": "Platinum",
-     "option_3": "Aluminium",
-     "option_4": "Silver",
-     "correct_answer": 4,
-     "category": "Metals around us",
-     "note": "Silver beats copper, which is the more common (and cheaper) conductor in wires.",
-     "source": "https://en.wikipedia.org/wiki/Silver"
+      "date": "2026-11-23",
+      "questions": [
+        {
+          "id": 13,
+          "question": "The eutectoid temperature in the iron-carbon diagram is about?",
+          "option_1": "527 °C",
+          "option_2": "727 °C",
+          "option_3": "912 °C",
+          "option_4": "1147 °C",
+          "correct_answer": 2,
+          "category": "Inside steel: phases and heat treatment",
+          "note": "At 727 °C austenite of eutectoid composition transforms into pearlite.",
+          "source": "https://en.wikipedia.org/wiki/Pearlite"
+        },
+        {
+          "id": 14,
+          "question": "Pearlite has a lamellar structure made of alternating layers of?",
+          "option_1": "Ferrite and cementite",
+          "option_2": "Austenite and martensite",
+          "option_3": "Ferrite and austenite",
+          "option_4": "Cementite and graphite",
+          "correct_answer": 1,
+          "category": "Inside steel: phases and heat treatment",
+          "note": "Pearlite is roughly 87% soft ferrite and 13% hard cementite in layers.",
+          "source": "https://en.wikipedia.org/wiki/Pearlite"
+        },
+        {
+          "id": 15,
+          "question": "The eutectoid composition of steel is about how much carbon?",
+          "option_1": "0.022%",
+          "option_2": "0.25%",
+          "option_3": "0.76%",
+          "option_4": "4.3%",
+          "correct_answer": 3,
+          "category": "Inside steel: phases and heat treatment",
+          "note": "A steel with 0.76% carbon transforms entirely into pearlite at the eutectoid temperature.",
+          "source": "https://en.wikipedia.org/wiki/Pearlite"
+        },
+        {
+          "id": 16,
+          "question": "Martensite forms in carbon steels when austenite is?",
+          "option_1": "Slowly cooled in the furnace",
+          "option_2": "Heated above 1500 °C",
+          "option_3": "Rapidly quenched",
+          "option_4": "Held at 600 °C for days",
+          "correct_answer": 3,
+          "category": "Inside steel: phases and heat treatment",
+          "note": "Quenching is so fast that carbon atoms cannot escape, trapping them in a hard, strained structure.",
+          "source": "https://en.wikipedia.org/wiki/Martensite"
+        },
+        {
+          "id": 17,
+          "question": "Austenite (gamma iron) has which crystal structure?",
+          "option_1": "Body-centered cubic",
+          "option_2": "Face-centered cubic",
+          "option_3": "Hexagonal close-packed",
+          "option_4": "Body-centered tetragonal",
+          "correct_answer": 2,
+          "category": "Inside steel: phases and heat treatment",
+          "note": "Above 912 °C iron switches from body-centered cubic to the face-centered cubic gamma form.",
+          "source": "https://en.wikipedia.org/wiki/Austenite"
+        },
+        {
+          "id": 18,
+          "question": "Annealing is a heat treatment used mainly to?",
+          "option_1": "Harden the surface",
+          "option_2": "Melt the metal completely",
+          "option_3": "Add carbon to the surface by carburizing",
+          "option_4": "Increase ductility and reduce hardness",
+          "correct_answer": 4,
+          "category": "Inside steel: phases and heat treatment",
+          "note": "Annealing softens the metal and relieves internal stresses, making it more workable.",
+          "source": "https://en.wikipedia.org/wiki/Annealing_(materials_science)"
+        }
+      ]
     },
     {
-     "id": 4,
-     "question": "Bronze is traditionally an alloy of copper and which metal?",
-     "option_1": "Tin",
-     "option_2": "Zinc",
-     "option_3": "Nickel",
-     "option_4": "Lead",
-     "correct_answer": 1,
-     "category": "Metals around us",
-     "note": "Modern bronze is typically about 88% copper and 12% tin.",
-     "source": "https://en.wikipedia.org/wiki/Bronze"
+      "date": "2026-11-24",
+      "questions": [
+        {
+          "id": 19,
+          "question": "In the Hall-Héroult process, alumina dissolved in molten cryolite is treated how to extract aluminium?",
+          "option_1": "Roasted with coke",
+          "option_2": "Electrolysed",
+          "option_3": "Distilled under vacuum",
+          "option_4": "Leached with acid",
+          "correct_answer": 2,
+          "category": "Non-ferrous metals",
+          "note": "Electric current through the molten bath deposits aluminium metal at the cathode.",
+          "source": "https://en.wikipedia.org/wiki/Hall–Héroult_process"
+        },
+        {
+          "id": 20,
+          "question": "The Bayer process produces alumina from which ore?",
+          "option_1": "Hematite",
+          "option_2": "Magnetite",
+          "option_3": "Cassiterite",
+          "option_4": "Bauxite",
+          "correct_answer": 4,
+          "category": "Non-ferrous metals",
+          "note": "Bauxite is digested in hot caustic soda, leaving alumina that feeds the Hall-Héroult cells.",
+          "source": "https://en.wikipedia.org/wiki/Bayer_process"
+        },
+        {
+          "id": 21,
+          "question": "The Kroll process is the main industrial method for producing which metal?",
+          "option_1": "Magnesium",
+          "option_2": "Zinc",
+          "option_3": "Titanium",
+          "option_4": "Nickel",
+          "correct_answer": 3,
+          "category": "Non-ferrous metals",
+          "note": "Titanium tetrachloride is reduced with magnesium to give titanium sponge.",
+          "source": "https://en.wikipedia.org/wiki/Kroll_process"
+        },
+        {
+          "id": 22,
+          "question": "Pure copper for electrical use is produced at the final stage by?",
+          "option_1": "Electrolytic refining",
+          "option_2": "Zone melting",
+          "option_3": "Vacuum distillation",
+          "option_4": "Roasting",
+          "correct_answer": 1,
+          "category": "Non-ferrous metals",
+          "note": "Electrorefining deposits copper of about 99.99% purity at the cathode.",
+          "source": "https://en.wikipedia.org/wiki/Copper_extraction"
+        },
+        {
+          "id": 23,
+          "question": "Duralumin, one of the earliest age-hardenable alloys used in aircraft, is aluminium alloyed mainly with?",
+          "option_1": "Zinc",
+          "option_2": "Magnesium",
+          "option_3": "Lithium",
+          "option_4": "Copper",
+          "correct_answer": 4,
+          "category": "Non-ferrous metals",
+          "note": "Duralumin is a classic aluminium-copper alloy that gains strength as fine precipitates form.",
+          "source": "https://en.wikipedia.org/wiki/Duralumin"
+        },
+        {
+          "id": 24,
+          "question": "Galvanization protects steel or iron from rusting by coating it with?",
+          "option_1": "Copper",
+          "option_2": "Zinc",
+          "option_3": "Chromium",
+          "option_4": "Nickel",
+          "correct_answer": 2,
+          "category": "Non-ferrous metals",
+          "note": "The zinc coating shields the steel and corrodes sacrificially in its place.",
+          "source": "https://en.wikipedia.org/wiki/Galvanization"
+        }
+      ]
     },
     {
-     "id": 5,
-     "question": "Brass is an alloy of copper and which metal?",
-     "option_1": "Copper",
-     "option_2": "Nickel",
-     "option_3": "Zinc",
-     "option_4": "Aluminium",
-     "correct_answer": 3,
-     "category": "Metals around us",
-     "note": "The copper-to-zinc ratio is varied to get different colours and properties.",
-     "source": "https://en.wikipedia.org/wiki/Brass"
+      "date": "2026-11-25",
+      "questions": [
+        {
+          "id": 25,
+          "question": "The Charpy V-notch test measures what property of a material?",
+          "option_1": "Resistance to permanent surface indentation",
+          "option_2": "Energy absorbed during fracture",
+          "option_3": "Electrical conductivity",
+          "option_4": "Density",
+          "correct_answer": 2,
+          "category": "Testing and properties",
+          "note": "A swinging pendulum breaks the notched sample; the energy it loses is the material's toughness.",
+          "source": "https://en.wikipedia.org/wiki/Charpy_impact_test"
+        },
+        {
+          "id": 26,
+          "question": "The ultimate tensile strength (UTS) is?",
+          "option_1": "The stress at which a material starts to deform permanently under load",
+          "option_2": "The stress at fracture under impact",
+          "option_3": "The maximum stress a material can withstand while being stretched",
+          "option_4": "The stress a material can bear forever",
+          "correct_answer": 3,
+          "category": "Testing and properties",
+          "note": "UTS is the peak of the stress-strain curve, the highest load the material can take in tension.",
+          "source": "https://en.wikipedia.org/wiki/Ultimate_tensile_strength"
+        },
+        {
+          "id": 27,
+          "question": "The Brinell hardness test presses what into the material's surface?",
+          "option_1": "A diamond pyramid",
+          "option_2": "A sharp steel cone",
+          "option_3": "A tungsten carbide ball",
+          "option_4": "A sapphire needle",
+          "correct_answer": 3,
+          "category": "Testing and properties",
+          "note": "A hard ball (usually tungsten carbide) is pushed in under a set load; the dent size gives the hardness.",
+          "source": "https://en.wikipedia.org/wiki/Brinell_scale"
+        },
+        {
+          "id": 28,
+          "question": "Fatigue failure in a material is caused by?",
+          "option_1": "A single sudden overload",
+          "option_2": "Exposure to high temperature only",
+          "option_3": "Contact with chemicals",
+          "option_4": "Repeated (cyclic) loading",
+          "correct_answer": 4,
+          "category": "Testing and properties",
+          "note": "Cracks start and grow under many load cycles, even at stresses below the ultimate strength.",
+          "source": "https://en.wikipedia.org/wiki/Fatigue_(material)"
+        },
+        {
+          "id": 29,
+          "question": "Creep is the tendency of a solid material to?",
+          "option_1": "Fracture suddenly without any applied load",
+          "option_2": "Deform slowly and permanently under stress",
+          "option_3": "Become magnetic over time",
+          "option_4": "Turn brittle from cold",
+          "correct_answer": 2,
+          "category": "Testing and properties",
+          "note": "Creep gets worse with time and temperature, which is why it matters in turbines and boilers.",
+          "source": "https://en.wikipedia.org/wiki/Creep_(deformation)"
+        },
+        {
+          "id": 30,
+          "question": "In a tensile test, ductility is commonly measured by?",
+          "option_1": "Percentage elongation at fracture",
+          "option_2": "Maximum load reached",
+          "option_3": "Hardness number",
+          "option_4": "Modulus of elasticity",
+          "correct_answer": 1,
+          "category": "Testing and properties",
+          "note": "How much the sample stretches before breaking, in percent, tells how ductile it is.",
+          "source": "https://en.wikipedia.org/wiki/Ductility"
+        }
+      ]
     },
     {
-     "id": 6,
-     "question": "When zinc reacts with dilute sulfuric acid, which gas is released?",
-     "option_1": "Oxygen",
-     "option_2": "Carbon dioxide",
-     "option_3": "Chlorine",
-     "option_4": "Hydrogen",
-     "correct_answer": 4,
-     "category": "Metals around us",
-     "note": "The acid strips zinc's protective layer and the reaction releases hydrogen gas.",
-     "source": "https://en.wikipedia.org/wiki/Zinc"
+      "date": "2026-11-26",
+      "questions": [
+        {
+          "id": 31,
+          "question": "Rust forms when iron reacts with oxygen in the presence of?",
+          "option_1": "Carbon dioxide from the air",
+          "option_2": "Nitrogen",
+          "option_3": "Water or moisture",
+          "option_4": "Sulfur",
+          "correct_answer": 3,
+          "category": "Corrosion and joining",
+          "note": "Rust is a mix of iron oxides and hydroxides that needs both oxygen and moisture to form.",
+          "source": "https://en.wikipedia.org/wiki/Rust"
+        },
+        {
+          "id": 32,
+          "question": "Sacrificial anodes protecting ship hulls and pipelines are commonly made of?",
+          "option_1": "Copper, chromium or manganese",
+          "option_2": "Zinc, aluminium or magnesium",
+          "option_3": "Lead",
+          "option_4": "Tin",
+          "correct_answer": 2,
+          "category": "Corrosion and joining",
+          "note": "These metals are more active than steel, so they corrode first and spare the structure.",
+          "source": "https://en.wikipedia.org/wiki/Galvanic_anode"
+        },
+        {
+          "id": 33,
+          "question": "TIG (tungsten inert gas) welding uses which kind of electrode?",
+          "option_1": "A non-consumable tungsten electrode",
+          "option_2": "A consumable copper electrode",
+          "option_3": "A plain carbon rod",
+          "option_4": "A coated steel rod",
+          "correct_answer": 1,
+          "category": "Corrosion and joining",
+          "note": "The tungsten electrode does not melt; an inert gas shields the arc and the weld pool.",
+          "source": "https://en.wikipedia.org/wiki/Gas_tungsten_arc_welding"
+        },
+        {
+          "id": 34,
+          "question": "Traditional solder used to join electronic components is a fusible alloy of?",
+          "option_1": "Copper and zinc",
+          "option_2": "Aluminium and magnesium",
+          "option_3": "Tin and lead",
+          "option_4": "Silver and gold",
+          "correct_answer": 3,
+          "category": "Corrosion and joining",
+          "note": "Classic solder melts at low temperature to bond metal parts without melting them.",
+          "source": "https://en.wikipedia.org/wiki/Solder"
+        },
+        {
+          "id": 35,
+          "question": "Carburizing hardens the surface of steel by making it absorb which element while heated?",
+          "option_1": "Nitrogen",
+          "option_2": "Chromium",
+          "option_3": "Carbon",
+          "option_4": "Boron",
+          "correct_answer": 3,
+          "category": "Corrosion and joining",
+          "note": "Heating steel in a carbon-rich medium diffuses carbon into the surface so it can be hardened.",
+          "source": "https://en.wikipedia.org/wiki/Carburizing"
+        },
+        {
+          "id": 36,
+          "question": "In galvanic corrosion of two different metals in contact, which metal corrodes preferentially?",
+          "option_1": "The more noble (less active) metal",
+          "option_2": "The heavier metal",
+          "option_3": "The softer metal",
+          "option_4": "The more active (less noble) metal",
+          "correct_answer": 4,
+          "category": "Corrosion and joining",
+          "note": "The more active metal becomes the anode of the galvanic cell and corrodes first.",
+          "source": "https://en.wikipedia.org/wiki/Galvanic_corrosion"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "questions": [
+        {
+          "id": 37,
+          "question": "The iron pillar of Delhi is famous for what?",
+          "option_1": "Being made of stainless steel",
+          "option_2": "Resisting corrosion for over 1,600 years",
+          "option_3": "Being India's tallest pillar",
+          "option_4": "Containing traces of gold",
+          "correct_answer": 2,
+          "category": "Metallurgy in India and modern materials",
+          "note": "A protective film on its high-phosphorus iron has kept it nearly rust-free for centuries.",
+          "source": "https://en.wikipedia.org/wiki/Iron_pillar_of_Delhi"
+        },
+        {
+          "id": 38,
+          "question": "Wootz steel, a high-carbon crucible steel once famous worldwide, originated in?",
+          "option_1": "India",
+          "option_2": "China",
+          "option_3": "Persia",
+          "option_4": "Egypt",
+          "correct_answer": 1,
+          "category": "Metallurgy in India and modern materials",
+          "note": "Wootz steel was made in ancient India from the mid-1st millennium BC and traded widely.",
+          "source": "https://en.wikipedia.org/wiki/Wootz_steel"
+        },
+        {
+          "id": 39,
+          "question": "Which country produced more than half of the world's steel in 2023?",
+          "option_1": "India",
+          "option_2": "United States",
+          "option_3": "Japan",
+          "option_4": "China",
+          "correct_answer": 4,
+          "category": "Metallurgy in India and modern materials",
+          "note": "China accounted for about 54% of world steel production in 2023.",
+          "source": "https://en.wikipedia.org/wiki/List_of_countries_by_steel_production"
+        },
+        {
+          "id": 40,
+          "question": "Nickel-based superalloys are the material of choice for which high-temperature application?",
+          "option_1": "Bridge cables",
+          "option_2": "Gas turbine blades in jet engines",
+          "option_3": "Ship propellers",
+          "option_4": "Railway tracks",
+          "correct_answer": 2,
+          "category": "Metallurgy in India and modern materials",
+          "note": "They keep their strength near their melting point, ideal for hot turbine sections.",
+          "source": "https://en.wikipedia.org/wiki/Superalloy"
+        },
+        {
+          "id": 41,
+          "question": "Nitinol, the shape-memory alloy, is made of nickel and which other metal in roughly equal atomic percentages?",
+          "option_1": "Titanium",
+          "option_2": "Aluminium",
+          "option_3": "Cobalt",
+          "option_4": "Chromium",
+          "correct_answer": 1,
+          "category": "Metallurgy in India and modern materials",
+          "note": "Nickel-titanium 'remembers' its shape and springs back when warmed.",
+          "source": "https://en.wikipedia.org/wiki/Nickel_titanium"
+        },
+        {
+          "id": 42,
+          "question": "Tata Iron and Steel Company (TISCO) was established in 1907 in which city?",
+          "option_1": "Bhilai",
+          "option_2": "Rourkela",
+          "option_3": "Jamshedpur",
+          "option_4": "Durgapur",
+          "correct_answer": 3,
+          "category": "Metallurgy in India and modern materials",
+          "note": "The company was established on 26 August 1907 in Jamshedpur.",
+          "source": "https://en.wikipedia.org/wiki/Tata_Steel"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "questions": [
+        {
+          "id": 43,
+          "question": "Chalcopyrite is the main ore of which metal?",
+          "option_1": "Zinc",
+          "option_2": "Lead",
+          "option_3": "Copper",
+          "option_4": "Nickel",
+          "correct_answer": 3,
+          "category": "Ores and minerals",
+          "note": "Chalcopyrite (copper iron sulfide, CuFeS2) is the most abundant copper ore mineral.",
+          "source": "https://en.wikipedia.org/wiki/Chalcopyrite"
+        },
+        {
+          "id": 44,
+          "question": "Cassiterite is the main ore of which metal?",
+          "option_1": "Tin",
+          "option_2": "Titanium",
+          "option_3": "Tantalum",
+          "option_4": "Tungsten",
+          "correct_answer": 1,
+          "category": "Ores and minerals",
+          "note": "Cassiterite is tin oxide (SnO2) and remains the most important source of tin.",
+          "source": "https://en.wikipedia.org/wiki/Cassiterite"
+        },
+        {
+          "id": 45,
+          "question": "Galena is the chief ore of which metal?",
+          "option_1": "Zinc",
+          "option_2": "Lead",
+          "option_3": "Bismuth",
+          "option_4": "Cadmium",
+          "correct_answer": 2,
+          "category": "Ores and minerals",
+          "note": "Galena is lead sulfide (PbS) and is also an important source of silver.",
+          "source": "https://en.wikipedia.org/wiki/Galena"
+        },
+        {
+          "id": 46,
+          "question": "Cinnabar has long been mined as the main ore of which metal?",
+          "option_1": "Antimony",
+          "option_2": "Arsenic",
+          "option_3": "Bismuth",
+          "option_4": "Mercury",
+          "correct_answer": 4,
+          "category": "Ores and minerals",
+          "note": "Cinnabar is mercury sulfide (HgS); its bright red form was ground into the pigment vermilion.",
+          "source": "https://en.wikipedia.org/wiki/Cinnabar"
+        },
+        {
+          "id": 47,
+          "question": "Magnetite, an important iron ore, has which chemical formula?",
+          "option_1": "FeO",
+          "option_2": "Fe2O3",
+          "option_3": "Fe3O4",
+          "option_4": "FeCO3",
+          "correct_answer": 3,
+          "category": "Ores and minerals",
+          "note": "Magnetite is ferrimagnetic, so it is naturally attracted to a magnet.",
+          "source": "https://en.wikipedia.org/wiki/Magnetite"
+        },
+        {
+          "id": 48,
+          "question": "Rutile is a major ore mineral of which metal?",
+          "option_1": "Titanium",
+          "option_2": "Zirconium",
+          "option_3": "Chromium",
+          "option_4": "Vanadium",
+          "correct_answer": 1,
+          "category": "Ores and minerals",
+          "note": "Rutile is titanium dioxide (TiO2), mined for white pigment as well as titanium metal.",
+          "source": "https://en.wikipedia.org/wiki/Rutile"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "questions": [
+        {
+          "id": 49,
+          "question": "In a blast furnace, limestone is charged mainly to?",
+          "option_1": "Cool the gases leaving the furnace top",
+          "option_2": "Add extra heat as the charge burns",
+          "option_3": "Form a fluid slag with impurities",
+          "option_4": "Increase the carbon content of iron",
+          "correct_answer": 3,
+          "category": "Extraction and refining",
+          "note": "Limestone acts as a flux; it combines with silica and ash so the slag can be tapped off.",
+          "source": "https://en.wikipedia.org/wiki/Blast_furnace"
+        },
+        {
+          "id": 50,
+          "question": "Roasting an ore means heating it strongly in the presence of?",
+          "option_1": "Steam",
+          "option_2": "Hydrogen",
+          "option_3": "Nitrogen",
+          "option_4": "Air",
+          "correct_answer": 4,
+          "category": "Extraction and refining",
+          "note": "During roasting the sulfide is converted to an oxide, often the step before smelting.",
+          "source": "https://en.wikipedia.org/wiki/Roasting_(metallurgy)"
+        },
+        {
+          "id": 51,
+          "question": "The Bessemer process removed carbon from pig iron by blowing what through the melt?",
+          "option_1": "Air",
+          "option_2": "Live steam",
+          "option_3": "Pure oxygen",
+          "option_4": "Natural gas",
+          "correct_answer": 1,
+          "category": "Extraction and refining",
+          "note": "Blowing air through molten pig iron burns out carbon; it was the first inexpensive way to mass-produce steel.",
+          "source": "https://en.wikipedia.org/wiki/Bessemer_process"
+        },
+        {
+          "id": 52,
+          "question": "The Mond process extracts and purifies which metal using a volatile carbonyl compound?",
+          "option_1": "Titanium",
+          "option_2": "Nickel",
+          "option_3": "Zinc",
+          "option_4": "Lead",
+          "correct_answer": 2,
+          "category": "Extraction and refining",
+          "note": "Carbon monoxide and nickel readily combine into a volatile complex that is decomposed back to deposit very pure nickel.",
+          "source": "https://en.wikipedia.org/wiki/Mond_process"
+        },
+        {
+          "id": 53,
+          "question": "In copper smelting, \"matte\" is a molten mixture mainly of?",
+          "option_1": "Copper and iron metals",
+          "option_2": "Copper and iron oxides",
+          "option_3": "Copper and iron sulfides",
+          "option_4": "Copper and iron silicates",
+          "correct_answer": 3,
+          "category": "Extraction and refining",
+          "note": "Matte goes to a final converting step, which produces blister copper.",
+          "source": "https://en.wikipedia.org/wiki/Matte_(metallurgy)"
+        },
+        {
+          "id": 54,
+          "question": "The name \"pig iron\" comes from?",
+          "option_1": "Its dirty grey colour right after casting",
+          "option_2": "Its traditional use in farm equipment",
+          "option_3": "The strong smell given off during casting",
+          "option_4": "Molds shaped like piglets by a sow",
+          "correct_answer": 4,
+          "category": "Extraction and refining",
+          "note": "The ingots branched off a central runner, resembling a litter of piglets nursing a sow.",
+          "source": "https://en.wikipedia.org/wiki/Pig_iron"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "questions": [
+        {
+          "id": 55,
+          "question": "Stainless steel resists rust because of a thin, self-repairing surface layer of?",
+          "option_1": "Vanadium oxide",
+          "option_2": "Iron oxide",
+          "option_3": "Chromium oxide",
+          "option_4": "Zinc oxide",
+          "correct_answer": 3,
+          "category": "Steels and alloy design",
+          "note": "The chromium in the steel forms a passive film that protects the metal and self-heals in air.",
+          "source": "https://en.wikipedia.org/wiki/Stainless_steel"
+        },
+        {
+          "id": 56,
+          "question": "High-speed steels stay hard even when red-hot mainly because they are alloyed with?",
+          "option_1": "Both copper and tin",
+          "option_2": "Lead, antimony and copper",
+          "option_3": "Both aluminium and silicon",
+          "option_4": "Tungsten and molybdenum",
+          "correct_answer": 4,
+          "category": "Steels and alloy design",
+          "note": "They withstand higher temperatures without losing hardness, so cutting tools can run faster.",
+          "source": "https://en.wikipedia.org/wiki/High-speed_steel"
+        },
+        {
+          "id": 57,
+          "question": "Invar, used where almost zero thermal expansion is needed, is iron alloyed with about 36% of?",
+          "option_1": "Nickel",
+          "option_2": "Cobalt",
+          "option_3": "Chromium",
+          "option_4": "Manganese",
+          "correct_answer": 1,
+          "category": "Steels and alloy design",
+          "note": "The grade called Invar 36 is about 36% nickel and 64% iron.",
+          "source": "https://en.wikipedia.org/wiki/Invar"
+        },
+        {
+          "id": 58,
+          "question": "Electrical steels in transformer cores are alloyed with which element to cut energy losses?",
+          "option_1": "Carbon",
+          "option_2": "Sulfur",
+          "option_3": "Silicon",
+          "option_4": "Phosphorus",
+          "correct_answer": 3,
+          "category": "Steels and alloy design",
+          "note": "Adding silicon raises resistivity, which reduces eddy-current losses in the core.",
+          "source": "https://en.wikipedia.org/wiki/Electrical_steel"
+        },
+        {
+          "id": 59,
+          "question": "Weathering steels such as Cor-Ten are designed to?",
+          "option_1": "Stay shiny for decades with no coating",
+          "option_2": "Form a stable, protective rust layer",
+          "option_3": "Resist all corrosion, even in seawater",
+          "option_4": "Soften slowly on exposure to rain",
+          "correct_answer": 2,
+          "category": "Steels and alloy design",
+          "note": "The adherent rust-like layer slows further attack, so bridges can be left unpainted.",
+          "source": "https://en.wikipedia.org/wiki/Weathering_steel"
+        },
+        {
+          "id": 60,
+          "question": "Manganese is added during steelmaking mainly to?",
+          "option_1": "Improve the surface polish of finished steel",
+          "option_2": "Raise the melting point of the steel bath",
+          "option_3": "Increase the magnetic response of the steel",
+          "option_4": "Fix sulfur and oxygen in harmless compounds",
+          "correct_answer": 4,
+          "category": "Steels and alloy design",
+          "note": "Manganese is essential to steelmaking for its sulfur-fixing, deoxidizing and alloying properties.",
+          "source": "https://en.wikipedia.org/wiki/Manganese"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "questions": [
+        {
+          "id": 61,
+          "question": "Work hardening (strain hardening) makes a metal?",
+          "option_1": "Stronger but less ductile",
+          "option_2": "Softer and more ductile",
+          "option_3": "Porous and easily fractured",
+          "option_4": "Chemically inert to moisture",
+          "correct_answer": 1,
+          "category": "Forming and finishing",
+          "note": "Bend a wire back and forth and it hardens where it bends, until it snaps.",
+          "source": "https://en.wikipedia.org/wiki/Work_hardening"
+        },
+        {
+          "id": 62,
+          "question": "In a steel mill, \"hot rolling\" is rolling done?",
+          "option_1": "Underwater, so the surface cools fast",
+          "option_2": "Above the recrystallization temperature",
+          "option_3": "Only after the steel is fully hardened",
+          "option_4": "Below room temperature",
+          "correct_answer": 2,
+          "category": "Forming and finishing",
+          "note": "Above the recrystallization temperature new grains form as the steel deforms, so it stays workable.",
+          "source": "https://en.wikipedia.org/wiki/Rolling_(metalworking)"
+        },
+        {
+          "id": 63,
+          "question": "In extrusion, metal is shaped by?",
+          "option_1": "Pushing it through a die opening",
+          "option_2": "Spinning it on a lathe at high speed",
+          "option_3": "Hammering it between shaped anvils",
+          "option_4": "Rolling it into thin wide sheets",
+          "correct_answer": 1,
+          "category": "Forming and finishing",
+          "note": "Extrusion makes long parts with a fixed cross-section, like aluminium window frames and tubes.",
+          "source": "https://en.wikipedia.org/wiki/Extrusion"
+        },
+        {
+          "id": 64,
+          "question": "Sintering in powder metallurgy bonds metal particles by?",
+          "option_1": "Melting them completely in a furnace",
+          "option_2": "Gluing them with a resin binder",
+          "option_3": "Heating below the melting point",
+          "option_4": "Dissolving them in a strong acid",
+          "correct_answer": 3,
+          "category": "Forming and finishing",
+          "note": "Atoms diffuse across the particle boundaries and fuse the compact without melting it.",
+          "source": "https://en.wikipedia.org/wiki/Sintering"
+        },
+        {
+          "id": 65,
+          "question": "Forging can make a part stronger mainly because it?",
+          "option_1": "Removes the alloying elements entirely",
+          "option_2": "Refines the grain and follows the part's shape",
+          "option_3": "Coats the part with a protective slag layer",
+          "option_4": "Cools the part very slowly in still air",
+          "correct_answer": 2,
+          "category": "Forming and finishing",
+          "note": "Etched forged parts show grain flow that follows the shape, which helps carry the load.",
+          "source": "https://en.wikipedia.org/wiki/Forging"
+        },
+        {
+          "id": 66,
+          "question": "Wire drawing thins a metal rod by?",
+          "option_1": "Rolling it repeatedly between flat plates",
+          "option_2": "Stretching it under infrared heat lamps",
+          "option_3": "Squeezing it flat in a hydraulic press",
+          "option_4": "Pulling it through a series of dies",
+          "correct_answer": 4,
+          "category": "Forming and finishing",
+          "note": "Repeated draws, with anneals to soften the metal in between, take rod down to fine wire.",
+          "source": "https://en.wikipedia.org/wiki/Wire_drawing"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "questions": [
+        {
+          "id": 67,
+          "question": "Magnesium is chosen for aircraft parts and laptop bodies mainly because it is?",
+          "option_1": "The cheapest of all metals",
+          "option_2": "The hardest light metal",
+          "option_3": "The lightest structural metal",
+          "option_4": "Immune to corrosion",
+          "correct_answer": 3,
+          "category": "Light and specialty alloys",
+          "note": "Magnesium has about two-thirds the density of aluminium.",
+          "source": "https://en.wikipedia.org/wiki/Magnesium"
+        },
+        {
+          "id": 68,
+          "question": "The widely used titanium alloy Ti-6Al-4V contains titanium, aluminium and?",
+          "option_1": "Vanadium",
+          "option_2": "Chromium",
+          "option_3": "Nickel",
+          "option_4": "Cobalt",
+          "correct_answer": 1,
+          "category": "Light and specialty alloys",
+          "note": "Ti-6Al-4V (Grade 5) is one of the most commonly used titanium alloys, with high strength and low density.",
+          "source": "https://en.wikipedia.org/wiki/Ti-6Al-4V"
+        },
+        {
+          "id": 69,
+          "question": "Aluminium-lithium alloys are used in modern airliners mainly because they are?",
+          "option_1": "Easier to weld than standard aerospace steel",
+          "option_2": "Lighter and stiffer than older aluminium alloys",
+          "option_3": "Immune to fatigue cracking",
+          "option_4": "Cheaper per kilogram than plain aluminium",
+          "correct_answer": 2,
+          "category": "Light and specialty alloys",
+          "note": "Each percent of lithium cuts density by about 3% and raises stiffness by about 5%.",
+          "source": "https://en.wikipedia.org/wiki/Aluminium-lithium_alloys"
+        },
+        {
+          "id": 70,
+          "question": "Monel, used in marine and chemical equipment, is an alloy of nickel mainly with?",
+          "option_1": "Aluminium",
+          "option_2": "Tin",
+          "option_3": "Lead",
+          "option_4": "Copper",
+          "correct_answer": 4,
+          "category": "Light and specialty alloys",
+          "note": "Monel is roughly two-thirds nickel and one-third copper and resists seawater well.",
+          "source": "https://en.wikipedia.org/wiki/Monel"
+        },
+        {
+          "id": 71,
+          "question": "Modern pewter, used for mugs and tableware, consists mostly of?",
+          "option_1": "Tin",
+          "option_2": "Lead",
+          "option_3": "Zinc",
+          "option_4": "Aluminium",
+          "correct_answer": 1,
+          "category": "Light and specialty alloys",
+          "note": "Modern pewter replaces lead with antimony and copper; a typical mix is about 92% tin.",
+          "source": "https://en.wikipedia.org/wiki/Pewter"
+        },
+        {
+          "id": 72,
+          "question": "Beryllium copper tools are chosen for work near flammable vapors because they?",
+          "option_1": "Are cheaper than steel",
+          "option_2": "Do not rust at all",
+          "option_3": "Are strongly non-magnetic",
+          "option_4": "Do not create sparks",
+          "correct_answer": 4,
+          "category": "Light and specialty alloys",
+          "note": "Beryllium copper is non-sparking, so it is used for tools in hazardous environments.",
+          "source": "https://en.wikipedia.org/wiki/Beryllium_copper"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "questions": [
+        {
+          "id": 73,
+          "question": "Pitting corrosion is especially dangerous because it?",
+          "option_1": "Only attacks surfaces that are painted",
+          "option_2": "Bores small holes with little metal loss",
+          "option_3": "Always stops by itself",
+          "option_4": "Occurs only in seawater or brines",
+          "correct_answer": 2,
+          "category": "Corrosion science",
+          "note": "A few deep pits can perforate a pipe or tank that still looks almost untouched.",
+          "source": "https://en.wikipedia.org/wiki/Pitting_corrosion"
+        },
+        {
+          "id": 74,
+          "question": "Stress corrosion cracking happens when a susceptible alloy faces?",
+          "option_1": "High heat alone at service temperature",
+          "option_2": "Tensile stress plus a corrosive environment",
+          "option_3": "Vibration in perfectly dry, clean air",
+          "option_4": "Tensile stress in completely dry air",
+          "correct_answer": 2,
+          "category": "Corrosion science",
+          "note": "Cracks can grow with little visible damage, leading to sudden failure.",
+          "source": "https://en.wikipedia.org/wiki/Stress_corrosion_cracking"
+        },
+        {
+          "id": 75,
+          "question": "Crevice corrosion typically starts?",
+          "option_1": "On freely exposed and painted surfaces",
+          "option_2": "Only at very high service temperatures",
+          "option_3": "Under gaskets, deposits and lap joints",
+          "option_4": "Inside evacuated vacuum chambers",
+          "correct_answer": 3,
+          "category": "Corrosion science",
+          "note": "Stagnant solution trapped in the crevice turns acidic and attacks the metal locally.",
+          "source": "https://en.wikipedia.org/wiki/Crevice_corrosion"
+        },
+        {
+          "id": 76,
+          "question": "Anodizing protects aluminium by?",
+          "option_1": "Painting it with an epoxy primer coat",
+          "option_2": "Plating it with a layer of zinc",
+          "option_3": "Dipping it in hot linseed oil",
+          "option_4": "Thickening its oxide film electrolytically",
+          "correct_answer": 4,
+          "category": "Corrosion science",
+          "note": "The anodized layer is integral with the metal and can be dyed in colors.",
+          "source": "https://en.wikipedia.org/wiki/Anodizing"
+        },
+        {
+          "id": 77,
+          "question": "Cathodic protection keeps a buried steel pipeline from rusting by making the pipe the?",
+          "option_1": "Cathode of an electrochemical cell",
+          "option_2": "Anode of an electrochemical cell",
+          "option_3": "Electrolyte of the cell",
+          "option_4": "Insulator in the grounding circuit",
+          "correct_answer": 1,
+          "category": "Corrosion science",
+          "note": "It is done with a sacrificial metal or an impressed current system.",
+          "source": "https://en.wikipedia.org/wiki/Cathodic_protection"
+        },
+        {
+          "id": 78,
+          "question": "Intergranular corrosion in sensitized stainless steel is caused by?",
+          "option_1": "Abnormal grain growth during annealing",
+          "option_2": "Hydrogen trapped at non-metallic inclusions",
+          "option_3": "Chromium carbides forming at the grain boundaries",
+          "option_4": "Excess nickel concentrated near the surface",
+          "correct_answer": 3,
+          "category": "Corrosion science",
+          "note": "The carbides deplete chromium next to the grain boundaries, leaving paths for attack.",
+          "source": "https://en.wikipedia.org/wiki/Intergranular_corrosion"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "questions": [
+        {
+          "id": 79,
+          "question": "The Bhilai Steel Plant was set up in the 1950s with the collaboration of which country?",
+          "option_1": "The United States",
+          "option_2": "The Soviet Union",
+          "option_3": "West Germany",
+          "option_4": "Japan",
+          "correct_answer": 2,
+          "category": "Indian metallurgy and modern processes",
+          "note": "Bhilai, in Chhattisgarh, was established with Soviet collaboration and is India's first and main producer of steel rails.",
+          "source": "https://en.wikipedia.org/wiki/Bhilai_Steel_Plant"
+        },
+        {
+          "id": 80,
+          "question": "SAIL, India's largest government-owned steel producer, stands for?",
+          "option_1": "Steel Authority of India Limited",
+          "option_2": "Steel Association of Indian Mills",
+          "option_3": "State Aluminium and Iron Limited",
+          "option_4": "Steel Assembly of India Limited",
+          "correct_answer": 1,
+          "category": "Indian metallurgy and modern processes",
+          "note": "SAIL runs integrated steel plants at Bhilai, Bokaro, Rourkela, Durgapur and Burnpur.",
+          "source": "https://en.wikipedia.org/wiki/Steel_Authority_of_India"
+        },
+        {
+          "id": 81,
+          "question": "The Zawar mines in Rajasthan are known for ancient large-scale production of which metal?",
+          "option_1": "Gold",
+          "option_2": "Copper",
+          "option_3": "Iron",
+          "option_4": "Zinc",
+          "correct_answer": 4,
+          "category": "Indian metallurgy and modern processes",
+          "note": "Zawar smelted zinc in retorts centuries before industrial zinc production in Europe.",
+          "source": "https://en.wikipedia.org/wiki/Zawar"
+        },
+        {
+          "id": 82,
+          "question": "India is the world's largest producer of direct reduced iron, also called?",
+          "option_1": "Pig iron",
+          "option_2": "Cast iron",
+          "option_3": "Wrought iron",
+          "option_4": "Sponge iron",
+          "correct_answer": 4,
+          "category": "Indian metallurgy and modern processes",
+          "note": "Direct reduced iron is made by reducing iron ore below the melting point of iron.",
+          "source": "https://en.wikipedia.org/wiki/Direct_reduced_iron"
+        },
+        {
+          "id": 83,
+          "question": "An electric arc furnace makes steel mainly by melting?",
+          "option_1": "Iron ore pellets",
+          "option_2": "Beach sand",
+          "option_3": "Scrap steel",
+          "option_4": "Limestone",
+          "correct_answer": 3,
+          "category": "Indian metallurgy and modern processes",
+          "note": "Graphite electrodes strike an arc that melts the scrap charge for recycling into new steel.",
+          "source": "https://en.wikipedia.org/wiki/Electric_arc_furnace"
+        },
+        {
+          "id": 84,
+          "question": "Continuous casting solidifies molten steel directly into?",
+          "option_1": "Ingots in individual molds",
+          "option_2": "Slabs, blooms or billets",
+          "option_3": "Powder for sintering",
+          "option_4": "Railway rails",
+          "correct_answer": 2,
+          "category": "Indian metallurgy and modern processes",
+          "note": "Continuous casting skips ingot casting and is used for nearly all steel today.",
+          "source": "https://en.wikipedia.org/wiki/Continuous_casting"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "questions": [
+        {
+          "id": 85,
+          "question": "Tempering is done after quench-hardening steel mainly to?",
+          "option_1": "Melt out the impurities",
+          "option_2": "Reduce the brittleness",
+          "option_3": "Add carbon",
+          "option_4": "Remove all hardness",
+          "correct_answer": 2,
+          "category": "Heat treatment in practice",
+          "note": "Tempering reheats hardened steel below the eutectoid temperature to trade a little hardness for much less brittleness.",
+          "source": "https://en.wikipedia.org/wiki/Tempering_(metallurgy)"
+        },
+        {
+          "id": 86,
+          "question": "Quenching hot steel in oil instead of water cools it?",
+          "option_1": "More slowly",
+          "option_2": "More quickly",
+          "option_3": "At exactly the same rate",
+          "option_4": "Only at the surface",
+          "correct_answer": 1,
+          "category": "Heat treatment in practice",
+          "note": "Water pulls heat out faster than oil, so oil quenches are milder and kinder to crack-prone steels.",
+          "source": "https://en.wikipedia.org/wiki/Quenching"
+        },
+        {
+          "id": 87,
+          "question": "Normalizing cools hot steel in?",
+          "option_1": "A sealed furnace",
+          "option_2": "A water spray",
+          "option_3": "Undisturbed air",
+          "option_4": "An oil bath",
+          "correct_answer": 3,
+          "category": "Heat treatment in practice",
+          "note": "Air cooling is faster than furnace cooling, so normalized steel ends up a little stronger than annealed steel.",
+          "source": "https://en.wikipedia.org/wiki/Heat_treating"
+        },
+        {
+          "id": 88,
+          "question": "The Jominy end-quench test is used to compare steels'?",
+          "option_1": "Corrosion resistance",
+          "option_2": "Melting points",
+          "option_3": "Electrical conductivity",
+          "option_4": "Hardenability",
+          "correct_answer": 4,
+          "category": "Heat treatment in practice",
+          "note": "One end of a standard bar is quenched and hardness is measured along its length to show how deeply the steel hardens.",
+          "source": "https://en.wikipedia.org/wiki/Hardenability"
+        },
+        {
+          "id": 89,
+          "question": "Induction hardening heats the steel's surface using?",
+          "option_1": "Open gas flames",
+          "option_2": "A high-frequency electromagnetic field",
+          "option_3": "A laser beam",
+          "option_4": "A salt bath",
+          "correct_answer": 2,
+          "category": "Heat treatment in practice",
+          "note": "An induction coil carrying alternating current heats only the surface layer, which is then quenched.",
+          "source": "https://en.wikipedia.org/wiki/Induction_hardening"
+        },
+        {
+          "id": 90,
+          "question": "Stress-relief annealing is used to remove unwanted?",
+          "option_1": "Internal residual stresses",
+          "option_2": "Surface rust",
+          "option_3": "Excess carbon from the melt",
+          "option_4": "Grain boundaries",
+          "correct_answer": 1,
+          "category": "Heat treatment in practice",
+          "note": "A moderate reheat lets locked-in stresses relax without changing the steel's structure much.",
+          "source": "https://en.wikipedia.org/wiki/Residual_stress"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "questions": [
+        {
+          "id": 91,
+          "question": "Over 60% of all metal castings are made in molds of?",
+          "option_1": "Plaster",
+          "option_2": "Sand",
+          "option_3": "Rubber",
+          "option_4": "Glass",
+          "correct_answer": 2,
+          "category": "Casting and solidification",
+          "note": "Sand molds are cheap and tolerate high temperatures; in 2003, over 60% of all metal castings were made by sand casting.",
+          "source": "https://en.wikipedia.org/wiki/Sand_casting"
+        },
+        {
+          "id": 92,
+          "question": "Investment casting is also known as?",
+          "option_1": "Lost-wax casting",
+          "option_2": "Permanent-mold casting",
+          "option_3": "Slush casting",
+          "option_4": "Spin casting",
+          "correct_answer": 1,
+          "category": "Casting and solidification",
+          "note": "A wax pattern is coated in ceramic, melted out, and replaced with metal, giving fine detail.",
+          "source": "https://en.wikipedia.org/wiki/Investment_casting"
+        },
+        {
+          "id": 93,
+          "question": "A riser in a casting mold supplies extra molten metal to compensate for?",
+          "option_1": "Gas bubbles rising from the melt",
+          "option_2": "Misaligned mold halves",
+          "option_3": "Slow pouring speed",
+          "option_4": "Shrinkage as the casting solidifies",
+          "correct_answer": 4,
+          "category": "Casting and solidification",
+          "note": "The riser stays molten longest and feeds the casting as it contracts, preventing shrinkage voids.",
+          "source": "https://en.wikipedia.org/wiki/Riser_(casting)"
+        },
+        {
+          "id": 94,
+          "question": "Die casting fills the mold by forcing molten metal in under?",
+          "option_1": "Gravity",
+          "option_2": "Vacuum alone",
+          "option_3": "High pressure",
+          "option_4": "Hand ladling",
+          "correct_answer": 3,
+          "category": "Casting and solidification",
+          "note": "Reusable steel dies and high pressure make die casting fast and precise for zinc, aluminium and magnesium parts.",
+          "source": "https://en.wikipedia.org/wiki/Die_casting"
+        },
+        {
+          "id": 95,
+          "question": "In a solidifying alloy, crystals often grow in a tree-like branching form called?",
+          "option_1": "Dendrites",
+          "option_2": "Platelets",
+          "option_3": "Whiskers",
+          "option_4": "Spherulites",
+          "correct_answer": 1,
+          "category": "Casting and solidification",
+          "note": "Dendrite arms grow outward from many nuclei and lock together as the casting freezes.",
+          "source": "https://en.wikipedia.org/wiki/Dendrite_(crystal)"
+        },
+        {
+          "id": 96,
+          "question": "Grey cast iron is named for the grey colour of its?",
+          "option_1": "Molten, glowing state",
+          "option_2": "Raw ore",
+          "option_3": "Cast surface",
+          "option_4": "Fracture surface",
+          "correct_answer": 4,
+          "category": "Casting and solidification",
+          "note": "Its graphite flakes give a broken grey cast iron surface its characteristic grey look.",
+          "source": "https://en.wikipedia.org/wiki/Gray_iron"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "questions": [
+        {
+          "id": 97,
+          "question": "In MIG welding, the filler metal comes from?",
+          "option_1": "A fixed, non-consumable tungsten rod",
+          "option_2": "Loose metal pellets",
+          "option_3": "A continuously fed wire electrode",
+          "option_4": "The earth clamp",
+          "correct_answer": 3,
+          "category": "Welding and joining",
+          "note": "The wire melts into the joint as it feeds, while shielding gas keeps the arc and pool clean.",
+          "source": "https://en.wikipedia.org/wiki/Gas_metal_arc_welding"
+        },
+        {
+          "id": 98,
+          "question": "In brazing, the molten filler metal is drawn into the thin gap between the parts by?",
+          "option_1": "High pressure",
+          "option_2": "Capillary action",
+          "option_3": "Strong magnets",
+          "option_4": "Vacuum suction",
+          "correct_answer": 2,
+          "category": "Welding and joining",
+          "note": "Brazed joints are held to a few hundredths of a millimetre so capillary action pulls the filler through the whole gap.",
+          "source": "https://en.wikipedia.org/wiki/Brazing"
+        },
+        {
+          "id": 99,
+          "question": "Friction stir welding joins metals?",
+          "option_1": "By vaporising their edges",
+          "option_2": "Only by melting their surfaces",
+          "option_3": "With molten filler wire",
+          "option_4": "In the solid state, without melting",
+          "correct_answer": 4,
+          "category": "Welding and joining",
+          "note": "A spinning tool stirs the joint line hot and soft, so the metals forge together below their melting point.",
+          "source": "https://en.wikipedia.org/wiki/Friction_stir_welding"
+        },
+        {
+          "id": 100,
+          "question": "The band of base metal next to a weld, altered by the welding heat, is called the?",
+          "option_1": "Heat-affected zone",
+          "option_2": "Weld pool",
+          "option_3": "The fusion bead face",
+          "option_4": "Spatter field",
+          "correct_answer": 1,
+          "category": "Welding and joining",
+          "note": "The HAZ is not melted, but its structure and properties can change enough to control the joint's strength.",
+          "source": "https://en.wikipedia.org/wiki/Heat-affected_zone"
+        },
+        {
+          "id": 101,
+          "question": "The flux coating on a stick electrode shields the molten weld metal mainly from?",
+          "option_1": "Air",
+          "option_2": "Dust",
+          "option_3": "Vibration",
+          "option_4": "Sunlight",
+          "correct_answer": 1,
+          "category": "Welding and joining",
+          "note": "The burning flux gives off shielding gas and forms a slag skin that keeps oxygen and nitrogen out of the pool.",
+          "source": "https://en.wikipedia.org/wiki/Shielded_metal_arc_welding"
+        },
+        {
+          "id": 102,
+          "question": "Resistance spot welding, common on car bodies, heats the joint by?",
+          "option_1": "An open oxy-acetylene flame on the joint",
+          "option_2": "Spinning friction pins",
+          "option_3": "A large current through the sheets",
+          "option_4": "Focused infrared lamps",
+          "correct_answer": 3,
+          "category": "Welding and joining",
+          "note": "Copper electrodes clamp the sheets and a heavy current makes a small molten nugget at the interface.",
+          "source": "https://en.wikipedia.org/wiki/Spot_welding"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "questions": [
+        {
+          "id": 103,
+          "question": "In a polycrystalline metal, each small crystal of uniform orientation is called a?",
+          "option_1": "Phase",
+          "option_2": "Dendrite",
+          "option_3": "Dislocation",
+          "option_4": "Grain",
+          "correct_answer": 4,
+          "category": "Atoms, grains and defects",
+          "note": "Most metals are made of countless tiny grains packed together, each with its own crystal orientation.",
+          "source": "https://en.wikipedia.org/wiki/Crystallite"
+        },
+        {
+          "id": 104,
+          "question": "The line defects that let metals deform plastically as they move through the crystal are?",
+          "option_1": "Point vacancies",
+          "option_2": "Dislocations",
+          "option_3": "Grains",
+          "option_4": "Domains",
+          "correct_answer": 2,
+          "category": "Atoms, grains and defects",
+          "note": "Metals bend instead of shattering because dislocations glide through their crystals under stress.",
+          "source": "https://en.wikipedia.org/wiki/Dislocation"
+        },
+        {
+          "id": 105,
+          "question": "By the Hall-Petch relationship, making a metal's grains finer makes the metal?",
+          "option_1": "Stronger",
+          "option_2": "Softer",
+          "option_3": "Heavier",
+          "option_4": "More noble",
+          "correct_answer": 1,
+          "category": "Atoms, grains and defects",
+          "note": "Grain boundaries block dislocation motion, so more boundary area means a stronger metal.",
+          "source": "https://en.wikipedia.org/wiki/Grain_boundary_strengthening"
+        },
+        {
+          "id": 106,
+          "question": "In steel, small carbon atoms sit between the iron atoms, at sites called?",
+          "option_1": "Slip planes",
+          "option_2": "Interstitial sites",
+          "option_3": "Twin boundaries",
+          "option_4": "Stacking faults",
+          "correct_answer": 2,
+          "category": "Atoms, grains and defects",
+          "note": "Carbon is small enough to squeeze into the gaps of the iron lattice, distorting it and hardening the steel.",
+          "source": "https://en.wikipedia.org/wiki/Interstitial_defect"
+        },
+        {
+          "id": 107,
+          "question": "A vacancy defect in a crystal is simply?",
+          "option_1": "A trapped gas bubble",
+          "option_2": "A folded grain boundary",
+          "option_3": "A cracked surface layer",
+          "option_4": "A missing lattice atom",
+          "correct_answer": 4,
+          "category": "Atoms, grains and defects",
+          "note": "Vacancies are how atoms shuffle through solids, so they make diffusion possible.",
+          "source": "https://en.wikipedia.org/wiki/Vacancy_defect"
+        },
+        {
+          "id": 108,
+          "question": "Slip in a crystal happens most easily along planes that are?",
+          "option_1": "Randomly oriented to the stress",
+          "option_2": "Nearly empty of atoms",
+          "option_3": "Densely packed with atoms",
+          "option_4": "Coated with oxide",
+          "correct_answer": 3,
+          "category": "Atoms, grains and defects",
+          "note": "Close-packed planes and directions offer the easiest path for dislocations to glide.",
+          "source": "https://en.wikipedia.org/wiki/Slip_(materials_science)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "questions": [
+        {
+          "id": 109,
+          "question": "The green patina on old copper roofs is mostly?",
+          "option_1": "Moss growing on the roof",
+          "option_2": "Copper carbonate compounds",
+          "option_3": "Iron oxide washed from nearby",
+          "option_4": "Faded green paint",
+          "correct_answer": 2,
+          "category": "Everyday metals around us",
+          "note": "Decades of weathering turn copper's surface into green basic copper carbonate, like the Statue of Liberty's skin.",
+          "source": "https://en.wikipedia.org/wiki/Patina"
+        },
+        {
+          "id": 110,
+          "question": "In a lead-acid battery, the electrolyte between the lead-based electrodes is?",
+          "option_1": "Sulfuric acid",
+          "option_2": "Salt water",
+          "option_3": "Hydrochloric acid",
+          "option_4": "Distilled water",
+          "correct_answer": 1,
+          "category": "Everyday metals around us",
+          "note": "The reactions between lead, lead dioxide and sulfuric acid provide a reliable source of voltage.",
+          "source": "https://en.wikipedia.org/wiki/Lead"
+        },
+        {
+          "id": 111,
+          "question": "Zamak die-casting alloys are based on which metal?",
+          "option_1": "Aluminium",
+          "option_2": "Tin",
+          "option_3": "Zinc",
+          "option_4": "Magnesium",
+          "correct_answer": 3,
+          "category": "Everyday metals around us",
+          "note": "Zamak (zinc with aluminium, magnesium and copper) casts easily into parts like zippers, handles and carburettors.",
+          "source": "https://en.wikipedia.org/wiki/Zamak"
+        },
+        {
+          "id": 112,
+          "question": "Sterling silver is what fraction pure silver?",
+          "option_1": "75%",
+          "option_2": "50%",
+          "option_3": "100%",
+          "option_4": "92.5%",
+          "correct_answer": 4,
+          "category": "Everyday metals around us",
+          "note": "The rest is usually copper, added to harden the otherwise too-soft pure metal.",
+          "source": "https://en.wikipedia.org/wiki/Sterling_silver"
+        },
+        {
+          "id": 113,
+          "question": "Pure gold is rated as how many karats?",
+          "option_1": "18",
+          "option_2": "24",
+          "option_3": "14",
+          "option_4": "9",
+          "correct_answer": 2,
+          "category": "Everyday metals around us",
+          "note": "Karat counts twenty-fourths of gold, so 18-karat jewellery is 75% gold.",
+          "source": "https://en.wikipedia.org/wiki/Fineness"
+        },
+        {
+          "id": 114,
+          "question": "Aluminium bronze is copper alloyed mainly with?",
+          "option_1": "Manganese",
+          "option_2": "Nickel",
+          "option_3": "Zinc",
+          "option_4": "Aluminium",
+          "correct_answer": 4,
+          "category": "Everyday metals around us",
+          "note": "Despite the name it is a copper alloy, valued for strength and corrosion resistance in marine parts.",
+          "source": "https://en.wikipedia.org/wiki/Aluminium_bronze"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "questions": [
+        {
+          "id": 115,
+          "question": "Metal additive manufacturing builds parts?",
+          "option_1": "Layer by layer",
+          "option_2": "From single castings",
+          "option_3": "By carving solid blocks",
+          "option_4": "Inside giant presses",
+          "correct_answer": 1,
+          "category": "Advanced processing",
+          "note": "Each thin layer of powder is fused on top of the last, so shapes impossible to cast or machine can be printed.",
+          "source": "https://en.wikipedia.org/wiki/3D_printing"
+        },
+        {
+          "id": 116,
+          "question": "In selective laser melting, the metal powder is fused by a?",
+          "option_1": "Hot gas jet",
+          "option_2": "Rolling mill",
+          "option_3": "Laser beam",
+          "option_4": "Induction coil",
+          "correct_answer": 3,
+          "category": "Advanced processing",
+          "note": "A laser scans each powder layer and melts only where the part's cross-section lies.",
+          "source": "https://en.wikipedia.org/wiki/Selective_laser_melting"
+        },
+        {
+          "id": 117,
+          "question": "Single-crystal turbine blades are grown to eliminate?",
+          "option_1": "All dislocations",
+          "option_2": "Grain boundaries",
+          "option_3": "Surface oxidation",
+          "option_4": "Cooling channels",
+          "correct_answer": 2,
+          "category": "Advanced processing",
+          "note": "Without grain boundaries, the blade resists creep at temperatures that would creep ordinary cast blades.",
+          "source": "https://en.wikipedia.org/wiki/Single_crystal"
+        },
+        {
+          "id": 118,
+          "question": "Metallic glasses keep an amorphous, non-crystalline structure because the melt is cooled?",
+          "option_1": "Very slowly",
+          "option_2": "Under high pressure",
+          "option_3": "In a vacuum",
+          "option_4": "Extremely fast",
+          "correct_answer": 4,
+          "category": "Advanced processing",
+          "note": "Cool too fast for atoms to order themselves and the liquid's jumbled structure freezes in place.",
+          "source": "https://en.wikipedia.org/wiki/Amorphous_metal"
+        },
+        {
+          "id": 119,
+          "question": "Hot isostatic pressing squeezes parts evenly from all sides using?",
+          "option_1": "High-pressure inert gas at high temperature",
+          "option_2": "Water jets at room temperature",
+          "option_3": "Steam in an open tank",
+          "option_4": "Mechanical hammers",
+          "correct_answer": 1,
+          "category": "Advanced processing",
+          "note": "HIP closes internal pores in castings and powder parts, raising their fatigue life.",
+          "source": "https://en.wikipedia.org/wiki/Hot_isostatic_pressing"
+        },
+        {
+          "id": 120,
+          "question": "Metal injection moulding shapes fine metal powder by first mixing it with?",
+          "option_1": "Molten lead",
+          "option_2": "Ceramic slurry",
+          "option_3": "Polymer binder",
+          "option_4": "Water glass",
+          "correct_answer": 3,
+          "category": "Advanced processing",
+          "note": "The feedstock moulds like plastic; the binder is then removed and the metal skeleton is sintered solid.",
+          "source": "https://en.wikipedia.org/wiki/Metal_injection_molding"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "questions": [
+        {
+          "id": 121,
+          "question": "Recycling aluminium saves about how much of the energy needed to make new metal?",
+          "option_1": "About 20%",
+          "option_2": "About 50%",
+          "option_3": "About 95%",
+          "option_4": "About 5%",
+          "correct_answer": 3,
+          "category": "Recycling and the energy transition",
+          "note": "Remelting skips electrolysis entirely, which is why aluminium cans are so valuable to recycle.",
+          "source": "https://en.wikipedia.org/wiki/Aluminium_recycling"
+        },
+        {
+          "id": 122,
+          "question": "The most recycled material in the world by mass is?",
+          "option_1": "Paper",
+          "option_2": "Steel",
+          "option_3": "Glass",
+          "option_4": "Concrete",
+          "correct_answer": 2,
+          "category": "Recycling and the energy transition",
+          "note": "Steel's magnetism makes it easy to recover, and more steel is recycled each year than aluminium, copper, paper, glass and plastic combined.",
+          "source": "https://en.wikipedia.org/wiki/Recycling"
+        },
+        {
+          "id": 123,
+          "question": "Copper can be recycled over and over because recycling does not?",
+          "option_1": "Degrade its properties",
+          "option_2": "Save much energy overall",
+          "option_3": "Work on its alloys",
+          "option_4": "Need any sorting",
+          "correct_answer": 1,
+          "category": "Recycling and the energy transition",
+          "note": "Recycled copper performs like newly mined copper, unlike many materials that downcycle.",
+          "source": "https://en.wikipedia.org/wiki/Copper"
+        },
+        {
+          "id": 124,
+          "question": "Urban mining means recovering metals from?",
+          "option_1": "City park soil",
+          "option_2": "Abandoned skyscrapers",
+          "option_3": "Old subway tunnels",
+          "option_4": "Discarded products like electronics",
+          "correct_answer": 4,
+          "category": "Recycling and the energy transition",
+          "note": "A tonne of old phones can hold far more gold than a tonne of ore from a real mine.",
+          "source": "https://en.wikipedia.org/wiki/Urban_mining"
+        },
+        {
+          "id": 125,
+          "question": "Zirconium alloys clad nuclear fuel rods mainly because zirconium?",
+          "option_1": "Is cheaper than stainless steel",
+          "option_2": "Glows in the dark",
+          "option_3": "Absorbs very few neutrons",
+          "option_4": "Never heats up",
+          "correct_answer": 3,
+          "category": "Recycling and the energy transition",
+          "note": "Low neutron absorption lets the chain reaction run while the alloy keeps the fuel sealed in.",
+          "source": "https://en.wikipedia.org/wiki/Zirconium_alloy"
+        },
+        {
+          "id": 126,
+          "question": "The strongest common permanent magnets are made of neodymium, iron and?",
+          "option_1": "Cobalt",
+          "option_2": "Boron",
+          "option_3": "Carbon",
+          "option_4": "Nickel",
+          "correct_answer": 2,
+          "category": "Recycling and the energy transition",
+          "note": "Nd2Fe14B magnets power everything from headphones to wind-turbine generators.",
+          "source": "https://en.wikipedia.org/wiki/Neodymium_magnet"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "questions": [
+        {
+          "id": 127,
+          "question": "Gold's chemical symbol Au comes from which Latin word?",
+          "option_1": "Aurum",
+          "option_2": "Argentum, the root of Ag",
+          "option_3": "Ferrum, the root of Fe",
+          "option_4": "Platina, meaning little silver",
+          "correct_answer": 1,
+          "category": "Precious metals",
+          "note": "Aurum means shining dawn.",
+          "source": "https://en.wikipedia.org/wiki/Gold"
+        },
+        {
+          "id": 128,
+          "question": "Aqua regia can dissolve gold because it mixes nitric acid with which other acid?",
+          "option_1": "Sulfuric acid, in equal parts",
+          "option_2": "Hydrochloric acid",
+          "option_3": "Phosphoric acid, in three parts",
+          "option_4": "Acetic acid",
+          "correct_answer": 2,
+          "category": "Precious metals",
+          "note": "Typically three parts hydrochloric acid to one part nitric acid.",
+          "source": "https://en.wikipedia.org/wiki/Aqua_regia"
+        },
+        {
+          "id": 129,
+          "question": "Which metal is the densest stable element, slightly denser than iridium?",
+          "option_1": "Platinum",
+          "option_2": "Gold",
+          "option_3": "Osmium",
+          "option_4": "Iridium",
+          "correct_answer": 3,
+          "category": "Precious metals",
+          "note": "Osmium is about twice as dense as lead.",
+          "source": "https://en.wikipedia.org/wiki/Osmium"
+        },
+        {
+          "id": 130,
+          "question": "'Fine silver' used in bullion and investment bars is what purity?",
+          "option_1": "92.5%",
+          "option_2": "95.8%, the Britannia standard",
+          "option_3": "90.0%, the old coin standard",
+          "option_4": "99.9%",
+          "correct_answer": 4,
+          "category": "Precious metals",
+          "note": "Sterling silver, by contrast, is 92.5% pure.",
+          "source": "https://en.wikipedia.org/wiki/Silver"
+        },
+        {
+          "id": 131,
+          "question": "Car catalytic converters that clean exhaust gases use which precious metals as catalysts?",
+          "option_1": "Gold, silver and copper",
+          "option_2": "Platinum, palladium and rhodium",
+          "option_3": "Nickel, cobalt and chromium",
+          "option_4": "Iridium, osmium and rhenium",
+          "correct_answer": 2,
+          "category": "Precious metals",
+          "note": "They convert harmful gases into less harmful ones.",
+          "source": "https://en.wikipedia.org/wiki/Catalytic_converter"
+        },
+        {
+          "id": 132,
+          "question": "Low-grade gold ores are treated industrially by leaching gold out with a dilute solution of?",
+          "option_1": "Sodium chloride, plain brine",
+          "option_2": "Sodium sulfide",
+          "option_3": "Sodium hydroxide, a strong alkali",
+          "option_4": "Sodium cyanide",
+          "correct_answer": 4,
+          "category": "Precious metals",
+          "note": "Cyanidation is the main hydrometallurgical technique for gold.",
+          "source": "https://en.wikipedia.org/wiki/Gold_cyanidation"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "questions": [
+        {
+          "id": 133,
+          "question": "Meteoric iron, worked by ancient peoples before smelting, is iron naturally alloyed mostly with?",
+          "option_1": "Cobalt",
+          "option_2": "Nickel",
+          "option_3": "Chromium, like stainless steel",
+          "option_4": "Manganese",
+          "correct_answer": 2,
+          "category": "Ancient and historic metallurgy",
+          "note": "Most iron meteorites are iron-nickel alloys.",
+          "source": "https://en.wikipedia.org/wiki/Meteoric_iron"
+        },
+        {
+          "id": 134,
+          "question": "The Bronze Age began when people learned to smelt and alloy which metal?",
+          "option_1": "Iron",
+          "option_2": "Zinc, from calamine",
+          "option_3": "Copper",
+          "option_4": "Lead, from galena",
+          "correct_answer": 3,
+          "category": "Ancient and historic metallurgy",
+          "note": "Bronze is copper alloyed mainly with tin.",
+          "source": "https://en.wikipedia.org/wiki/Bronze_Age"
+        },
+        {
+          "id": 135,
+          "question": "A bloomery was an early type of furnace used to smelt which metal?",
+          "option_1": "Iron",
+          "option_2": "Copper",
+          "option_3": "Tin",
+          "option_4": "Gold",
+          "correct_answer": 1,
+          "category": "Ancient and historic metallurgy",
+          "note": "It produced a spongy mass called a bloom, later hammered into shape.",
+          "source": "https://en.wikipedia.org/wiki/Bloomery"
+        },
+        {
+          "id": 136,
+          "question": "Damascus steel blades are famous for a distinctive surface pattern of?",
+          "option_1": "A perfect mirror polish",
+          "option_2": "Regular hexagonal pits",
+          "option_3": "Finely engraved symbols",
+          "option_4": "Flowing, wavy bands",
+          "correct_answer": 4,
+          "category": "Ancient and historic metallurgy",
+          "note": "The pattern comes from the steel's internal layered structure.",
+          "source": "https://en.wikipedia.org/wiki/Damascus_steel"
+        },
+        {
+          "id": 137,
+          "question": "Gold, silver and copper are called 'native metals' because they?",
+          "option_1": "Are always found in river beds",
+          "option_2": "Cannot be alloyed with anything else",
+          "option_3": "Occur in nature in pure metallic form",
+          "option_4": "Were the first metals named in Latin",
+          "correct_answer": 3,
+          "category": "Ancient and historic metallurgy",
+          "note": "Most metals occur only as compounds in ores.",
+          "source": "https://en.wikipedia.org/wiki/Native_metal"
+        },
+        {
+          "id": 138,
+          "question": "The old name 'quicksilver' refers to which metal?",
+          "option_1": "Mercury",
+          "option_2": "Silver",
+          "option_3": "Tin",
+          "option_4": "Aluminium",
+          "correct_answer": 1,
+          "category": "Ancient and historic metallurgy",
+          "note": "Quicksilver means living silver, a nod to how it moves.",
+          "source": "https://en.wikipedia.org/wiki/Mercury_%28element%29"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "questions": [
+        {
+          "id": 139,
+          "question": "Alnico permanent magnets are alloys of aluminium, nickel and which other metal?",
+          "option_1": "Copper",
+          "option_2": "Zinc, like in brass",
+          "option_3": "Cobalt",
+          "option_4": "Chromium, like in stainless steel",
+          "correct_answer": 3,
+          "category": "Magnetic and electrical materials",
+          "note": "The name Alnico comes from Al, Ni and Co.",
+          "source": "https://en.wikipedia.org/wiki/Alnico"
+        },
+        {
+          "id": 140,
+          "question": "Permalloy, used where very high magnetic permeability is needed, is an alloy of nickel and?",
+          "option_1": "Copper, in equal parts",
+          "option_2": "Tungsten, for heat resistance",
+          "option_3": "Tin, at about one fifth",
+          "option_4": "Iron",
+          "correct_answer": 4,
+          "category": "Magnetic and electrical materials",
+          "note": "Common grades are about 80% nickel and 20% iron.",
+          "source": "https://en.wikipedia.org/wiki/Permalloy"
+        },
+        {
+          "id": 141,
+          "question": "Above its Curie temperature, a ferromagnetic material becomes?",
+          "option_1": "Superconducting",
+          "option_2": "Paramagnetic",
+          "option_3": "Diamagnetic",
+          "option_4": "Antiferromagnetic",
+          "correct_answer": 2,
+          "category": "Magnetic and electrical materials",
+          "note": "It loses its permanent magnetism until cooled again.",
+          "source": "https://en.wikipedia.org/wiki/Curie_temperature"
+        },
+        {
+          "id": 142,
+          "question": "Mu-metal enclosures shield sensitive electronic equipment from?",
+          "option_1": "Static magnetic fields",
+          "option_2": "Radio waves",
+          "option_3": "Cosmic rays",
+          "option_4": "Electric fields",
+          "correct_answer": 1,
+          "category": "Magnetic and electrical materials",
+          "note": "Its very high permeability diverts field lines around the interior.",
+          "source": "https://en.wikipedia.org/wiki/Mu-metal"
+        },
+        {
+          "id": 143,
+          "question": "Samarium-cobalt magnets are chosen over neodymium magnets mainly when the application?",
+          "option_1": "Must work at high temperatures",
+          "option_2": "Needs the lowest possible cost",
+          "option_3": "Must flex without breaking",
+          "option_4": "Needs to be water-resistant",
+          "correct_answer": 1,
+          "category": "Magnetic and electrical materials",
+          "note": "They keep their magnetism to a much higher temperature.",
+          "source": "https://en.wikipedia.org/wiki/Samarium%E2%80%93cobalt_magnet"
+        },
+        {
+          "id": 144,
+          "question": "The cores of power transformers are built from thin insulated laminations mainly to reduce?",
+          "option_1": "Hysteresis noise and hum",
+          "option_2": "Copper use in the windings",
+          "option_3": "Overall weight",
+          "option_4": "Eddy current losses",
+          "correct_answer": 4,
+          "category": "Magnetic and electrical materials",
+          "note": "The insulated layers break up circulating currents.",
+          "source": "https://en.wikipedia.org/wiki/Electrical_steel"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "questions": [
+        {
+          "id": 145,
+          "question": "Which surface-hardening treatment diffuses nitrogen into steel at relatively low temperatures?",
+          "option_1": "Carburizing",
+          "option_2": "Annealing",
+          "option_3": "Galvanizing",
+          "option_4": "Nitriding",
+          "correct_answer": 4,
+          "category": "Surface engineering and coatings",
+          "note": "It needs no quench, so distortion stays low.",
+          "source": "https://en.wikipedia.org/wiki/Nitriding"
+        },
+        {
+          "id": 146,
+          "question": "Electroplating deposits a thin metal coating onto a part using?",
+          "option_1": "An electric current",
+          "option_2": "High-pressure spray",
+          "option_3": "A hot molten dip",
+          "option_4": "A chemical vapor",
+          "correct_answer": 1,
+          "category": "Surface engineering and coatings",
+          "note": "The part is made the cathode in an electrolytic cell.",
+          "source": "https://en.wikipedia.org/wiki/Electroplating"
+        },
+        {
+          "id": 147,
+          "question": "Shot peening a metal surface improves its fatigue life mainly by introducing?",
+          "option_1": "Tensile residual stresses",
+          "option_2": "A harder alloyed layer",
+          "option_3": "Compressive residual stresses",
+          "option_4": "A polished mirror finish",
+          "correct_answer": 3,
+          "category": "Surface engineering and coatings",
+          "note": "Tiny spherical media strike the surface like a peen hammer.",
+          "source": "https://en.wikipedia.org/wiki/Shot_peening"
+        },
+        {
+          "id": 148,
+          "question": "Physical vapor deposition (PVD) applies a thin coating by?",
+          "option_1": "Vaporizing the coating in vacuum",
+          "option_2": "Brushing on molten metal in layers",
+          "option_3": "Baking on a polymer film",
+          "option_4": "Electrolysis in a salt bath",
+          "correct_answer": 1,
+          "category": "Surface engineering and coatings",
+          "note": "The vapor condenses on the part as a thin film.",
+          "source": "https://en.wikipedia.org/wiki/Physical_vapor_deposition"
+        },
+        {
+          "id": 149,
+          "question": "Parkerizing protects gun steel from corrosion with a conversion coating of?",
+          "option_1": "Chromium oxide, like on stainless",
+          "option_2": "Nickel sulfide, for hardness",
+          "option_3": "Copper carbonate patina",
+          "option_4": "Zinc or manganese phosphate",
+          "correct_answer": 4,
+          "category": "Surface engineering and coatings",
+          "note": "The phosphate layer also holds oil.",
+          "source": "https://en.wikipedia.org/wiki/Phosphate_conversion_coating"
+        },
+        {
+          "id": 150,
+          "question": "Thermal spraying coats a surface by?",
+          "option_1": "Soaking in a hot salt bath",
+          "option_2": "Propelling molten or heated particles onto it",
+          "option_3": "Rubbing on metal paste and firing",
+          "option_4": "Growing crystals from solution",
+          "correct_answer": 2,
+          "category": "Surface engineering and coatings",
+          "note": "Coatings can be metals, alloys or ceramics.",
+          "source": "https://en.wikipedia.org/wiki/Thermal_spraying"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "questions": [
+        {
+          "id": 151,
+          "question": "Dye penetrant inspection can only find defects that are?",
+          "option_1": "Open to the surface",
+          "option_2": "Deep inside the metal",
+          "option_3": "Magnetic in nature, like iron",
+          "option_4": "Hidden under paint",
+          "correct_answer": 1,
+          "category": "Failure analysis and inspection",
+          "note": "The dye seeps into surface-breaking cracks by capillary action.",
+          "source": "https://en.wikipedia.org/wiki/Dye_penetrant_inspection"
+        },
+        {
+          "id": 152,
+          "question": "Ultrasonic testing finds internal flaws in metal parts using?",
+          "option_1": "X-rays, like medical imaging",
+          "option_2": "Microwaves reflected off flaws",
+          "option_3": "High-frequency sound waves",
+          "option_4": "Laser beams scanned across",
+          "correct_answer": 3,
+          "category": "Failure analysis and inspection",
+          "note": "Echoes from flaws are timed and located.",
+          "source": "https://en.wikipedia.org/wiki/Ultrasonic_testing"
+        },
+        {
+          "id": 153,
+          "question": "Eddy current testing for cracks works only on materials that are?",
+          "option_1": "Magnetic, like plain carbon steel",
+          "option_2": "Hot enough to glow faintly",
+          "option_3": "Transparent to radio waves",
+          "option_4": "Electrically conductive",
+          "correct_answer": 4,
+          "category": "Failure analysis and inspection",
+          "note": "A coil induces circulating currents in the part.",
+          "source": "https://en.wikipedia.org/wiki/Eddy-current_testing"
+        },
+        {
+          "id": 154,
+          "question": "Compared with a ductile fracture, a brittle fracture surface in metal typically looks?",
+          "option_1": "Deeply necked and fibrous",
+          "option_2": "Flat and granular or crystalline",
+          "option_3": "Smooth and mirror-polished",
+          "option_4": "Partly molten at the edges",
+          "correct_answer": 2,
+          "category": "Failure analysis and inspection",
+          "note": "There is little or no plastic deformation.",
+          "source": "https://en.wikipedia.org/wiki/Fracture"
+        },
+        {
+          "id": 155,
+          "question": "Radiographic testing images the inside of a weld using?",
+          "option_1": "High-frequency ultrasound pulses",
+          "option_2": "X-rays or gamma rays",
+          "option_3": "Infrared thermal cameras",
+          "option_4": "Visible light",
+          "correct_answer": 2,
+          "category": "Failure analysis and inspection",
+          "note": "The radiation exposes a film or detector behind the part.",
+          "source": "https://en.wikipedia.org/wiki/Industrial_radiography"
+        },
+        {
+          "id": 156,
+          "question": "At the ductile-to-brittle transition temperature, a steel's impact toughness?",
+          "option_1": "Reaches its maximum value",
+          "option_2": "Stays roughly constant",
+          "option_3": "Drops sharply as temperature falls",
+          "option_4": "Briefly doubles before falling",
+          "correct_answer": 3,
+          "category": "Failure analysis and inspection",
+          "note": "Below it the steel can shatter rather than bend.",
+          "source": "https://en.wikipedia.org/wiki/Ductility"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "questions": [
+        {
+          "id": 157,
+          "question": "Which metal has the highest melting point of all metals?",
+          "option_1": "Iron, at 1538 °C",
+          "option_2": "Platinum, at 1768 °C",
+          "option_3": "Tungsten",
+          "option_4": "Titanium, at 1668 °C",
+          "correct_answer": 3,
+          "category": "Refractory and high-temperature metals",
+          "note": "Tungsten melts at 3422 °C.",
+          "source": "https://en.wikipedia.org/wiki/Tungsten"
+        },
+        {
+          "id": 158,
+          "question": "The glowing filaments of classic incandescent light bulbs are made of?",
+          "option_1": "Tungsten",
+          "option_2": "Copper",
+          "option_3": "Nichrome",
+          "option_4": "Steel",
+          "correct_answer": 1,
+          "category": "Refractory and high-temperature metals",
+          "note": "Tungsten's high melting point lets it glow white-hot.",
+          "source": "https://en.wikipedia.org/wiki/Incandescent_light_bulb"
+        },
+        {
+          "id": 159,
+          "question": "Which metal is the main ingredient of the capacitors packed into phones and computers?",
+          "option_1": "Cobalt, for its oxide layer",
+          "option_2": "Tantalum",
+          "option_3": "Lead, for its density",
+          "option_4": "Zinc, for its low cost",
+          "correct_answer": 2,
+          "category": "Refractory and high-temperature metals",
+          "note": "Its stable oxide layer stores charge in a tiny volume.",
+          "source": "https://en.wikipedia.org/wiki/Tantalum"
+        },
+        {
+          "id": 160,
+          "question": "The refractory metals class includes tungsten, molybdenum, tantalum, niobium and?",
+          "option_1": "Cadmium",
+          "option_2": "Sodium",
+          "option_3": "Tin",
+          "option_4": "Rhenium",
+          "correct_answer": 4,
+          "category": "Refractory and high-temperature metals",
+          "note": "They all have very high melting points and good wear resistance.",
+          "source": "https://en.wikipedia.org/wiki/Refractory_metals"
+        },
+        {
+          "id": 161,
+          "question": "In cemented carbide cutting tools, a few percent of cobalt metal acts as?",
+          "option_1": "A binder holding the carbide grains",
+          "option_2": "The abrasive grit",
+          "option_3": "A rust-proof surface coating",
+          "option_4": "A built-in coolant",
+          "correct_answer": 1,
+          "category": "Refractory and high-temperature metals",
+          "note": "The tools are made by sintering tungsten carbide powder with cobalt.",
+          "source": "https://en.wikipedia.org/wiki/Cemented_carbide"
+        },
+        {
+          "id": 162,
+          "question": "Molybdenum is added to alloy steels mainly to improve?",
+          "option_1": "Colour and polish",
+          "option_2": "Electrical conductivity",
+          "option_3": "Strength and hardness at high temperatures",
+          "option_4": "Ease of welding",
+          "correct_answer": 3,
+          "category": "Refractory and high-temperature metals",
+          "note": "It also raises resistance to corrosion and wear.",
+          "source": "https://en.wikipedia.org/wiki/Molybdenum"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "questions": [
+        {
+          "id": 163,
+          "question": "Most orthopaedic bone plates, screws and hip joints are made of which metal or its alloys?",
+          "option_1": "Lead",
+          "option_2": "Copper, for its antisepsis",
+          "option_3": "Magnesium, for lightness",
+          "option_4": "Titanium",
+          "correct_answer": 4,
+          "category": "Metals in medicine",
+          "note": "Titanium is strong, light and well tolerated by the body.",
+          "source": "https://en.wikipedia.org/wiki/Titanium"
+        },
+        {
+          "id": 164,
+          "question": "Nitinol stents can expand to their set shape inside an artery because the alloy has?",
+          "option_1": "Superconductivity",
+          "option_2": "Shape memory",
+          "option_3": "Strong permanent magnetism",
+          "option_4": "Very high density",
+          "correct_answer": 2,
+          "category": "Metals in medicine",
+          "note": "Body heat triggers the shape-memory effect.",
+          "source": "https://en.wikipedia.org/wiki/Nickel_titanium"
+        },
+        {
+          "id": 165,
+          "question": "Traditional dental amalgam fillings are made of silver, tin and copper mixed with which liquid metal?",
+          "option_1": "Mercury",
+          "option_2": "Gallium",
+          "option_3": "Sodium",
+          "option_4": "Potassium",
+          "correct_answer": 1,
+          "category": "Metals in medicine",
+          "note": "The mixture sets hard inside the prepared tooth.",
+          "source": "https://en.wikipedia.org/wiki/Amalgam_%28dentistry%29"
+        },
+        {
+          "id": 166,
+          "question": "Surgical implants are commonly made from which grade of stainless steel?",
+          "option_1": "304, the kitchen grade",
+          "option_2": "430, the decorative grade",
+          "option_3": "316L",
+          "option_4": "440C, the knife grade",
+          "correct_answer": 3,
+          "category": "Metals in medicine",
+          "note": "The molybdenum in 316L improves corrosion resistance in body fluids.",
+          "source": "https://en.wikipedia.org/wiki/Surgical_stainless_steel"
+        },
+        {
+          "id": 167,
+          "question": "Cobalt-chromium alloys are chosen for artificial hip and knee joints mainly because they are?",
+          "option_1": "Magnetic and easy to image on scans",
+          "option_2": "Cheap and easy to cast",
+          "option_3": "Radiopaque on X-rays",
+          "option_4": "Wear-resistant and biocompatible",
+          "correct_answer": 4,
+          "category": "Metals in medicine",
+          "note": "They withstand millions of loading cycles in the body.",
+          "source": "https://en.wikipedia.org/wiki/Cobalt-chrome"
+        },
+        {
+          "id": 168,
+          "question": "Osseointegration, key to dental implants, means bone tissue does what with the titanium surface?",
+          "option_1": "Grows a fibrous capsule around it",
+          "option_2": "Bonds directly to it",
+          "option_3": "Slowly rejects and expels it",
+          "option_4": "Partly dissolves it",
+          "correct_answer": 2,
+          "category": "Metals in medicine",
+          "note": "The direct bone-to-implant bond anchors the implant.",
+          "source": "https://en.wikipedia.org/wiki/Osseointegration"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "date": "2026-11-22",
-   "questions": [
-    {
-     "id": 7,
-     "question": "Which mineral is the main ore of iron?",
-     "option_1": "Bauxite",
-     "option_2": "Galena",
-     "option_3": "Hematite",
-     "option_4": "Chalcopyrite",
-     "correct_answer": 3,
-     "category": "Iron and steel",
-     "note": "Hematite (Fe2O3) is the main ore of iron; bauxite is the ore of aluminium.",
-     "source": "https://en.wikipedia.org/wiki/Hematite"
-    },
-    {
-     "id": 8,
-     "question": "Cast iron typically contains how much carbon?",
-     "option_1": "More than 2%",
-     "option_2": "0.1-0.3%",
-     "option_3": "Less than 0.05%",
-     "option_4": "Exactly 0%",
-     "correct_answer": 1,
-     "category": "Iron and steel",
-     "note": "Cast iron has more than 2% carbon, which makes it hard but brittle; steel has less.",
-     "source": "https://en.wikipedia.org/wiki/Cast_iron"
-    },
-    {
-     "id": 9,
-     "question": "Stainless steels contain a minimum of about how much chromium?",
-     "option_1": "1.5%",
-     "option_2": "10.5%",
-     "option_3": "25%",
-     "option_4": "50%",
-     "correct_answer": 2,
-     "category": "Iron and steel",
-     "note": "At least about 10.5% chromium is needed to form the protective surface layer.",
-     "source": "https://en.wikipedia.org/wiki/Stainless_steel"
-    },
-    {
-     "id": 10,
-     "question": "In a blast furnace, what is the main role of coke?",
-     "option_1": "A flux that removes impurities from the melt",
-     "option_2": "A reducing agent for the iron ore",
-     "option_3": "A coolant for the furnace",
-     "option_4": "A lining material for the furnace",
-     "correct_answer": 2,
-     "category": "Iron and steel",
-     "note": "Coke (carbon) reduces the iron oxide to molten iron and also burns as fuel.",
-     "source": "https://en.wikipedia.org/wiki/Blast_furnace"
-    },
-    {
-     "id": 11,
-     "question": "In basic oxygen steelmaking, what is blown into molten pig iron to lower its carbon content?",
-     "option_1": "Compressed air",
-     "option_2": "Superheated steam",
-     "option_3": "Nitrogen",
-     "option_4": "Oxygen",
-     "correct_answer": 4,
-     "category": "Iron and steel",
-     "note": "Pure oxygen blown through the melt burns off excess carbon, turning pig iron into steel.",
-     "source": "https://en.wikipedia.org/wiki/Basic_oxygen_steelmaking"
-    },
-    {
-     "id": 12,
-     "question": "Wrought iron is best described as iron with what?",
-     "option_1": "Very low carbon content",
-     "option_2": "High carbon content",
-     "option_3": "Added chromium",
-     "option_4": "Added nickel and chromium",
-     "correct_answer": 1,
-     "category": "Iron and steel",
-     "note": "Wrought iron has less than about 0.05% carbon plus fibrous slag, making it soft and easy to forge.",
-     "source": "https://en.wikipedia.org/wiki/Wrought_iron"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-23",
-   "questions": [
-    {
-     "id": 13,
-     "question": "The eutectoid temperature in the iron-carbon diagram is about?",
-     "option_1": "527 °C",
-     "option_2": "727 °C",
-     "option_3": "912 °C",
-     "option_4": "1147 °C",
-     "correct_answer": 2,
-     "category": "Inside steel: phases and heat treatment",
-     "note": "At 727 °C austenite of eutectoid composition transforms into pearlite.",
-     "source": "https://en.wikipedia.org/wiki/Pearlite"
-    },
-    {
-     "id": 14,
-     "question": "Pearlite has a lamellar structure made of alternating layers of?",
-     "option_1": "Ferrite and cementite",
-     "option_2": "Austenite and martensite",
-     "option_3": "Ferrite and austenite",
-     "option_4": "Cementite and graphite",
-     "correct_answer": 1,
-     "category": "Inside steel: phases and heat treatment",
-     "note": "Pearlite is roughly 87% soft ferrite and 13% hard cementite in layers.",
-     "source": "https://en.wikipedia.org/wiki/Pearlite"
-    },
-    {
-     "id": 15,
-     "question": "The eutectoid composition of steel is about how much carbon?",
-     "option_1": "0.022%",
-     "option_2": "0.25%",
-     "option_3": "0.76%",
-     "option_4": "4.3%",
-     "correct_answer": 3,
-     "category": "Inside steel: phases and heat treatment",
-     "note": "A steel with 0.76% carbon transforms entirely into pearlite at the eutectoid temperature.",
-     "source": "https://en.wikipedia.org/wiki/Pearlite"
-    },
-    {
-     "id": 16,
-     "question": "Martensite forms in carbon steels when austenite is?",
-     "option_1": "Slowly cooled in the furnace",
-     "option_2": "Heated above 1500 °C",
-     "option_3": "Rapidly quenched",
-     "option_4": "Held at 600 °C for days",
-     "correct_answer": 3,
-     "category": "Inside steel: phases and heat treatment",
-     "note": "Quenching is so fast that carbon atoms cannot escape, trapping them in a hard, strained structure.",
-     "source": "https://en.wikipedia.org/wiki/Martensite"
-    },
-    {
-     "id": 17,
-     "question": "Austenite (gamma iron) has which crystal structure?",
-     "option_1": "Body-centered cubic",
-     "option_2": "Face-centered cubic",
-     "option_3": "Hexagonal close-packed",
-     "option_4": "Body-centered tetragonal",
-     "correct_answer": 2,
-     "category": "Inside steel: phases and heat treatment",
-     "note": "Above 912 °C iron switches from body-centered cubic to the face-centered cubic gamma form.",
-     "source": "https://en.wikipedia.org/wiki/Austenite"
-    },
-    {
-     "id": 18,
-     "question": "Annealing is a heat treatment used mainly to?",
-     "option_1": "Harden the surface",
-     "option_2": "Melt the metal completely",
-     "option_3": "Add carbon to the surface by carburizing",
-     "option_4": "Increase ductility and reduce hardness",
-     "correct_answer": 4,
-     "category": "Inside steel: phases and heat treatment",
-     "note": "Annealing softens the metal and relieves internal stresses, making it more workable.",
-     "source": "https://en.wikipedia.org/wiki/Annealing_(materials_science)"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "questions": [
-    {
-     "id": 19,
-     "question": "In the Hall-Héroult process, alumina dissolved in molten cryolite is treated how to extract aluminium?",
-     "option_1": "Roasted with coke",
-     "option_2": "Electrolysed",
-     "option_3": "Distilled under vacuum",
-     "option_4": "Leached with acid",
-     "correct_answer": 2,
-     "category": "Non-ferrous metals",
-     "note": "Electric current through the molten bath deposits aluminium metal at the cathode.",
-     "source": "https://en.wikipedia.org/wiki/Hall–Héroult_process"
-    },
-    {
-     "id": 20,
-     "question": "The Bayer process produces alumina from which ore?",
-     "option_1": "Hematite",
-     "option_2": "Magnetite",
-     "option_3": "Cassiterite",
-     "option_4": "Bauxite",
-     "correct_answer": 4,
-     "category": "Non-ferrous metals",
-     "note": "Bauxite is digested in hot caustic soda, leaving alumina that feeds the Hall-Héroult cells.",
-     "source": "https://en.wikipedia.org/wiki/Bayer_process"
-    },
-    {
-     "id": 21,
-     "question": "The Kroll process is the main industrial method for producing which metal?",
-     "option_1": "Magnesium",
-     "option_2": "Zinc",
-     "option_3": "Titanium",
-     "option_4": "Nickel",
-     "correct_answer": 3,
-     "category": "Non-ferrous metals",
-     "note": "Titanium tetrachloride is reduced with magnesium to give titanium sponge.",
-     "source": "https://en.wikipedia.org/wiki/Kroll_process"
-    },
-    {
-     "id": 22,
-     "question": "Pure copper for electrical use is produced at the final stage by?",
-     "option_1": "Electrolytic refining",
-     "option_2": "Zone melting",
-     "option_3": "Vacuum distillation",
-     "option_4": "Roasting",
-     "correct_answer": 1,
-     "category": "Non-ferrous metals",
-     "note": "Electrorefining deposits copper of about 99.99% purity at the cathode.",
-     "source": "https://en.wikipedia.org/wiki/Copper_extraction"
-    },
-    {
-     "id": 23,
-     "question": "Duralumin, one of the earliest age-hardenable alloys used in aircraft, is aluminium alloyed mainly with?",
-     "option_1": "Zinc",
-     "option_2": "Magnesium",
-     "option_3": "Lithium",
-     "option_4": "Copper",
-     "correct_answer": 4,
-     "category": "Non-ferrous metals",
-     "note": "Duralumin is a classic aluminium-copper alloy that gains strength as fine precipitates form.",
-     "source": "https://en.wikipedia.org/wiki/Duralumin"
-    },
-    {
-     "id": 24,
-     "question": "Galvanization protects steel or iron from rusting by coating it with?",
-     "option_1": "Copper",
-     "option_2": "Zinc",
-     "option_3": "Chromium",
-     "option_4": "Nickel",
-     "correct_answer": 2,
-     "category": "Non-ferrous metals",
-     "note": "The zinc coating shields the steel and corrodes sacrificially in its place.",
-     "source": "https://en.wikipedia.org/wiki/Galvanization"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "questions": [
-    {
-     "id": 25,
-     "question": "The Charpy V-notch test measures what property of a material?",
-     "option_1": "Resistance to permanent surface indentation",
-     "option_2": "Energy absorbed during fracture",
-     "option_3": "Electrical conductivity",
-     "option_4": "Density",
-     "correct_answer": 2,
-     "category": "Testing and properties",
-     "note": "A swinging pendulum breaks the notched sample; the energy it loses is the material's toughness.",
-     "source": "https://en.wikipedia.org/wiki/Charpy_impact_test"
-    },
-    {
-     "id": 26,
-     "question": "The ultimate tensile strength (UTS) is?",
-     "option_1": "The stress at which a material starts to deform permanently under load",
-     "option_2": "The stress at fracture under impact",
-     "option_3": "The maximum stress a material can withstand while being stretched",
-     "option_4": "The stress a material can bear forever",
-     "correct_answer": 3,
-     "category": "Testing and properties",
-     "note": "UTS is the peak of the stress-strain curve, the highest load the material can take in tension.",
-     "source": "https://en.wikipedia.org/wiki/Ultimate_tensile_strength"
-    },
-    {
-     "id": 27,
-     "question": "The Brinell hardness test presses what into the material's surface?",
-     "option_1": "A diamond pyramid",
-     "option_2": "A sharp steel cone",
-     "option_3": "A tungsten carbide ball",
-     "option_4": "A sapphire needle",
-     "correct_answer": 3,
-     "category": "Testing and properties",
-     "note": "A hard ball (usually tungsten carbide) is pushed in under a set load; the dent size gives the hardness.",
-     "source": "https://en.wikipedia.org/wiki/Brinell_scale"
-    },
-    {
-     "id": 28,
-     "question": "Fatigue failure in a material is caused by?",
-     "option_1": "A single sudden overload",
-     "option_2": "Exposure to high temperature only",
-     "option_3": "Contact with chemicals",
-     "option_4": "Repeated (cyclic) loading",
-     "correct_answer": 4,
-     "category": "Testing and properties",
-     "note": "Cracks start and grow under many load cycles, even at stresses below the ultimate strength.",
-     "source": "https://en.wikipedia.org/wiki/Fatigue_(material)"
-    },
-    {
-     "id": 29,
-     "question": "Creep is the tendency of a solid material to?",
-     "option_1": "Fracture suddenly without any applied load",
-     "option_2": "Deform slowly and permanently under stress",
-     "option_3": "Become magnetic over time",
-     "option_4": "Turn brittle from cold",
-     "correct_answer": 2,
-     "category": "Testing and properties",
-     "note": "Creep gets worse with time and temperature, which is why it matters in turbines and boilers.",
-     "source": "https://en.wikipedia.org/wiki/Creep_(deformation)"
-    },
-    {
-     "id": 30,
-     "question": "In a tensile test, ductility is commonly measured by?",
-     "option_1": "Percentage elongation at fracture",
-     "option_2": "Maximum load reached",
-     "option_3": "Hardness number",
-     "option_4": "Modulus of elasticity",
-     "correct_answer": 1,
-     "category": "Testing and properties",
-     "note": "How much the sample stretches before breaking, in percent, tells how ductile it is.",
-     "source": "https://en.wikipedia.org/wiki/Ductility"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "questions": [
-    {
-     "id": 31,
-     "question": "Rust forms when iron reacts with oxygen in the presence of?",
-     "option_1": "Carbon dioxide from the air",
-     "option_2": "Nitrogen",
-     "option_3": "Water or moisture",
-     "option_4": "Sulfur",
-     "correct_answer": 3,
-     "category": "Corrosion and joining",
-     "note": "Rust is a mix of iron oxides and hydroxides that needs both oxygen and moisture to form.",
-     "source": "https://en.wikipedia.org/wiki/Rust"
-    },
-    {
-     "id": 32,
-     "question": "Sacrificial anodes protecting ship hulls and pipelines are commonly made of?",
-     "option_1": "Copper, chromium or manganese",
-     "option_2": "Zinc, aluminium or magnesium",
-     "option_3": "Lead",
-     "option_4": "Tin",
-     "correct_answer": 2,
-     "category": "Corrosion and joining",
-     "note": "These metals are more active than steel, so they corrode first and spare the structure.",
-     "source": "https://en.wikipedia.org/wiki/Galvanic_anode"
-    },
-    {
-     "id": 33,
-     "question": "TIG (tungsten inert gas) welding uses which kind of electrode?",
-     "option_1": "A non-consumable tungsten electrode",
-     "option_2": "A consumable copper electrode",
-     "option_3": "A plain carbon rod",
-     "option_4": "A coated steel rod",
-     "correct_answer": 1,
-     "category": "Corrosion and joining",
-     "note": "The tungsten electrode does not melt; an inert gas shields the arc and the weld pool.",
-     "source": "https://en.wikipedia.org/wiki/Gas_tungsten_arc_welding"
-    },
-    {
-     "id": 34,
-     "question": "Traditional solder used to join electronic components is a fusible alloy of?",
-     "option_1": "Copper and zinc",
-     "option_2": "Aluminium and magnesium",
-     "option_3": "Tin and lead",
-     "option_4": "Silver and gold",
-     "correct_answer": 3,
-     "category": "Corrosion and joining",
-     "note": "Classic solder melts at low temperature to bond metal parts without melting them.",
-     "source": "https://en.wikipedia.org/wiki/Solder"
-    },
-    {
-     "id": 35,
-     "question": "Carburizing hardens the surface of steel by making it absorb which element while heated?",
-     "option_1": "Nitrogen",
-     "option_2": "Chromium",
-     "option_3": "Carbon",
-     "option_4": "Boron",
-     "correct_answer": 3,
-     "category": "Corrosion and joining",
-     "note": "Heating steel in a carbon-rich medium diffuses carbon into the surface so it can be hardened.",
-     "source": "https://en.wikipedia.org/wiki/Carburizing"
-    },
-    {
-     "id": 36,
-     "question": "In galvanic corrosion of two different metals in contact, which metal corrodes preferentially?",
-     "option_1": "The more noble (less active) metal",
-     "option_2": "The heavier metal",
-     "option_3": "The softer metal",
-     "option_4": "The more active (less noble) metal",
-     "correct_answer": 4,
-     "category": "Corrosion and joining",
-     "note": "The more active metal becomes the anode of the galvanic cell and corrodes first.",
-     "source": "https://en.wikipedia.org/wiki/Galvanic_corrosion"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "questions": [
-    {
-     "id": 37,
-     "question": "The iron pillar of Delhi is famous for what?",
-     "option_1": "Being made of stainless steel",
-     "option_2": "Resisting corrosion for over 1,600 years",
-     "option_3": "Being India's tallest pillar",
-     "option_4": "Containing traces of gold",
-     "correct_answer": 2,
-     "category": "Metallurgy in India and modern materials",
-     "note": "A protective film on its high-phosphorus iron has kept it nearly rust-free for centuries.",
-     "source": "https://en.wikipedia.org/wiki/Iron_pillar_of_Delhi"
-    },
-    {
-     "id": 38,
-     "question": "Wootz steel, a high-carbon crucible steel once famous worldwide, originated in?",
-     "option_1": "India",
-     "option_2": "China",
-     "option_3": "Persia",
-     "option_4": "Egypt",
-     "correct_answer": 1,
-     "category": "Metallurgy in India and modern materials",
-     "note": "Wootz steel was made in ancient India from the mid-1st millennium BC and traded widely.",
-     "source": "https://en.wikipedia.org/wiki/Wootz_steel"
-    },
-    {
-     "id": 39,
-     "question": "Which country produced more than half of the world's steel in 2023?",
-     "option_1": "India",
-     "option_2": "United States",
-     "option_3": "Japan",
-     "option_4": "China",
-     "correct_answer": 4,
-     "category": "Metallurgy in India and modern materials",
-     "note": "China accounted for about 54% of world steel production in 2023.",
-     "source": "https://en.wikipedia.org/wiki/List_of_countries_by_steel_production"
-    },
-    {
-     "id": 40,
-     "question": "Nickel-based superalloys are the material of choice for which high-temperature application?",
-     "option_1": "Bridge cables",
-     "option_2": "Gas turbine blades in jet engines",
-     "option_3": "Ship propellers",
-     "option_4": "Railway tracks",
-     "correct_answer": 2,
-     "category": "Metallurgy in India and modern materials",
-     "note": "They keep their strength near their melting point, ideal for hot turbine sections.",
-     "source": "https://en.wikipedia.org/wiki/Superalloy"
-    },
-    {
-     "id": 41,
-     "question": "Nitinol, the shape-memory alloy, is made of nickel and which other metal in roughly equal atomic percentages?",
-     "option_1": "Titanium",
-     "option_2": "Aluminium",
-     "option_3": "Cobalt",
-     "option_4": "Chromium",
-     "correct_answer": 1,
-     "category": "Metallurgy in India and modern materials",
-     "note": "Nickel-titanium 'remembers' its shape and springs back when warmed.",
-     "source": "https://en.wikipedia.org/wiki/Nickel_titanium"
-    },
-    {
-     "id": 42,
-     "question": "Tata Iron and Steel Company (TISCO) was established in 1907 in which city?",
-     "option_1": "Bhilai",
-     "option_2": "Rourkela",
-     "option_3": "Jamshedpur",
-     "option_4": "Durgapur",
-     "correct_answer": 3,
-     "category": "Metallurgy in India and modern materials",
-     "note": "The company was established on 26 August 1907 in Jamshedpur.",
-     "source": "https://en.wikipedia.org/wiki/Tata_Steel"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "questions": [
-    {
-     "id": 43,
-     "question": "Chalcopyrite is the main ore of which metal?",
-     "option_1": "Zinc",
-     "option_2": "Lead",
-     "option_3": "Copper",
-     "option_4": "Nickel",
-     "correct_answer": 3,
-     "category": "Ores and minerals",
-     "note": "Chalcopyrite (copper iron sulfide, CuFeS2) is the most abundant copper ore mineral.",
-     "source": "https://en.wikipedia.org/wiki/Chalcopyrite"
-    },
-    {
-     "id": 44,
-     "question": "Cassiterite is the main ore of which metal?",
-     "option_1": "Tin",
-     "option_2": "Titanium",
-     "option_3": "Tantalum",
-     "option_4": "Tungsten",
-     "correct_answer": 1,
-     "category": "Ores and minerals",
-     "note": "Cassiterite is tin oxide (SnO2) and remains the most important source of tin.",
-     "source": "https://en.wikipedia.org/wiki/Cassiterite"
-    },
-    {
-     "id": 45,
-     "question": "Galena is the chief ore of which metal?",
-     "option_1": "Zinc",
-     "option_2": "Lead",
-     "option_3": "Bismuth",
-     "option_4": "Cadmium",
-     "correct_answer": 2,
-     "category": "Ores and minerals",
-     "note": "Galena is lead sulfide (PbS) and is also an important source of silver.",
-     "source": "https://en.wikipedia.org/wiki/Galena"
-    },
-    {
-     "id": 46,
-     "question": "Cinnabar has long been mined as the main ore of which metal?",
-     "option_1": "Antimony",
-     "option_2": "Arsenic",
-     "option_3": "Bismuth",
-     "option_4": "Mercury",
-     "correct_answer": 4,
-     "category": "Ores and minerals",
-     "note": "Cinnabar is mercury sulfide (HgS); its bright red form was ground into the pigment vermilion.",
-     "source": "https://en.wikipedia.org/wiki/Cinnabar"
-    },
-    {
-     "id": 47,
-     "question": "Magnetite, an important iron ore, has which chemical formula?",
-     "option_1": "FeO",
-     "option_2": "Fe2O3",
-     "option_3": "Fe3O4",
-     "option_4": "FeCO3",
-     "correct_answer": 3,
-     "category": "Ores and minerals",
-     "note": "Magnetite is ferrimagnetic, so it is naturally attracted to a magnet.",
-     "source": "https://en.wikipedia.org/wiki/Magnetite"
-    },
-    {
-     "id": 48,
-     "question": "Rutile is a major ore mineral of which metal?",
-     "option_1": "Titanium",
-     "option_2": "Zirconium",
-     "option_3": "Chromium",
-     "option_4": "Vanadium",
-     "correct_answer": 1,
-     "category": "Ores and minerals",
-     "note": "Rutile is titanium dioxide (TiO2), mined for white pigment as well as titanium metal.",
-     "source": "https://en.wikipedia.org/wiki/Rutile"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-29",
-   "questions": [
-    {
-     "id": 49,
-     "question": "In a blast furnace, limestone is charged mainly to?",
-     "option_1": "Cool the gases leaving the furnace top",
-     "option_2": "Add extra heat as the charge burns",
-     "option_3": "Form a fluid slag with impurities",
-     "option_4": "Increase the carbon content of iron",
-     "correct_answer": 3,
-     "category": "Extraction and refining",
-     "note": "Limestone acts as a flux; it combines with silica and ash so the slag can be tapped off.",
-     "source": "https://en.wikipedia.org/wiki/Blast_furnace"
-    },
-    {
-     "id": 50,
-     "question": "Roasting an ore means heating it strongly in the presence of?",
-     "option_1": "Steam",
-     "option_2": "Hydrogen",
-     "option_3": "Nitrogen",
-     "option_4": "Air",
-     "correct_answer": 4,
-     "category": "Extraction and refining",
-     "note": "During roasting the sulfide is converted to an oxide, often the step before smelting.",
-     "source": "https://en.wikipedia.org/wiki/Roasting_(metallurgy)"
-    },
-    {
-     "id": 51,
-     "question": "The Bessemer process removed carbon from pig iron by blowing what through the melt?",
-     "option_1": "Air",
-     "option_2": "Live steam",
-     "option_3": "Pure oxygen",
-     "option_4": "Natural gas",
-     "correct_answer": 1,
-     "category": "Extraction and refining",
-     "note": "Blowing air through molten pig iron burns out carbon; it was the first inexpensive way to mass-produce steel.",
-     "source": "https://en.wikipedia.org/wiki/Bessemer_process"
-    },
-    {
-     "id": 52,
-     "question": "The Mond process extracts and purifies which metal using a volatile carbonyl compound?",
-     "option_1": "Titanium",
-     "option_2": "Nickel",
-     "option_3": "Zinc",
-     "option_4": "Lead",
-     "correct_answer": 2,
-     "category": "Extraction and refining",
-     "note": "Carbon monoxide and nickel readily combine into a volatile complex that is decomposed back to deposit very pure nickel.",
-     "source": "https://en.wikipedia.org/wiki/Mond_process"
-    },
-    {
-     "id": 53,
-     "question": "In copper smelting, \"matte\" is a molten mixture mainly of?",
-     "option_1": "Copper and iron metals",
-     "option_2": "Copper and iron oxides",
-     "option_3": "Copper and iron sulfides",
-     "option_4": "Copper and iron silicates",
-     "correct_answer": 3,
-     "category": "Extraction and refining",
-     "note": "Matte goes to a final converting step, which produces blister copper.",
-     "source": "https://en.wikipedia.org/wiki/Matte_(metallurgy)"
-    },
-    {
-     "id": 54,
-     "question": "The name \"pig iron\" comes from?",
-     "option_1": "Its dirty grey colour right after casting",
-     "option_2": "Its traditional use in farm equipment",
-     "option_3": "The strong smell given off during casting",
-     "option_4": "Molds shaped like piglets by a sow",
-     "correct_answer": 4,
-     "category": "Extraction and refining",
-     "note": "The ingots branched off a central runner, resembling a litter of piglets nursing a sow.",
-     "source": "https://en.wikipedia.org/wiki/Pig_iron"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "questions": [
-    {
-     "id": 55,
-     "question": "Stainless steel resists rust because of a thin, self-repairing surface layer of?",
-     "option_1": "Vanadium oxide",
-     "option_2": "Iron oxide",
-     "option_3": "Chromium oxide",
-     "option_4": "Zinc oxide",
-     "correct_answer": 3,
-     "category": "Steels and alloy design",
-     "note": "The chromium in the steel forms a passive film that protects the metal and self-heals in air.",
-     "source": "https://en.wikipedia.org/wiki/Stainless_steel"
-    },
-    {
-     "id": 56,
-     "question": "High-speed steels stay hard even when red-hot mainly because they are alloyed with?",
-     "option_1": "Both copper and tin",
-     "option_2": "Lead, antimony and copper",
-     "option_3": "Both aluminium and silicon",
-     "option_4": "Tungsten and molybdenum",
-     "correct_answer": 4,
-     "category": "Steels and alloy design",
-     "note": "They withstand higher temperatures without losing hardness, so cutting tools can run faster.",
-     "source": "https://en.wikipedia.org/wiki/High-speed_steel"
-    },
-    {
-     "id": 57,
-     "question": "Invar, used where almost zero thermal expansion is needed, is iron alloyed with about 36% of?",
-     "option_1": "Nickel",
-     "option_2": "Cobalt",
-     "option_3": "Chromium",
-     "option_4": "Manganese",
-     "correct_answer": 1,
-     "category": "Steels and alloy design",
-     "note": "The grade called Invar 36 is about 36% nickel and 64% iron.",
-     "source": "https://en.wikipedia.org/wiki/Invar"
-    },
-    {
-     "id": 58,
-     "question": "Electrical steels in transformer cores are alloyed with which element to cut energy losses?",
-     "option_1": "Carbon",
-     "option_2": "Sulfur",
-     "option_3": "Silicon",
-     "option_4": "Phosphorus",
-     "correct_answer": 3,
-     "category": "Steels and alloy design",
-     "note": "Adding silicon raises resistivity, which reduces eddy-current losses in the core.",
-     "source": "https://en.wikipedia.org/wiki/Electrical_steel"
-    },
-    {
-     "id": 59,
-     "question": "Weathering steels such as Cor-Ten are designed to?",
-     "option_1": "Stay shiny for decades with no coating",
-     "option_2": "Form a stable, protective rust layer",
-     "option_3": "Resist all corrosion, even in seawater",
-     "option_4": "Soften slowly on exposure to rain",
-     "correct_answer": 2,
-     "category": "Steels and alloy design",
-     "note": "The adherent rust-like layer slows further attack, so bridges can be left unpainted.",
-     "source": "https://en.wikipedia.org/wiki/Weathering_steel"
-    },
-    {
-     "id": 60,
-     "question": "Manganese is added during steelmaking mainly to?",
-     "option_1": "Improve the surface polish of finished steel",
-     "option_2": "Raise the melting point of the steel bath",
-     "option_3": "Increase the magnetic response of the steel",
-     "option_4": "Fix sulfur and oxygen in harmless compounds",
-     "correct_answer": 4,
-     "category": "Steels and alloy design",
-     "note": "Manganese is essential to steelmaking for its sulfur-fixing, deoxidizing and alloying properties.",
-     "source": "https://en.wikipedia.org/wiki/Manganese"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "questions": [
-    {
-     "id": 61,
-     "question": "Work hardening (strain hardening) makes a metal?",
-     "option_1": "Stronger but less ductile",
-     "option_2": "Softer and more ductile",
-     "option_3": "Porous and easily fractured",
-     "option_4": "Chemically inert to moisture",
-     "correct_answer": 1,
-     "category": "Forming and finishing",
-     "note": "Bend a wire back and forth and it hardens where it bends, until it snaps.",
-     "source": "https://en.wikipedia.org/wiki/Work_hardening"
-    },
-    {
-     "id": 62,
-     "question": "In a steel mill, \"hot rolling\" is rolling done?",
-     "option_1": "Underwater, so the surface cools fast",
-     "option_2": "Above the recrystallization temperature",
-     "option_3": "Only after the steel is fully hardened",
-     "option_4": "Below room temperature",
-     "correct_answer": 2,
-     "category": "Forming and finishing",
-     "note": "Above the recrystallization temperature new grains form as the steel deforms, so it stays workable.",
-     "source": "https://en.wikipedia.org/wiki/Rolling_(metalworking)"
-    },
-    {
-     "id": 63,
-     "question": "In extrusion, metal is shaped by?",
-     "option_1": "Pushing it through a die opening",
-     "option_2": "Spinning it on a lathe at high speed",
-     "option_3": "Hammering it between shaped anvils",
-     "option_4": "Rolling it into thin wide sheets",
-     "correct_answer": 1,
-     "category": "Forming and finishing",
-     "note": "Extrusion makes long parts with a fixed cross-section, like aluminium window frames and tubes.",
-     "source": "https://en.wikipedia.org/wiki/Extrusion"
-    },
-    {
-     "id": 64,
-     "question": "Sintering in powder metallurgy bonds metal particles by?",
-     "option_1": "Melting them completely in a furnace",
-     "option_2": "Gluing them with a resin binder",
-     "option_3": "Heating below the melting point",
-     "option_4": "Dissolving them in a strong acid",
-     "correct_answer": 3,
-     "category": "Forming and finishing",
-     "note": "Atoms diffuse across the particle boundaries and fuse the compact without melting it.",
-     "source": "https://en.wikipedia.org/wiki/Sintering"
-    },
-    {
-     "id": 65,
-     "question": "Forging can make a part stronger mainly because it?",
-     "option_1": "Removes the alloying elements entirely",
-     "option_2": "Refines the grain and follows the part's shape",
-     "option_3": "Coats the part with a protective slag layer",
-     "option_4": "Cools the part very slowly in still air",
-     "correct_answer": 2,
-     "category": "Forming and finishing",
-     "note": "Etched forged parts show grain flow that follows the shape, which helps carry the load.",
-     "source": "https://en.wikipedia.org/wiki/Forging"
-    },
-    {
-     "id": 66,
-     "question": "Wire drawing thins a metal rod by?",
-     "option_1": "Rolling it repeatedly between flat plates",
-     "option_2": "Stretching it under infrared heat lamps",
-     "option_3": "Squeezing it flat in a hydraulic press",
-     "option_4": "Pulling it through a series of dies",
-     "correct_answer": 4,
-     "category": "Forming and finishing",
-     "note": "Repeated draws, with anneals to soften the metal in between, take rod down to fine wire.",
-     "source": "https://en.wikipedia.org/wiki/Wire_drawing"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "questions": [
-    {
-     "id": 67,
-     "question": "Magnesium is chosen for aircraft parts and laptop bodies mainly because it is?",
-     "option_1": "The cheapest of all metals",
-     "option_2": "The hardest light metal",
-     "option_3": "The lightest structural metal",
-     "option_4": "Immune to corrosion",
-     "correct_answer": 3,
-     "category": "Light and specialty alloys",
-     "note": "Magnesium has about two-thirds the density of aluminium.",
-     "source": "https://en.wikipedia.org/wiki/Magnesium"
-    },
-    {
-     "id": 68,
-     "question": "The widely used titanium alloy Ti-6Al-4V contains titanium, aluminium and?",
-     "option_1": "Vanadium",
-     "option_2": "Chromium",
-     "option_3": "Nickel",
-     "option_4": "Cobalt",
-     "correct_answer": 1,
-     "category": "Light and specialty alloys",
-     "note": "Ti-6Al-4V (Grade 5) is one of the most commonly used titanium alloys, with high strength and low density.",
-     "source": "https://en.wikipedia.org/wiki/Ti-6Al-4V"
-    },
-    {
-     "id": 69,
-     "question": "Aluminium-lithium alloys are used in modern airliners mainly because they are?",
-     "option_1": "Easier to weld than standard aerospace steel",
-     "option_2": "Lighter and stiffer than older aluminium alloys",
-     "option_3": "Immune to fatigue cracking",
-     "option_4": "Cheaper per kilogram than plain aluminium",
-     "correct_answer": 2,
-     "category": "Light and specialty alloys",
-     "note": "Each percent of lithium cuts density by about 3% and raises stiffness by about 5%.",
-     "source": "https://en.wikipedia.org/wiki/Aluminium-lithium_alloys"
-    },
-    {
-     "id": 70,
-     "question": "Monel, used in marine and chemical equipment, is an alloy of nickel mainly with?",
-     "option_1": "Aluminium",
-     "option_2": "Tin",
-     "option_3": "Lead",
-     "option_4": "Copper",
-     "correct_answer": 4,
-     "category": "Light and specialty alloys",
-     "note": "Monel is roughly two-thirds nickel and one-third copper and resists seawater well.",
-     "source": "https://en.wikipedia.org/wiki/Monel"
-    },
-    {
-     "id": 71,
-     "question": "Modern pewter, used for mugs and tableware, consists mostly of?",
-     "option_1": "Tin",
-     "option_2": "Lead",
-     "option_3": "Zinc",
-     "option_4": "Aluminium",
-     "correct_answer": 1,
-     "category": "Light and specialty alloys",
-     "note": "Modern pewter replaces lead with antimony and copper; a typical mix is about 92% tin.",
-     "source": "https://en.wikipedia.org/wiki/Pewter"
-    },
-    {
-     "id": 72,
-     "question": "Beryllium copper tools are chosen for work near flammable vapors because they?",
-     "option_1": "Are cheaper than steel",
-     "option_2": "Do not rust at all",
-     "option_3": "Are strongly non-magnetic",
-     "option_4": "Do not create sparks",
-     "correct_answer": 4,
-     "category": "Light and specialty alloys",
-     "note": "Beryllium copper is non-sparking, so it is used for tools in hazardous environments.",
-     "source": "https://en.wikipedia.org/wiki/Beryllium_copper"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "questions": [
-    {
-     "id": 73,
-     "question": "Pitting corrosion is especially dangerous because it?",
-     "option_1": "Only attacks surfaces that are painted",
-     "option_2": "Bores small holes with little metal loss",
-     "option_3": "Always stops by itself",
-     "option_4": "Occurs only in seawater or brines",
-     "correct_answer": 2,
-     "category": "Corrosion science",
-     "note": "A few deep pits can perforate a pipe or tank that still looks almost untouched.",
-     "source": "https://en.wikipedia.org/wiki/Pitting_corrosion"
-    },
-    {
-     "id": 74,
-     "question": "Stress corrosion cracking happens when a susceptible alloy faces?",
-     "option_1": "High heat alone at service temperature",
-     "option_2": "Tensile stress plus a corrosive environment",
-     "option_3": "Vibration in perfectly dry, clean air",
-     "option_4": "Tensile stress in completely dry air",
-     "correct_answer": 2,
-     "category": "Corrosion science",
-     "note": "Cracks can grow with little visible damage, leading to sudden failure.",
-     "source": "https://en.wikipedia.org/wiki/Stress_corrosion_cracking"
-    },
-    {
-     "id": 75,
-     "question": "Crevice corrosion typically starts?",
-     "option_1": "On freely exposed and painted surfaces",
-     "option_2": "Only at very high service temperatures",
-     "option_3": "Under gaskets, deposits and lap joints",
-     "option_4": "Inside evacuated vacuum chambers",
-     "correct_answer": 3,
-     "category": "Corrosion science",
-     "note": "Stagnant solution trapped in the crevice turns acidic and attacks the metal locally.",
-     "source": "https://en.wikipedia.org/wiki/Crevice_corrosion"
-    },
-    {
-     "id": 76,
-     "question": "Anodizing protects aluminium by?",
-     "option_1": "Painting it with an epoxy primer coat",
-     "option_2": "Plating it with a layer of zinc",
-     "option_3": "Dipping it in hot linseed oil",
-     "option_4": "Thickening its oxide film electrolytically",
-     "correct_answer": 4,
-     "category": "Corrosion science",
-     "note": "The anodized layer is integral with the metal and can be dyed in colors.",
-     "source": "https://en.wikipedia.org/wiki/Anodizing"
-    },
-    {
-     "id": 77,
-     "question": "Cathodic protection keeps a buried steel pipeline from rusting by making the pipe the?",
-     "option_1": "Cathode of an electrochemical cell",
-     "option_2": "Anode of an electrochemical cell",
-     "option_3": "Electrolyte of the cell",
-     "option_4": "Insulator in the grounding circuit",
-     "correct_answer": 1,
-     "category": "Corrosion science",
-     "note": "It is done with a sacrificial metal or an impressed current system.",
-     "source": "https://en.wikipedia.org/wiki/Cathodic_protection"
-    },
-    {
-     "id": 78,
-     "question": "Intergranular corrosion in sensitized stainless steel is caused by?",
-     "option_1": "Abnormal grain growth during annealing",
-     "option_2": "Hydrogen trapped at non-metallic inclusions",
-     "option_3": "Chromium carbides forming at the grain boundaries",
-     "option_4": "Excess nickel concentrated near the surface",
-     "correct_answer": 3,
-     "category": "Corrosion science",
-     "note": "The carbides deplete chromium next to the grain boundaries, leaving paths for attack.",
-     "source": "https://en.wikipedia.org/wiki/Intergranular_corrosion"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "questions": [
-    {
-     "id": 79,
-     "question": "The Bhilai Steel Plant was set up in the 1950s with the collaboration of which country?",
-     "option_1": "The United States",
-     "option_2": "The Soviet Union",
-     "option_3": "West Germany",
-     "option_4": "Japan",
-     "correct_answer": 2,
-     "category": "Indian metallurgy and modern processes",
-     "note": "Bhilai, in Chhattisgarh, was established with Soviet collaboration and is India's first and main producer of steel rails.",
-     "source": "https://en.wikipedia.org/wiki/Bhilai_Steel_Plant"
-    },
-    {
-     "id": 80,
-     "question": "SAIL, India's largest government-owned steel producer, stands for?",
-     "option_1": "Steel Authority of India Limited",
-     "option_2": "Steel Association of Indian Mills",
-     "option_3": "State Aluminium and Iron Limited",
-     "option_4": "Steel Assembly of India Limited",
-     "correct_answer": 1,
-     "category": "Indian metallurgy and modern processes",
-     "note": "SAIL runs integrated steel plants at Bhilai, Bokaro, Rourkela, Durgapur and Burnpur.",
-     "source": "https://en.wikipedia.org/wiki/Steel_Authority_of_India"
-    },
-    {
-     "id": 81,
-     "question": "The Zawar mines in Rajasthan are known for ancient large-scale production of which metal?",
-     "option_1": "Gold",
-     "option_2": "Copper",
-     "option_3": "Iron",
-     "option_4": "Zinc",
-     "correct_answer": 4,
-     "category": "Indian metallurgy and modern processes",
-     "note": "Zawar smelted zinc in retorts centuries before industrial zinc production in Europe.",
-     "source": "https://en.wikipedia.org/wiki/Zawar"
-    },
-    {
-     "id": 82,
-     "question": "India is the world's largest producer of direct reduced iron, also called?",
-     "option_1": "Pig iron",
-     "option_2": "Cast iron",
-     "option_3": "Wrought iron",
-     "option_4": "Sponge iron",
-     "correct_answer": 4,
-     "category": "Indian metallurgy and modern processes",
-     "note": "Direct reduced iron is made by reducing iron ore below the melting point of iron.",
-     "source": "https://en.wikipedia.org/wiki/Direct_reduced_iron"
-    },
-    {
-     "id": 83,
-     "question": "An electric arc furnace makes steel mainly by melting?",
-     "option_1": "Iron ore pellets",
-     "option_2": "Beach sand",
-     "option_3": "Scrap steel",
-     "option_4": "Limestone",
-     "correct_answer": 3,
-     "category": "Indian metallurgy and modern processes",
-     "note": "Graphite electrodes strike an arc that melts the scrap charge for recycling into new steel.",
-     "source": "https://en.wikipedia.org/wiki/Electric_arc_furnace"
-    },
-    {
-     "id": 84,
-     "question": "Continuous casting solidifies molten steel directly into?",
-     "option_1": "Ingots in individual molds",
-     "option_2": "Slabs, blooms or billets",
-     "option_3": "Powder for sintering",
-     "option_4": "Railway rails",
-     "correct_answer": 2,
-     "category": "Indian metallurgy and modern processes",
-     "note": "Continuous casting skips ingot casting and is used for nearly all steel today.",
-     "source": "https://en.wikipedia.org/wiki/Continuous_casting"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-05",
-   "questions": [
-    {
-     "id": 85,
-     "question": "Tempering is done after quench-hardening steel mainly to?",
-     "option_1": "Melt out the impurities",
-     "option_2": "Reduce the brittleness",
-     "option_3": "Add carbon",
-     "option_4": "Remove all hardness",
-     "correct_answer": 2,
-     "category": "Heat treatment in practice",
-     "note": "Tempering reheats hardened steel below the eutectoid temperature to trade a little hardness for much less brittleness.",
-     "source": "https://en.wikipedia.org/wiki/Tempering_(metallurgy)"
-    },
-    {
-     "id": 86,
-     "question": "Quenching hot steel in oil instead of water cools it?",
-     "option_1": "More slowly",
-     "option_2": "More quickly",
-     "option_3": "At exactly the same rate",
-     "option_4": "Only at the surface",
-     "correct_answer": 1,
-     "category": "Heat treatment in practice",
-     "note": "Water pulls heat out faster than oil, so oil quenches are milder and kinder to crack-prone steels.",
-     "source": "https://en.wikipedia.org/wiki/Quenching"
-    },
-    {
-     "id": 87,
-     "question": "Normalizing cools hot steel in?",
-     "option_1": "A sealed furnace",
-     "option_2": "A water spray",
-     "option_3": "Undisturbed air",
-     "option_4": "An oil bath",
-     "correct_answer": 3,
-     "category": "Heat treatment in practice",
-     "note": "Air cooling is faster than furnace cooling, so normalized steel ends up a little stronger than annealed steel.",
-     "source": "https://en.wikipedia.org/wiki/Heat_treating"
-    },
-    {
-     "id": 88,
-     "question": "The Jominy end-quench test is used to compare steels'?",
-     "option_1": "Corrosion resistance",
-     "option_2": "Melting points",
-     "option_3": "Electrical conductivity",
-     "option_4": "Hardenability",
-     "correct_answer": 4,
-     "category": "Heat treatment in practice",
-     "note": "One end of a standard bar is quenched and hardness is measured along its length to show how deeply the steel hardens.",
-     "source": "https://en.wikipedia.org/wiki/Hardenability"
-    },
-    {
-     "id": 89,
-     "question": "Induction hardening heats the steel's surface using?",
-     "option_1": "Open gas flames",
-     "option_2": "A high-frequency electromagnetic field",
-     "option_3": "A laser beam",
-     "option_4": "A salt bath",
-     "correct_answer": 2,
-     "category": "Heat treatment in practice",
-     "note": "An induction coil carrying alternating current heats only the surface layer, which is then quenched.",
-     "source": "https://en.wikipedia.org/wiki/Induction_hardening"
-    },
-    {
-     "id": 90,
-     "question": "Stress-relief annealing is used to remove unwanted?",
-     "option_1": "Internal residual stresses",
-     "option_2": "Surface rust",
-     "option_3": "Excess carbon from the melt",
-     "option_4": "Grain boundaries",
-     "correct_answer": 1,
-     "category": "Heat treatment in practice",
-     "note": "A moderate reheat lets locked-in stresses relax without changing the steel's structure much.",
-     "source": "https://en.wikipedia.org/wiki/Residual_stress"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-06",
-   "questions": [
-    {
-     "id": 91,
-     "question": "Over 60% of all metal castings are made in molds of?",
-     "option_1": "Plaster",
-     "option_2": "Sand",
-     "option_3": "Rubber",
-     "option_4": "Glass",
-     "correct_answer": 2,
-     "category": "Casting and solidification",
-     "note": "Sand molds are cheap and tolerate high temperatures; in 2003, over 60% of all metal castings were made by sand casting.",
-     "source": "https://en.wikipedia.org/wiki/Sand_casting"
-    },
-    {
-     "id": 92,
-     "question": "Investment casting is also known as?",
-     "option_1": "Lost-wax casting",
-     "option_2": "Permanent-mold casting",
-     "option_3": "Slush casting",
-     "option_4": "Spin casting",
-     "correct_answer": 1,
-     "category": "Casting and solidification",
-     "note": "A wax pattern is coated in ceramic, melted out, and replaced with metal, giving fine detail.",
-     "source": "https://en.wikipedia.org/wiki/Investment_casting"
-    },
-    {
-     "id": 93,
-     "question": "A riser in a casting mold supplies extra molten metal to compensate for?",
-     "option_1": "Gas bubbles rising from the melt",
-     "option_2": "Misaligned mold halves",
-     "option_3": "Slow pouring speed",
-     "option_4": "Shrinkage as the casting solidifies",
-     "correct_answer": 4,
-     "category": "Casting and solidification",
-     "note": "The riser stays molten longest and feeds the casting as it contracts, preventing shrinkage voids.",
-     "source": "https://en.wikipedia.org/wiki/Riser_(casting)"
-    },
-    {
-     "id": 94,
-     "question": "Die casting fills the mold by forcing molten metal in under?",
-     "option_1": "Gravity",
-     "option_2": "Vacuum alone",
-     "option_3": "High pressure",
-     "option_4": "Hand ladling",
-     "correct_answer": 3,
-     "category": "Casting and solidification",
-     "note": "Reusable steel dies and high pressure make die casting fast and precise for zinc, aluminium and magnesium parts.",
-     "source": "https://en.wikipedia.org/wiki/Die_casting"
-    },
-    {
-     "id": 95,
-     "question": "In a solidifying alloy, crystals often grow in a tree-like branching form called?",
-     "option_1": "Dendrites",
-     "option_2": "Platelets",
-     "option_3": "Whiskers",
-     "option_4": "Spherulites",
-     "correct_answer": 1,
-     "category": "Casting and solidification",
-     "note": "Dendrite arms grow outward from many nuclei and lock together as the casting freezes.",
-     "source": "https://en.wikipedia.org/wiki/Dendrite_(crystal)"
-    },
-    {
-     "id": 96,
-     "question": "Grey cast iron is named for the grey colour of its?",
-     "option_1": "Molten, glowing state",
-     "option_2": "Raw ore",
-     "option_3": "Cast surface",
-     "option_4": "Fracture surface",
-     "correct_answer": 4,
-     "category": "Casting and solidification",
-     "note": "Its graphite flakes give a broken grey cast iron surface its characteristic grey look.",
-     "source": "https://en.wikipedia.org/wiki/Gray_iron"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-07",
-   "questions": [
-    {
-     "id": 97,
-     "question": "In MIG welding, the filler metal comes from?",
-     "option_1": "A fixed, non-consumable tungsten rod",
-     "option_2": "Loose metal pellets",
-     "option_3": "A continuously fed wire electrode",
-     "option_4": "The earth clamp",
-     "correct_answer": 3,
-     "category": "Welding and joining",
-     "note": "The wire melts into the joint as it feeds, while shielding gas keeps the arc and pool clean.",
-     "source": "https://en.wikipedia.org/wiki/Gas_metal_arc_welding"
-    },
-    {
-     "id": 98,
-     "question": "In brazing, the molten filler metal is drawn into the thin gap between the parts by?",
-     "option_1": "High pressure",
-     "option_2": "Capillary action",
-     "option_3": "Strong magnets",
-     "option_4": "Vacuum suction",
-     "correct_answer": 2,
-     "category": "Welding and joining",
-     "note": "Brazed joints are held to a few hundredths of a millimetre so capillary action pulls the filler through the whole gap.",
-     "source": "https://en.wikipedia.org/wiki/Brazing"
-    },
-    {
-     "id": 99,
-     "question": "Friction stir welding joins metals?",
-     "option_1": "By vaporising their edges",
-     "option_2": "Only by melting their surfaces",
-     "option_3": "With molten filler wire",
-     "option_4": "In the solid state, without melting",
-     "correct_answer": 4,
-     "category": "Welding and joining",
-     "note": "A spinning tool stirs the joint line hot and soft, so the metals forge together below their melting point.",
-     "source": "https://en.wikipedia.org/wiki/Friction_stir_welding"
-    },
-    {
-     "id": 100,
-     "question": "The band of base metal next to a weld, altered by the welding heat, is called the?",
-     "option_1": "Heat-affected zone",
-     "option_2": "Weld pool",
-     "option_3": "The fusion bead face",
-     "option_4": "Spatter field",
-     "correct_answer": 1,
-     "category": "Welding and joining",
-     "note": "The HAZ is not melted, but its structure and properties can change enough to control the joint's strength.",
-     "source": "https://en.wikipedia.org/wiki/Heat-affected_zone"
-    },
-    {
-     "id": 101,
-     "question": "The flux coating on a stick electrode shields the molten weld metal mainly from?",
-     "option_1": "Air",
-     "option_2": "Dust",
-     "option_3": "Vibration",
-     "option_4": "Sunlight",
-     "correct_answer": 1,
-     "category": "Welding and joining",
-     "note": "The burning flux gives off shielding gas and forms a slag skin that keeps oxygen and nitrogen out of the pool.",
-     "source": "https://en.wikipedia.org/wiki/Shielded_metal_arc_welding"
-    },
-    {
-     "id": 102,
-     "question": "Resistance spot welding, common on car bodies, heats the joint by?",
-     "option_1": "An open oxy-acetylene flame on the joint",
-     "option_2": "Spinning friction pins",
-     "option_3": "A large current through the sheets",
-     "option_4": "Focused infrared lamps",
-     "correct_answer": 3,
-     "category": "Welding and joining",
-     "note": "Copper electrodes clamp the sheets and a heavy current makes a small molten nugget at the interface.",
-     "source": "https://en.wikipedia.org/wiki/Spot_welding"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "questions": [
-    {
-     "id": 103,
-     "question": "In a polycrystalline metal, each small crystal of uniform orientation is called a?",
-     "option_1": "Phase",
-     "option_2": "Dendrite",
-     "option_3": "Dislocation",
-     "option_4": "Grain",
-     "correct_answer": 4,
-     "category": "Atoms, grains and defects",
-     "note": "Most metals are made of countless tiny grains packed together, each with its own crystal orientation.",
-     "source": "https://en.wikipedia.org/wiki/Crystallite"
-    },
-    {
-     "id": 104,
-     "question": "The line defects that let metals deform plastically as they move through the crystal are?",
-     "option_1": "Point vacancies",
-     "option_2": "Dislocations",
-     "option_3": "Grains",
-     "option_4": "Domains",
-     "correct_answer": 2,
-     "category": "Atoms, grains and defects",
-     "note": "Metals bend instead of shattering because dislocations glide through their crystals under stress.",
-     "source": "https://en.wikipedia.org/wiki/Dislocation"
-    },
-    {
-     "id": 105,
-     "question": "By the Hall-Petch relationship, making a metal's grains finer makes the metal?",
-     "option_1": "Stronger",
-     "option_2": "Softer",
-     "option_3": "Heavier",
-     "option_4": "More noble",
-     "correct_answer": 1,
-     "category": "Atoms, grains and defects",
-     "note": "Grain boundaries block dislocation motion, so more boundary area means a stronger metal.",
-     "source": "https://en.wikipedia.org/wiki/Grain_boundary_strengthening"
-    },
-    {
-     "id": 106,
-     "question": "In steel, small carbon atoms sit between the iron atoms, at sites called?",
-     "option_1": "Slip planes",
-     "option_2": "Interstitial sites",
-     "option_3": "Twin boundaries",
-     "option_4": "Stacking faults",
-     "correct_answer": 2,
-     "category": "Atoms, grains and defects",
-     "note": "Carbon is small enough to squeeze into the gaps of the iron lattice, distorting it and hardening the steel.",
-     "source": "https://en.wikipedia.org/wiki/Interstitial_defect"
-    },
-    {
-     "id": 107,
-     "question": "A vacancy defect in a crystal is simply?",
-     "option_1": "A trapped gas bubble",
-     "option_2": "A folded grain boundary",
-     "option_3": "A cracked surface layer",
-     "option_4": "A missing lattice atom",
-     "correct_answer": 4,
-     "category": "Atoms, grains and defects",
-     "note": "Vacancies are how atoms shuffle through solids, so they make diffusion possible.",
-     "source": "https://en.wikipedia.org/wiki/Vacancy_defect"
-    },
-    {
-     "id": 108,
-     "question": "Slip in a crystal happens most easily along planes that are?",
-     "option_1": "Randomly oriented to the stress",
-     "option_2": "Nearly empty of atoms",
-     "option_3": "Densely packed with atoms",
-     "option_4": "Coated with oxide",
-     "correct_answer": 3,
-     "category": "Atoms, grains and defects",
-     "note": "Close-packed planes and directions offer the easiest path for dislocations to glide.",
-     "source": "https://en.wikipedia.org/wiki/Slip_(materials_science)"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "questions": [
-    {
-     "id": 109,
-     "question": "The green patina on old copper roofs is mostly?",
-     "option_1": "Moss growing on the roof",
-     "option_2": "Copper carbonate compounds",
-     "option_3": "Iron oxide washed from nearby",
-     "option_4": "Faded green paint",
-     "correct_answer": 2,
-     "category": "Everyday metals around us",
-     "note": "Decades of weathering turn copper's surface into green basic copper carbonate, like the Statue of Liberty's skin.",
-     "source": "https://en.wikipedia.org/wiki/Patina"
-    },
-    {
-     "id": 110,
-     "question": "In a lead-acid battery, the electrolyte between the lead-based electrodes is?",
-     "option_1": "Sulfuric acid",
-     "option_2": "Salt water",
-     "option_3": "Hydrochloric acid",
-     "option_4": "Distilled water",
-     "correct_answer": 1,
-     "category": "Everyday metals around us",
-     "note": "The reactions between lead, lead dioxide and sulfuric acid provide a reliable source of voltage.",
-     "source": "https://en.wikipedia.org/wiki/Lead"
-    },
-    {
-     "id": 111,
-     "question": "Zamak die-casting alloys are based on which metal?",
-     "option_1": "Aluminium",
-     "option_2": "Tin",
-     "option_3": "Zinc",
-     "option_4": "Magnesium",
-     "correct_answer": 3,
-     "category": "Everyday metals around us",
-     "note": "Zamak (zinc with aluminium, magnesium and copper) casts easily into parts like zippers, handles and carburettors.",
-     "source": "https://en.wikipedia.org/wiki/Zamak"
-    },
-    {
-     "id": 112,
-     "question": "Sterling silver is what fraction pure silver?",
-     "option_1": "75%",
-     "option_2": "50%",
-     "option_3": "100%",
-     "option_4": "92.5%",
-     "correct_answer": 4,
-     "category": "Everyday metals around us",
-     "note": "The rest is usually copper, added to harden the otherwise too-soft pure metal.",
-     "source": "https://en.wikipedia.org/wiki/Sterling_silver"
-    },
-    {
-     "id": 113,
-     "question": "Pure gold is rated as how many karats?",
-     "option_1": "18",
-     "option_2": "24",
-     "option_3": "14",
-     "option_4": "9",
-     "correct_answer": 2,
-     "category": "Everyday metals around us",
-     "note": "Karat counts twenty-fourths of gold, so 18-karat jewellery is 75% gold.",
-     "source": "https://en.wikipedia.org/wiki/Fineness"
-    },
-    {
-     "id": 114,
-     "question": "Aluminium bronze is copper alloyed mainly with?",
-     "option_1": "Manganese",
-     "option_2": "Nickel",
-     "option_3": "Zinc",
-     "option_4": "Aluminium",
-     "correct_answer": 4,
-     "category": "Everyday metals around us",
-     "note": "Despite the name it is a copper alloy, valued for strength and corrosion resistance in marine parts.",
-     "source": "https://en.wikipedia.org/wiki/Aluminium_bronze"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "questions": [
-    {
-     "id": 115,
-     "question": "Metal additive manufacturing builds parts?",
-     "option_1": "Layer by layer",
-     "option_2": "From single castings",
-     "option_3": "By carving solid blocks",
-     "option_4": "Inside giant presses",
-     "correct_answer": 1,
-     "category": "Advanced processing",
-     "note": "Each thin layer of powder is fused on top of the last, so shapes impossible to cast or machine can be printed.",
-     "source": "https://en.wikipedia.org/wiki/3D_printing"
-    },
-    {
-     "id": 116,
-     "question": "In selective laser melting, the metal powder is fused by a?",
-     "option_1": "Hot gas jet",
-     "option_2": "Rolling mill",
-     "option_3": "Laser beam",
-     "option_4": "Induction coil",
-     "correct_answer": 3,
-     "category": "Advanced processing",
-     "note": "A laser scans each powder layer and melts only where the part's cross-section lies.",
-     "source": "https://en.wikipedia.org/wiki/Selective_laser_melting"
-    },
-    {
-     "id": 117,
-     "question": "Single-crystal turbine blades are grown to eliminate?",
-     "option_1": "All dislocations",
-     "option_2": "Grain boundaries",
-     "option_3": "Surface oxidation",
-     "option_4": "Cooling channels",
-     "correct_answer": 2,
-     "category": "Advanced processing",
-     "note": "Without grain boundaries, the blade resists creep at temperatures that would creep ordinary cast blades.",
-     "source": "https://en.wikipedia.org/wiki/Single_crystal"
-    },
-    {
-     "id": 118,
-     "question": "Metallic glasses keep an amorphous, non-crystalline structure because the melt is cooled?",
-     "option_1": "Very slowly",
-     "option_2": "Under high pressure",
-     "option_3": "In a vacuum",
-     "option_4": "Extremely fast",
-     "correct_answer": 4,
-     "category": "Advanced processing",
-     "note": "Cool too fast for atoms to order themselves and the liquid's jumbled structure freezes in place.",
-     "source": "https://en.wikipedia.org/wiki/Amorphous_metal"
-    },
-    {
-     "id": 119,
-     "question": "Hot isostatic pressing squeezes parts evenly from all sides using?",
-     "option_1": "High-pressure inert gas at high temperature",
-     "option_2": "Water jets at room temperature",
-     "option_3": "Steam in an open tank",
-     "option_4": "Mechanical hammers",
-     "correct_answer": 1,
-     "category": "Advanced processing",
-     "note": "HIP closes internal pores in castings and powder parts, raising their fatigue life.",
-     "source": "https://en.wikipedia.org/wiki/Hot_isostatic_pressing"
-    },
-    {
-     "id": 120,
-     "question": "Metal injection moulding shapes fine metal powder by first mixing it with?",
-     "option_1": "Molten lead",
-     "option_2": "Ceramic slurry",
-     "option_3": "Polymer binder",
-     "option_4": "Water glass",
-     "correct_answer": 3,
-     "category": "Advanced processing",
-     "note": "The feedstock moulds like plastic; the binder is then removed and the metal skeleton is sintered solid.",
-     "source": "https://en.wikipedia.org/wiki/Metal_injection_molding"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "questions": [
-    {
-     "id": 121,
-     "question": "Recycling aluminium saves about how much of the energy needed to make new metal?",
-     "option_1": "About 20%",
-     "option_2": "About 50%",
-     "option_3": "About 95%",
-     "option_4": "About 5%",
-     "correct_answer": 3,
-     "category": "Recycling and the energy transition",
-     "note": "Remelting skips electrolysis entirely, which is why aluminium cans are so valuable to recycle.",
-     "source": "https://en.wikipedia.org/wiki/Aluminium_recycling"
-    },
-    {
-     "id": 122,
-     "question": "The most recycled material in the world by mass is?",
-     "option_1": "Paper",
-     "option_2": "Steel",
-     "option_3": "Glass",
-     "option_4": "Concrete",
-     "correct_answer": 2,
-     "category": "Recycling and the energy transition",
-     "note": "Steel's magnetism makes it easy to recover, and more steel is recycled each year than aluminium, copper, paper, glass and plastic combined.",
-     "source": "https://en.wikipedia.org/wiki/Recycling"
-    },
-    {
-     "id": 123,
-     "question": "Copper can be recycled over and over because recycling does not?",
-     "option_1": "Degrade its properties",
-     "option_2": "Save much energy overall",
-     "option_3": "Work on its alloys",
-     "option_4": "Need any sorting",
-     "correct_answer": 1,
-     "category": "Recycling and the energy transition",
-     "note": "Recycled copper performs like newly mined copper, unlike many materials that downcycle.",
-     "source": "https://en.wikipedia.org/wiki/Copper"
-    },
-    {
-     "id": 124,
-     "question": "Urban mining means recovering metals from?",
-     "option_1": "City park soil",
-     "option_2": "Abandoned skyscrapers",
-     "option_3": "Old subway tunnels",
-     "option_4": "Discarded products like electronics",
-     "correct_answer": 4,
-     "category": "Recycling and the energy transition",
-     "note": "A tonne of old phones can hold far more gold than a tonne of ore from a real mine.",
-     "source": "https://en.wikipedia.org/wiki/Urban_mining"
-    },
-    {
-     "id": 125,
-     "question": "Zirconium alloys clad nuclear fuel rods mainly because zirconium?",
-     "option_1": "Is cheaper than stainless steel",
-     "option_2": "Glows in the dark",
-     "option_3": "Absorbs very few neutrons",
-     "option_4": "Never heats up",
-     "correct_answer": 3,
-     "category": "Recycling and the energy transition",
-     "note": "Low neutron absorption lets the chain reaction run while the alloy keeps the fuel sealed in.",
-     "source": "https://en.wikipedia.org/wiki/Zirconium_alloy"
-    },
-    {
-     "id": 126,
-     "question": "The strongest common permanent magnets are made of neodymium, iron and?",
-     "option_1": "Cobalt",
-     "option_2": "Boron",
-     "option_3": "Carbon",
-     "option_4": "Nickel",
-     "correct_answer": 2,
-     "category": "Recycling and the energy transition",
-     "note": "Nd2Fe14B magnets power everything from headphones to wind-turbine generators.",
-     "source": "https://en.wikipedia.org/wiki/Neodymium_magnet"
-    }
-   ]
-  }
- ]
+  ]
 }
