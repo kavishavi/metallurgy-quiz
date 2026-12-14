@@ -2155,6 +2155,545 @@
           "source": "https://en.wikipedia.org/wiki/Osseointegration"
         }
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "questions": [
+        {
+          "id": 169,
+          "question": "The open hearth furnace, which dominated steelmaking for much of the 20th century, is also known as the?",
+          "option_1": "Siemens-Martin furnace",
+          "option_2": "Bessemer converter",
+          "option_3": "Cupola furnace",
+          "option_4": "Puddling furnace",
+          "correct_answer": 1,
+          "category": "Furnaces and steelmaking vessels",
+          "note": "It was gradually replaced by the basic oxygen process.",
+          "source": "https://en.wikipedia.org/wiki/Open-hearth_furnace"
+        },
+        {
+          "id": 170,
+          "question": "A cupola furnace is used mainly to melt which metal for castings?",
+          "option_1": "Aluminium ingots",
+          "option_2": "Cast iron",
+          "option_3": "Copper for ingots",
+          "option_4": "Zinc for galvanizing",
+          "correct_answer": 2,
+          "category": "Furnaces and steelmaking vessels",
+          "note": "Cupolas have melted iron since at least the 18th century.",
+          "source": "https://en.wikipedia.org/wiki/Cupola_furnace"
+        },
+        {
+          "id": 171,
+          "question": "An induction furnace melts metal without any electrodes or fuel by using?",
+          "option_1": "Highly focused solar energy",
+          "option_2": "Plasma jets",
+          "option_3": "Electromagnetic induction",
+          "option_4": "Microwave radiation",
+          "correct_answer": 3,
+          "category": "Furnaces and steelmaking vessels",
+          "note": "Alternating currents induced in the metal itself generate the heat.",
+          "source": "https://en.wikipedia.org/wiki/Induction_furnace"
+        },
+        {
+          "id": 172,
+          "question": "Argon oxygen decarburization (AOD), the standard way to refine stainless steel, blows in argon mixed with?",
+          "option_1": "Nitrogen",
+          "option_2": "Hydrogen",
+          "option_3": "Chlorine",
+          "option_4": "Oxygen",
+          "correct_answer": 4,
+          "category": "Furnaces and steelmaking vessels",
+          "note": "The argon dilution lets carbon burn off while keeping the chromium.",
+          "source": "https://en.wikipedia.org/wiki/Argon_oxygen_decarburization"
+        },
+        {
+          "id": 173,
+          "question": "Vacuum degassing removes dissolved gases from molten steel because, under reduced pressure, a dissolved gas becomes?",
+          "option_1": "More soluble in the melt",
+          "option_2": "Less soluble in the melt",
+          "option_3": "Chemically inert",
+          "option_4": "Heavier than the melt",
+          "correct_answer": 2,
+          "category": "Furnaces and steelmaking vessels",
+          "note": "This follows from Henry's law of gas solubility.",
+          "source": "https://en.wikipedia.org/wiki/Degassing"
+        },
+        {
+          "id": 174,
+          "question": "In a steelworks, a ladle is a vessel used to?",
+          "option_1": "Feed ore into the blast furnace",
+          "option_2": "Skim slag off the melt",
+          "option_3": "Sample the molten steel for analysis",
+          "option_4": "Transport and pour molten metal",
+          "correct_answer": 4,
+          "category": "Furnaces and steelmaking vessels",
+          "note": "Ladles are lined with heat-resistant refractory brick.",
+          "source": "https://en.wikipedia.org/wiki/Ladle_%28metallurgy%29"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "questions": [
+        {
+          "id": 175,
+          "question": "A eutectic mixture of two metals melts at a temperature that is?",
+          "option_1": "Higher than either pure metal",
+          "option_2": "Lower than either pure metal",
+          "option_3": "Exactly midway between the two",
+          "option_4": "Equal to the hotter metal's",
+          "correct_answer": 2,
+          "category": "Phase diagrams and microstructure",
+          "note": "That is why 63-37 tin-lead solder melts below both pure metals.",
+          "source": "https://en.wikipedia.org/wiki/Eutectic_system"
+        },
+        {
+          "id": 176,
+          "question": "In a solid solution, atoms of the dissolved element do what?",
+          "option_1": "Form a separate liquid layer",
+          "option_2": "Float on top of the melt",
+          "option_3": "Sit within the host metal's crystal lattice",
+          "option_4": "Collect only at the surface",
+          "correct_answer": 3,
+          "category": "Phase diagrams and microstructure",
+          "note": "They either replace host atoms or squeeze into the gaps between them.",
+          "source": "https://en.wikipedia.org/wiki/Solid_solution"
+        },
+        {
+          "id": 177,
+          "question": "Intermetallic compounds differ from ordinary solid solutions because they have?",
+          "option_1": "A definite stoichiometric composition",
+          "option_2": "No crystal structure at all",
+          "option_3": "Only metallic bonding",
+          "option_4": "A random mix of atoms in any proportions",
+          "correct_answer": 1,
+          "category": "Phase diagrams and microstructure",
+          "note": "Examples include Ni3Al in superalloys.",
+          "source": "https://en.wikipedia.org/wiki/Intermetallic"
+        },
+        {
+          "id": 178,
+          "question": "On a phase diagram, the lever rule is used to calculate?",
+          "option_1": "The melting point of an alloy",
+          "option_2": "The cooling rate of a casting",
+          "option_3": "The hardness of each phase",
+          "option_4": "The proportions of phases in a two-phase mixture",
+          "correct_answer": 4,
+          "category": "Phase diagrams and microstructure",
+          "note": "It works like a balance around the overall composition.",
+          "source": "https://en.wikipedia.org/wiki/Lever_rule"
+        },
+        {
+          "id": 179,
+          "question": "Substitutional atoms in an alloy do what in the host crystal?",
+          "option_1": "Occupy the empty gaps between atoms",
+          "option_2": "Always sit on the surface",
+          "option_3": "Replace host atoms at lattice sites",
+          "option_4": "Form gas bubbles",
+          "correct_answer": 3,
+          "category": "Phase diagrams and microstructure",
+          "note": "Zinc in brass is a classic substitutional solute.",
+          "source": "https://en.wikipedia.org/wiki/Solid_solution"
+        },
+        {
+          "id": 180,
+          "question": "Mild steel at room temperature consists mostly of which soft iron phase?",
+          "option_1": "Ferrite",
+          "option_2": "Austenite",
+          "option_3": "Cementite",
+          "option_4": "Martensite",
+          "correct_answer": 1,
+          "category": "Phase diagrams and microstructure",
+          "note": "Ferrite is nearly pure body-centered cubic iron.",
+          "source": "https://en.wikipedia.org/wiki/Allotropes_of_iron"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "questions": [
+        {
+          "id": 181,
+          "question": "Babbitt metal, the classic lining for plain bearings, is an alloy based on?",
+          "option_1": "Lead and zinc",
+          "option_2": "Copper and aluminium",
+          "option_3": "Tin with antimony and copper",
+          "option_4": "Silver and cadmium",
+          "correct_answer": 3,
+          "category": "Bearings, springs and wear",
+          "note": "Isaac Babbitt patented it in 1839.",
+          "source": "https://en.wikipedia.org/wiki/Babbitt_%28alloy%29"
+        },
+        {
+          "id": 182,
+          "question": "Spring steels owe their springiness mainly to a high?",
+          "option_1": "Electrical conductivity",
+          "option_2": "Thermal expansion",
+          "option_3": "Melting point",
+          "option_4": "Yield strength",
+          "correct_answer": 4,
+          "category": "Bearings, springs and wear",
+          "note": "High yield strength lets them flex far without staying bent.",
+          "source": "https://en.wikipedia.org/wiki/Spring_steel"
+        },
+        {
+          "id": 183,
+          "question": "Phosphor bronze, a favorite for bearings, springs and electrical connectors, is copper alloyed with tin and a little?",
+          "option_1": "Zinc",
+          "option_2": "Phosphorus",
+          "option_3": "Lead",
+          "option_4": "Molybdenum",
+          "correct_answer": 2,
+          "category": "Bearings, springs and wear",
+          "note": "The phosphorus improves wear resistance and stiffness.",
+          "source": "https://en.wikipedia.org/wiki/Phosphor_bronze"
+        },
+        {
+          "id": 184,
+          "question": "Hardfacing gives a part a wear-resistant skin by?",
+          "option_1": "Welding a hard alloy layer onto its surface",
+          "option_2": "Painting it with epoxy",
+          "option_3": "Chilling it in liquid nitrogen",
+          "option_4": "Polishing it with diamond paste",
+          "correct_answer": 1,
+          "category": "Bearings, springs and wear",
+          "note": "It rebuilds digger teeth, valves and railway crossings.",
+          "source": "https://en.wikipedia.org/wiki/Hardfacing"
+        },
+        {
+          "id": 185,
+          "question": "Galling, the severe wear that can seize threaded fasteners, is caused by?",
+          "option_1": "Adhesion between sliding metal surfaces",
+          "option_2": "Rust between the threads",
+          "option_3": "Overheating from friction alone",
+          "option_4": "Dirt trapped in the joint",
+          "correct_answer": 1,
+          "category": "Bearings, springs and wear",
+          "note": "Stainless steel fasteners are especially prone to it.",
+          "source": "https://en.wikipedia.org/wiki/Galling"
+        },
+        {
+          "id": 186,
+          "question": "Self-lubricating sintered bronze bearings are made porous so they can hold?",
+          "option_1": "Graphite powder",
+          "option_2": "Grease under pressure",
+          "option_3": "Compressed air",
+          "option_4": "Oil",
+          "correct_answer": 4,
+          "category": "Bearings, springs and wear",
+          "note": "Oil flows out as the shaft warms and is drawn back in as it cools.",
+          "source": "https://en.wikipedia.org/wiki/Plain_bearing"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "questions": [
+        {
+          "id": 187,
+          "question": "Ultra-pure silicon for chips is grown as single crystals mainly by which method?",
+          "option_1": "Zone refining in vacuum",
+          "option_2": "Spray pyrolysis",
+          "option_3": "Sintering of powder",
+          "option_4": "The Czochralski method",
+          "correct_answer": 4,
+          "category": "Metals of the chip age",
+          "note": "A seed crystal is slowly pulled from the melt as it rotates.",
+          "source": "https://en.wikipedia.org/wiki/Czochralski_method"
+        },
+        {
+          "id": 188,
+          "question": "The first transistors, built at Bell Labs in 1947, were made of which semiconductor?",
+          "option_1": "Germanium",
+          "option_2": "Silicon",
+          "option_3": "Gallium arsenide",
+          "option_4": "Silicon carbide",
+          "correct_answer": 1,
+          "category": "Metals of the chip age",
+          "note": "Silicon took over later because it handles heat better.",
+          "source": "https://en.wikipedia.org/wiki/Transistor"
+        },
+        {
+          "id": 189,
+          "question": "Gallium arsenide beats silicon for some chips and LEDs because electrons move through it?",
+          "option_1": "Only at low temperature",
+          "option_2": "In one direction",
+          "option_3": "Much faster",
+          "option_4": "Without any resistance",
+          "correct_answer": 3,
+          "category": "Metals of the chip age",
+          "note": "Its electron mobility is several times higher than silicon's.",
+          "source": "https://en.wikipedia.org/wiki/Gallium_arsenide"
+        },
+        {
+          "id": 190,
+          "question": "Indium tin oxide coatings on touchscreens are valued because they are?",
+          "option_1": "Magnetic and durable",
+          "option_2": "Transparent and electrically conductive",
+          "option_3": "Flexible, self-healing and scratchproof",
+          "option_4": "Cheap and corrosion-proof",
+          "correct_answer": 2,
+          "category": "Metals of the chip age",
+          "note": "ITO is the standard transparent electrode material.",
+          "source": "https://en.wikipedia.org/wiki/Indium_tin_oxide"
+        },
+        {
+          "id": 191,
+          "question": "Electronic-grade silicon for chips is purified to roughly what purity?",
+          "option_1": "99.9%, three nines",
+          "option_2": "99.99%, four nines",
+          "option_3": "99.999%, five nines",
+          "option_4": "99.9999999%",
+          "correct_answer": 4,
+          "category": "Metals of the chip age",
+          "note": "About one foreign atom per billion silicon atoms.",
+          "source": "https://en.wikipedia.org/wiki/Silicon"
+        },
+        {
+          "id": 192,
+          "question": "Most LEDs produce light using compound semiconductors based on which metal?",
+          "option_1": "Copper",
+          "option_2": "Gallium",
+          "option_3": "Iron oxide",
+          "option_4": "Zinc",
+          "correct_answer": 2,
+          "category": "Metals of the chip age",
+          "note": "Gallium nitride made the bright blue LED possible.",
+          "source": "https://en.wikipedia.org/wiki/Light-emitting_diode"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "questions": [
+        {
+          "id": 193,
+          "question": "Misch metal, the sparking alloy in lighter flints, is a mixture of which metals?",
+          "option_1": "Rare earths such as cerium",
+          "option_2": "Alkali metals",
+          "option_3": "Precious metals",
+          "option_4": "Heavy metals like lead",
+          "correct_answer": 1,
+          "category": "Rare earths and their uses",
+          "note": "Scrapings ignite easily in air, which makes the sparks.",
+          "source": "https://en.wikipedia.org/wiki/Mischmetal"
+        },
+        {
+          "id": 194,
+          "question": "Nickel-metal hydride (NiMH) rechargeable batteries store hydrogen in an alloy containing which rare earth?",
+          "option_1": "Neodymium",
+          "option_2": "Yttrium",
+          "option_3": "Lanthanum",
+          "option_4": "Europium",
+          "correct_answer": 3,
+          "category": "Rare earths and their uses",
+          "note": "The alloy soaks up hydrogen like a sponge.",
+          "source": "https://en.wikipedia.org/wiki/Nickel%E2%80%93metal_hydride_battery"
+        },
+        {
+          "id": 195,
+          "question": "The brilliant red phosphor in classic color TV screens was based on which rare earth?",
+          "option_1": "Cerium",
+          "option_2": "Scandium",
+          "option_3": "Lanthanum",
+          "option_4": "Europium",
+          "correct_answer": 4,
+          "category": "Rare earths and their uses",
+          "note": "Europium's discovery in phosphors drove early demand for it.",
+          "source": "https://en.wikipedia.org/wiki/Europium"
+        },
+        {
+          "id": 196,
+          "question": "The high-temperature superconductor YBCO contains yttrium, barium, copper and?",
+          "option_1": "Iron",
+          "option_2": "Oxygen",
+          "option_3": "Sulfur",
+          "option_4": "Nitrogen",
+          "correct_answer": 2,
+          "category": "Rare earths and their uses",
+          "note": "It superconducts above the boiling point of liquid nitrogen.",
+          "source": "https://en.wikipedia.org/wiki/Yttrium_barium_copper_oxide"
+        },
+        {
+          "id": 197,
+          "question": "Scandium added to aluminium in small amounts makes alloys that are?",
+          "option_1": "Magnetic and heavy",
+          "option_2": "Stronger and easy to weld",
+          "option_3": "Radioactive and dense",
+          "option_4": "Softer and more conductive",
+          "correct_answer": 2,
+          "category": "Rare earths and their uses",
+          "note": "MiG fighter jets and some bicycle frames use them.",
+          "source": "https://en.wikipedia.org/wiki/Scandium"
+        },
+        {
+          "id": 198,
+          "question": "Despite their name, most rare earth elements are actually?",
+          "option_1": "About as common as metals like copper",
+          "option_2": "Found only in China",
+          "option_3": "Radioactive and unstable",
+          "option_4": "Too rare to mine",
+          "correct_answer": 3,
+          "category": "Rare earths and their uses",
+          "note": "Cerium, for one, is more abundant than copper in the crust.",
+          "source": "https://en.wikipedia.org/wiki/Rare-earth_element"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "questions": [
+        {
+          "id": 199,
+          "question": "The silvery 'cupronickel' alloy of many modern coins is copper alloyed with?",
+          "option_1": "Zinc, like common brass",
+          "option_2": "Tin, like classic bronze",
+          "option_3": "Nickel",
+          "option_4": "Silver, at one part in ten",
+          "correct_answer": 3,
+          "category": "Coins and coinage metals",
+          "note": "It is hard-wearing and takes a sharp strike.",
+          "source": "https://en.wikipedia.org/wiki/Cupronickel"
+        },
+        {
+          "id": 200,
+          "question": "US dimes and quarters have a sandwich structure with an inner core of?",
+          "option_1": "Pure copper",
+          "option_2": "Stainless steel",
+          "option_3": "Zinc",
+          "option_4": "Steel",
+          "correct_answer": 1,
+          "category": "Coins and coinage metals",
+          "note": "You can see the copper stripe on the coin's edge.",
+          "source": "https://en.wikipedia.org/wiki/Quarter_%28United_States_coin%29"
+        },
+        {
+          "id": 201,
+          "question": "Nordic gold, the golden-colored alloy of 10, 20 and 50 euro cent coins, contains copper, aluminium, zinc and?",
+          "option_1": "Gold, at five percent",
+          "option_2": "Tin",
+          "option_3": "Nickel",
+          "option_4": "Iron",
+          "correct_answer": 2,
+          "category": "Coins and coinage metals",
+          "note": "It actually contains no gold at all.",
+          "source": "https://en.wikipedia.org/wiki/Nordic_gold"
+        },
+        {
+          "id": 202,
+          "question": "Britannia silver, used for fine tableware, is purer than sterling at what fineness?",
+          "option_1": "90.0%",
+          "option_2": "92.5%",
+          "option_3": "99.9%",
+          "option_4": "95.8%",
+          "correct_answer": 4,
+          "category": "Coins and coinage metals",
+          "note": "It is hallmarked 958; sterling is 92.5%.",
+          "source": "https://en.wikipedia.org/wiki/Britannia_silver"
+        },
+        {
+          "id": 203,
+          "question": "The US steel cents struck in 1943, during the wartime copper shortage, were coated with?",
+          "option_1": "Zinc",
+          "option_2": "Tin",
+          "option_3": "Nickel",
+          "option_4": "Chromium",
+          "correct_answer": 1,
+          "category": "Coins and coinage metals",
+          "note": "The zinc coating protected the steel from rust.",
+          "source": "https://en.wikipedia.org/wiki/1943_steel_cent"
+        },
+        {
+          "id": 204,
+          "question": "Electrum, used for some of the earliest known coins, is a natural alloy of gold and?",
+          "option_1": "Copper",
+          "option_2": "Platinum",
+          "option_3": "Silver",
+          "option_4": "Lead",
+          "correct_answer": 3,
+          "category": "Coins and coinage metals",
+          "note": "The ancient Lydians minted electrum coins around the 7th century BC.",
+          "source": "https://en.wikipedia.org/wiki/Electrum"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "questions": [
+        {
+          "id": 205,
+          "question": "The Haber-Bosch process turns nitrogen and hydrogen into ammonia over a catalyst made of?",
+          "option_1": "Platinum gauze",
+          "option_2": "Nickel pellets",
+          "option_3": "Vanadium pentoxide",
+          "option_4": "Iron",
+          "correct_answer": 4,
+          "category": "Metals as catalysts",
+          "note": "It feeds roughly half the world's population through fertilizer.",
+          "source": "https://en.wikipedia.org/wiki/Haber%E2%80%93Bosch_process"
+        },
+        {
+          "id": 206,
+          "question": "The contact process, the main industrial route to sulfuric acid, uses a catalyst of?",
+          "option_1": "Finely divided platinum",
+          "option_2": "Vanadium pentoxide",
+          "option_3": "Powdered cobalt",
+          "option_4": "Nickel mesh",
+          "correct_answer": 2,
+          "category": "Metals as catalysts",
+          "note": "The vanadium oxide converts sulfur dioxide to sulfur trioxide.",
+          "source": "https://en.wikipedia.org/wiki/Contact_process"
+        },
+        {
+          "id": 207,
+          "question": "Raney nickel, a spongy high-surface-area catalyst, is made by dissolving which metal out of a nickel alloy?",
+          "option_1": "Aluminium",
+          "option_2": "Zinc",
+          "option_3": "Magnesium",
+          "option_4": "Tin",
+          "correct_answer": 1,
+          "category": "Metals as catalysts",
+          "note": "The alkali eats the aluminium away, leaving porous nickel behind.",
+          "source": "https://en.wikipedia.org/wiki/Raney_nickel"
+        },
+        {
+          "id": 208,
+          "question": "Palladium and nickel catalysts turn liquid vegetable oils into solid spreads by?",
+          "option_1": "Removing all oxygen",
+          "option_2": "Freezing the oil rapidly",
+          "option_3": "Hydrogenating their unsaturated fats",
+          "option_4": "Filtering out impurities",
+          "correct_answer": 3,
+          "category": "Metals as catalysts",
+          "note": "Hydrogenation hardens the oils into margarine and shortening.",
+          "source": "https://en.wikipedia.org/wiki/Hydrogenation"
+        },
+        {
+          "id": 209,
+          "question": "Ziegler-Natta catalysts, which make most of the world's polyethylene, are built around which metal?",
+          "option_1": "Chromium",
+          "option_2": "Iron",
+          "option_3": "Copper",
+          "option_4": "Titanium",
+          "correct_answer": 4,
+          "category": "Metals as catalysts",
+          "note": "The 1963 Nobel Prize in Chemistry went to their inventors.",
+          "source": "https://en.wikipedia.org/wiki/Ziegler%E2%80%93Natta_catalyst"
+        },
+        {
+          "id": 210,
+          "question": "In the Ostwald process for nitric acid, ammonia is oxidized over a gauze catalyst of?",
+          "option_1": "Vanadium",
+          "option_2": "Platinum",
+          "option_3": "Copper",
+          "option_4": "Gold",
+          "correct_answer": 2,
+          "category": "Metals as catalysts",
+          "note": "The red-hot gauze glows as the reaction runs on its surface.",
+          "source": "https://en.wikipedia.org/wiki/Ostwald_process"
+        }
+      ]
     }
   ]
 }
