@@ -2694,6 +2694,545 @@
           "source": "https://en.wikipedia.org/wiki/Ostwald_process"
         }
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "questions": [
+        {
+          "id": 211,
+          "question": "What kind of solution is usually used to extract metals in hydrometallurgy?",
+          "option_1": "A bath of lead",
+          "option_2": "Molten salts",
+          "option_3": "An aqueous solution",
+          "option_4": "Liquid mercury",
+          "correct_answer": 3,
+          "category": "Getting metals from solutions",
+          "note": "The usual extracting solution is water-based.",
+          "source": "https://en.wikipedia.org/wiki/Hydrometallurgy"
+        },
+        {
+          "id": 212,
+          "question": "In heap leaching, how does the leach solution reach the crushed ore?",
+          "option_1": "It flows under a sealed ore bed",
+          "option_2": "It reaches ore as a vapor",
+          "option_3": "It is mixed with ore in a drum",
+          "option_4": "It trickles through piled ore",
+          "correct_answer": 4,
+          "category": "Getting metals from solutions",
+          "note": "The solution percolates through the heap and is collected underneath.",
+          "source": "https://en.wikipedia.org/wiki/Heap_leaching"
+        },
+        {
+          "id": 213,
+          "question": "What carries selected mineral particles up to the froth during flotation?",
+          "option_1": "Magnetic grains",
+          "option_2": "Air bubbles",
+          "option_3": "Fine water droplets",
+          "option_4": "Dense salt crystals",
+          "correct_answer": 2,
+          "category": "Getting metals from solutions",
+          "note": "Water-repelling particles can attach to bubbles and rise with them.",
+          "source": "https://en.wikipedia.org/wiki/Froth_flotation"
+        },
+        {
+          "id": 214,
+          "question": "On which electrode does recovered metal build up during electrowinning?",
+          "option_1": "The cathode",
+          "option_2": "The anode",
+          "option_3": "Both electrodes",
+          "option_4": "Neither electrode",
+          "correct_answer": 1,
+          "category": "Getting metals from solutions",
+          "note": "Metal ions in solution are reduced to metal at the cathode.",
+          "source": "https://en.wikipedia.org/wiki/Electrowinning"
+        },
+        {
+          "id": 215,
+          "question": "In metallurgical cementation, which metal can pull dissolved copper out of a copper sulfate solution?",
+          "option_1": "Gold",
+          "option_2": "Silver",
+          "option_3": "Platinum",
+          "option_4": "Iron",
+          "correct_answer": 4,
+          "category": "Getting metals from solutions",
+          "note": "Iron goes into solution as copper comes out as a solid.",
+          "source": "https://en.wikipedia.org/wiki/Cementation_(metallurgy)"
+        },
+        {
+          "id": 216,
+          "question": "In liquid-liquid extraction, what property lets two liquid phases separate again after mixing?",
+          "option_1": "They have equal densities",
+          "option_2": "They do not mix with each other",
+          "option_3": "They have equal boiling points",
+          "option_4": "They carry no electric charge",
+          "correct_answer": 2,
+          "category": "Getting metals from solutions",
+          "note": "The solute partitions between phases that do not mix with one another.",
+          "source": "https://en.wikipedia.org/wiki/Liquid%E2%80%93liquid_extraction"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "questions": [
+        {
+          "id": 217,
+          "question": "When making a cup by deep drawing, what tool pushes the flat sheet blank into the die?",
+          "option_1": "A pressure roller",
+          "option_2": "A mandrel",
+          "option_3": "A cutting wheel",
+          "option_4": "A punch",
+          "correct_answer": 4,
+          "category": "Making shapes from sheet metal",
+          "note": "The punch draws the sheet into the die to give it depth.",
+          "source": "https://en.wikipedia.org/wiki/Deep_drawing"
+        },
+        {
+          "id": 218,
+          "question": "Which sheet-metal operation creates a large number of closely spaced holes?",
+          "option_1": "Perforating",
+          "option_2": "Drawing",
+          "option_3": "Rolling",
+          "option_4": "Spinning",
+          "correct_answer": 1,
+          "category": "Making shapes from sheet metal",
+          "note": "Perforating is a type of piercing.",
+          "source": "https://en.wikipedia.org/wiki/Blanking_and_piercing"
+        },
+        {
+          "id": 219,
+          "question": "How can a fabricator compensate for springback when bending a metal sheet?",
+          "option_1": "Lubricate the sheet after bending",
+          "option_2": "Stop the bend early",
+          "option_3": "Bend the sheet past the desired angle",
+          "option_4": "Use a flatter punch tip",
+          "correct_answer": 3,
+          "category": "Making shapes from sheet metal",
+          "note": "The extra bend allows for the change in angle when the load is removed.",
+          "source": "https://en.wikipedia.org/wiki/Bending_(metalworking)"
+        },
+        {
+          "id": 220,
+          "question": "What motion gives a spun metal bowl its circular symmetry during forming?",
+          "option_1": "The blank slides in a straight line",
+          "option_2": "The blank rocks sideways",
+          "option_3": "The blank rotates around its axis",
+          "option_4": "The die moves vertically",
+          "correct_answer": 3,
+          "category": "Making shapes from sheet metal",
+          "note": "A tool forms the rotating blank around a mandrel.",
+          "source": "https://en.wikipedia.org/wiki/Metal_spinning"
+        },
+        {
+          "id": 221,
+          "question": "What provides the forming pressure in hydroforming a metal tube?",
+          "option_1": "Pressurized liquid",
+          "option_2": "A spinning steel roller",
+          "option_3": "An expanding powder",
+          "option_4": "A heated rubber block",
+          "correct_answer": 1,
+          "category": "Making shapes from sheet metal",
+          "note": "Fluid pressure pushes the tube outward against the die.",
+          "source": "https://en.wikipedia.org/wiki/Hydroforming"
+        },
+        {
+          "id": 222,
+          "question": "What happens to a long strip during roll forming?",
+          "option_1": "It is rolled back into a round wire",
+          "option_2": "Successive rolls bend it in stages",
+          "option_3": "It melts between heated rollers",
+          "option_4": "A single roller punches it into disks",
+          "correct_answer": 2,
+          "category": "Making shapes from sheet metal",
+          "note": "Several stands of rolls gradually bring the strip to its final cross-section.",
+          "source": "https://en.wikipedia.org/wiki/Roll_forming"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "questions": [
+        {
+          "id": 223,
+          "question": "What does metallography examine in a polished metal sample?",
+          "option_1": "Its bulk weight",
+          "option_2": "Its market value",
+          "option_3": "Its physical structure",
+          "option_4": "Its electrical power use",
+          "correct_answer": 3,
+          "category": "Reading structures under the microscope",
+          "note": "Metallography is the study of the physical structure and components of metals.",
+          "source": "https://en.wikipedia.org/wiki/Metallography"
+        },
+        {
+          "id": 224,
+          "question": "Nital, used to reveal the microstructure of carbon steel, mixes nitric acid with what kind of solvent?",
+          "option_1": "Paraffin",
+          "option_2": "Alcohol",
+          "option_3": "Kerosene",
+          "option_4": "Silicone oil",
+          "correct_answer": 2,
+          "category": "Reading structures under the microscope",
+          "note": "Nital is a solution of nitric acid in alcohol.",
+          "source": "https://en.wikipedia.org/wiki/Nital"
+        },
+        {
+          "id": 225,
+          "question": "What does a scanning electron microscope sweep across a sample to build its image?",
+          "option_1": "A focused electron beam",
+          "option_2": "A pulse of ultrasound",
+          "option_3": "A thin stream of argon",
+          "option_4": "A beam of visible light",
+          "correct_answer": 1,
+          "category": "Reading structures under the microscope",
+          "note": "Signals made by the interaction between the beam and the sample form the image.",
+          "source": "https://en.wikipedia.org/wiki/Scanning_electron_microscope"
+        },
+        {
+          "id": 226,
+          "question": "In EDS, what signal identifies the elements present in a sample?",
+          "option_1": "Their audible vibrations",
+          "option_2": "Their response to a static load",
+          "option_3": "Their characteristic X-rays",
+          "option_4": "Their boiling temperatures",
+          "correct_answer": 3,
+          "category": "Reading structures under the microscope",
+          "note": "The energies of emitted X-rays are characteristic of the elements that emitted them.",
+          "source": "https://en.wikipedia.org/wiki/Energy-dispersive_X-ray_spectroscopy"
+        },
+        {
+          "id": 227,
+          "question": "What can EBSD map across the grains in a polished metal?",
+          "option_1": "Electrical contact resistance",
+          "option_2": "Orientations of the crystals",
+          "option_3": "Local boiling points",
+          "option_4": "Molten metal flow rates",
+          "correct_answer": 2,
+          "category": "Reading structures under the microscope",
+          "note": "Backscattered electrons produce diffraction patterns that reveal crystal orientation.",
+          "source": "https://en.wikipedia.org/wiki/Electron_backscatter_diffraction"
+        },
+        {
+          "id": 228,
+          "question": "What geometric feature of a crystal can be calculated from its diffraction angles using Bragg's law?",
+          "option_1": "Shape of the sample holder",
+          "option_2": "Overall thickness of the specimen",
+          "option_3": "Depth of surface scratches",
+          "option_4": "Spacing between lattice planes",
+          "correct_answer": 4,
+          "category": "Reading structures under the microscope",
+          "note": "Bragg's law relates the angle and wavelength to the spacing between planes.",
+          "source": "https://en.wikipedia.org/wiki/Bragg's_law"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "questions": [
+        {
+          "id": 229,
+          "question": "In gas atomization of molten metal, what does the gas jet break the liquid stream into?",
+          "option_1": "Flat ribbons",
+          "option_2": "Tiny liquid droplets",
+          "option_3": "Long wires",
+          "option_4": "Hollow tubes",
+          "correct_answer": 2,
+          "category": "Making metal powders",
+          "note": "The droplets solidify into powder particles.",
+          "source": "https://en.wikipedia.org/wiki/Powder_metallurgy"
+        },
+        {
+          "id": 230,
+          "question": "In a ball mill, what supplies the impacts that grind the material?",
+          "option_1": "Falling balls",
+          "option_2": "A grinding belt",
+          "option_3": "Air jets",
+          "option_4": "A fixed blade",
+          "correct_answer": 1,
+          "category": "Making metal powders",
+          "note": "The balls drop from near the top of the rotating shell.",
+          "source": "https://en.wikipedia.org/wiki/Ball_mill"
+        },
+        {
+          "id": 231,
+          "question": "Which two opposing actions repeatedly occur in a high-energy mill during mechanical alloying?",
+          "option_1": "Electrolysis and plating",
+          "option_2": "Melting, evaporation and condensation",
+          "option_3": "Casting and extrusion",
+          "option_4": "Cold welding and fracturing",
+          "correct_answer": 4,
+          "category": "Making metal powders",
+          "note": "Powder particles are welded together and broken apart repeatedly.",
+          "source": "https://en.wikipedia.org/wiki/Mechanical_alloying"
+        },
+        {
+          "id": 232,
+          "question": "In one method of separating the gas and the powder after atomization, what kind of separator is used?",
+          "option_1": "A filter press",
+          "option_2": "A magnetic chuck",
+          "option_3": "A cyclone separator",
+          "option_4": "An electrolytic cell",
+          "correct_answer": 3,
+          "category": "Making metal powders",
+          "note": "Gravity can also be used to separate the air and powder streams.",
+          "source": "https://en.wikipedia.org/wiki/Powder_metallurgy"
+        },
+        {
+          "id": 233,
+          "question": "Carbonyl iron powder is made by decomposing which iron compound?",
+          "option_1": "Iron sulfate",
+          "option_2": "Ferric chloride",
+          "option_3": "Iron pentacarbonyl",
+          "option_4": "Ferrous carbonate",
+          "correct_answer": 3,
+          "category": "Making metal powders",
+          "note": "Iron pentacarbonyl decomposes to give very pure iron powder.",
+          "source": "https://en.wikipedia.org/wiki/Carbonyl_iron"
+        },
+        {
+          "id": 234,
+          "question": "For a particle-size distribution given by mass, what does D50 denote?",
+          "option_1": "The largest particle diameter",
+          "option_2": "The mean of the largest sizes",
+          "option_3": "The smallest particle diameter",
+          "option_4": "The diameter at the midpoint by mass",
+          "correct_answer": 4,
+          "category": "Making metal powders",
+          "note": "Half of the particle mass lies below this diameter.",
+          "source": "https://en.wikipedia.org/wiki/Particle-size_distribution"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "questions": [
+        {
+          "id": 235,
+          "question": "What happens to the exposed tail of a solid rivet when it is installed?",
+          "option_1": "It is screwed into a tapped hole",
+          "option_2": "It is cut off flush with the plate",
+          "option_3": "It is pulled back out of the joint",
+          "option_4": "It is upset to form a second head",
+          "correct_answer": 4,
+          "category": "Joints without welding",
+          "note": "Deforming the tail holds the parts between two heads.",
+          "source": "https://en.wikipedia.org/wiki/Rivet"
+        },
+        {
+          "id": 236,
+          "question": "What is done to the two ends of a split pin after inserting it through a hole?",
+          "option_1": "They are threaded together",
+          "option_2": "They are welded to the shaft",
+          "option_3": "They are bent apart",
+          "option_4": "They are cut off at the hole",
+          "correct_answer": 3,
+          "category": "Joints without welding",
+          "note": "Bending the ends keeps the fastener from slipping out.",
+          "source": "https://en.wikipedia.org/wiki/Split_pin"
+        },
+        {
+          "id": 237,
+          "question": "Why is the outer metal part heated before assembling a shrink fit?",
+          "option_1": "Its inner diameter decreases",
+          "option_2": "Its surface hardens",
+          "option_3": "Its inner diameter increases",
+          "option_4": "Its walls become heavier",
+          "correct_answer": 3,
+          "category": "Joints without welding",
+          "note": "On cooling, the outer part contracts to grip the inner part.",
+          "source": "https://en.wikipedia.org/wiki/Interference_fit"
+        },
+        {
+          "id": 238,
+          "question": "What is a locknut designed to resist?",
+          "option_1": "Rusting in moist air",
+          "option_2": "Bending under load",
+          "option_3": "Melting when heated",
+          "option_4": "Loosening from vibration or torque",
+          "correct_answer": 4,
+          "category": "Joints without welding",
+          "note": "A locking feature helps keep the nut from turning loose.",
+          "source": "https://en.wikipedia.org/wiki/Locknut"
+        },
+        {
+          "id": 239,
+          "question": "What is a main purpose of placing a flat washer under a bolt head?",
+          "option_1": "Increase the bolt's tensile strength",
+          "option_2": "Spread the load over a larger area",
+          "option_3": "Seat the bolt against the hole threads",
+          "option_4": "Conduct heat into the bolt",
+          "correct_answer": 2,
+          "category": "Joints without welding",
+          "note": "The washer distributes the load from the threaded fastener.",
+          "source": "https://en.wikipedia.org/wiki/Washer_(hardware)"
+        },
+        {
+          "id": 240,
+          "question": "What does a key fitted between a shaft and a gear chiefly prevent?",
+          "option_1": "Relative rotation",
+          "option_2": "Thermal expansion",
+          "option_3": "Electrical conduction",
+          "option_4": "Axial vibration",
+          "correct_answer": 1,
+          "category": "Joints without welding",
+          "note": "The key engages matching slots so the shaft can drive the gear.",
+          "source": "https://en.wikipedia.org/wiki/Key_(engineering)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "questions": [
+        {
+          "id": 241,
+          "question": "How is a material's specific strength calculated?",
+          "option_1": "Strength divided by density",
+          "option_2": "Hardness divided by volume",
+          "option_3": "Strength divided by thickness",
+          "option_4": "Density over strength",
+          "correct_answer": 1,
+          "category": "Lightweight engineering",
+          "note": "It compares how much strength different materials provide for their weight.",
+          "source": "https://en.wikipedia.org/wiki/Specific_strength"
+        },
+        {
+          "id": 242,
+          "question": "When an I-beam bends about its strong axis, which part takes most of the shear force?",
+          "option_1": "Both flanges together",
+          "option_2": "The central web",
+          "option_3": "The upper flange",
+          "option_4": "The lower flange",
+          "correct_answer": 2,
+          "category": "Lightweight engineering",
+          "note": "The web carries most of the shear while the flanges resist most of the bending moment.",
+          "source": "https://en.wikipedia.org/wiki/I-beam"
+        },
+        {
+          "id": 243,
+          "question": "What occupies most of the volume of a typical metal foam?",
+          "option_1": "Ceramic powder",
+          "option_2": "Solid metal grains",
+          "option_3": "Water-filled tubes",
+          "option_4": "Gas-filled pores",
+          "correct_answer": 4,
+          "category": "Lightweight engineering",
+          "note": "The high proportion of pores makes the foam light.",
+          "source": "https://en.wikipedia.org/wiki/Metal_foam"
+        },
+        {
+          "id": 244,
+          "question": "In a lightweight honeycomb panel, what shape do the core cells often have?",
+          "option_1": "Spheres",
+          "option_2": "Hexagons",
+          "option_3": "Solid cylinders",
+          "option_4": "Cones",
+          "correct_answer": 2,
+          "category": "Lightweight engineering",
+          "note": "A thin-walled hexagonal core gives low weight for its volume.",
+          "source": "https://en.wikipedia.org/wiki/Honeycomb_structure"
+        },
+        {
+          "id": 245,
+          "question": "Why does a thick light core help a sandwich panel resist bending?",
+          "option_1": "It concentrates the load in one face",
+          "option_2": "It makes the faces softer",
+          "option_3": "It keeps the stiff faces far apart",
+          "option_4": "It lets one face slide over the other",
+          "correct_answer": 3,
+          "category": "Lightweight engineering",
+          "note": "Separating the face sheets raises the panel's bending stiffness.",
+          "source": "https://en.wikipedia.org/wiki/Sandwich-structured_composite"
+        },
+        {
+          "id": 246,
+          "question": "What does butting a steel bicycle tube generally do near its ends?",
+          "option_1": "Makes the walls thicker",
+          "option_2": "Closes off the tube ends",
+          "option_3": "Makes the walls thinner",
+          "option_4": "Adds spiral ribs inside",
+          "correct_answer": 1,
+          "category": "Lightweight engineering",
+          "note": "The thicker ends reinforce the joints while the middle can stay light.",
+          "source": "https://en.wikipedia.org/wiki/Bicycle_frame"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "questions": [
+        {
+          "id": 247,
+          "question": "In the four-digit code for a wrought aluminium alloy, which digit identifies the main alloying group?",
+          "option_1": "The first digit",
+          "option_2": "The second digit",
+          "option_3": "The third digit",
+          "option_4": "The fourth digit",
+          "correct_answer": 1,
+          "category": "Aluminium alloy designations",
+          "note": "The last two digits identify individual alloys in most groups.",
+          "source": "https://en.wikipedia.org/wiki/Aluminium_alloy"
+        },
+        {
+          "id": 248,
+          "question": "What are the two principal additions in the 6xxx series of wrought aluminium alloys?",
+          "option_1": "Magnesium and silicon",
+          "option_2": "Manganese and copper",
+          "option_3": "Zinc and chromium",
+          "option_4": "Nickel and molybdenum",
+          "correct_answer": 1,
+          "category": "Aluminium alloy designations",
+          "note": "Magnesium and silicon can combine to form magnesium silicide in these alloys.",
+          "source": "https://en.wikipedia.org/wiki/Aluminium_alloy"
+        },
+        {
+          "id": 249,
+          "question": "What covers the high-strength core of Alclad sheet?",
+          "option_1": "A pure zinc coating",
+          "option_2": "Thin copper sheet",
+          "option_3": "A stainless steel layer",
+          "option_4": "High-purity aluminium",
+          "correct_answer": 4,
+          "category": "Aluminium alloy designations",
+          "note": "The aluminium cladding improves corrosion resistance.",
+          "source": "https://en.wikipedia.org/wiki/Alclad"
+        },
+        {
+          "id": 250,
+          "question": "In a cast aluminium alloy designation, what does the digit after the decimal point indicate?",
+          "option_1": "The year the alloy was registered",
+          "option_2": "How much copper was added",
+          "option_3": "Which temper treatment was used",
+          "option_4": "Cast shape or ingot form",
+          "correct_answer": 4,
+          "category": "Aluminium alloy designations",
+          "note": "The decimal digit distinguishes castings from ingots.",
+          "source": "https://en.wikipedia.org/wiki/Aluminium_alloy"
+        },
+        {
+          "id": 251,
+          "question": "What does T6 mean in an aluminium alloy temper designation?",
+          "option_1": "Cold worked after casting",
+          "option_2": "Solution heat-treated and artificially aged",
+          "option_3": "Annealed, then cooled",
+          "option_4": "As cast, without further processing",
+          "correct_answer": 2,
+          "category": "Aluminium alloy designations",
+          "note": "Artificial ageing is the step that follows solution heat treatment in T6.",
+          "source": "https://en.wikipedia.org/wiki/Aluminium_alloy"
+        },
+        {
+          "id": 252,
+          "question": "Which letter marks an aluminium alloy temper in the annealed condition?",
+          "option_1": "F",
+          "option_2": "H",
+          "option_3": "O",
+          "option_4": "T",
+          "correct_answer": 3,
+          "category": "Aluminium alloy designations",
+          "note": "The O designation is the letter O, not the number zero.",
+          "source": "https://en.wikipedia.org/wiki/Aluminium_alloy"
+        }
+      ]
     }
   ]
 }
