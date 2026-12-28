@@ -3233,6 +3233,545 @@
           "source": "https://en.wikipedia.org/wiki/Aluminium_alloy"
         }
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "questions": [
+        {
+          "id": 253,
+          "question": "Bell metal, used for casting church bells, is a form of which alloy?",
+          "option_1": "Cast iron with added silicon",
+          "option_2": "Brass with extra zinc",
+          "option_3": "Bronze with a high tin content",
+          "option_4": "Lead hardened with antimony",
+          "correct_answer": 3,
+          "category": "Bells, organ pipes and statues",
+          "note": "Traditional bell metal is a tin-rich bronze, often around four parts copper to one part tin.",
+          "source": "https://en.wikipedia.org/wiki/Bell_metal"
+        },
+        {
+          "id": 254,
+          "question": "The Caribbean steelpan was traditionally made from what metal object?",
+          "option_1": "A car wheel hub",
+          "option_2": "An oil drum",
+          "option_3": "A cooking cauldron",
+          "option_4": "A water boiler",
+          "correct_answer": 2,
+          "category": "Bells, organ pipes and statues",
+          "note": "Makers hammer the end of the drum into a set of tuned notes.",
+          "source": "https://en.wikipedia.org/wiki/Steelpan"
+        },
+        {
+          "id": 255,
+          "question": "The metal in many pipe organ pipes is mainly a mixture of tin and which other metal?",
+          "option_1": "Iron",
+          "option_2": "Nickel",
+          "option_3": "Magnesium",
+          "option_4": "Lead",
+          "correct_answer": 4,
+          "category": "Bells, organ pipes and statues",
+          "note": "Organ builders vary the proportions of tin and lead to shape the pipes' sound.",
+          "source": "https://en.wikipedia.org/wiki/Organ_pipe"
+        },
+        {
+          "id": 256,
+          "question": "The outer skin of the Statue of Liberty is made of which metal?",
+          "option_1": "Aluminium",
+          "option_2": "Bronze",
+          "option_3": "Copper",
+          "option_4": "Zinc",
+          "correct_answer": 3,
+          "category": "Bells, organ pipes and statues",
+          "note": "Thin copper sheets cover an inner iron-based framework.",
+          "source": "https://en.wikipedia.org/wiki/Statue_of_Liberty"
+        },
+        {
+          "id": 257,
+          "question": "In repoussé work, how is a raised design mainly formed on a metal sheet?",
+          "option_1": "By pouring metal into a mold",
+          "option_2": "By etching the front with acid",
+          "option_3": "By soldering wires onto the face",
+          "option_4": "By hammering from the reverse side",
+          "correct_answer": 4,
+          "category": "Bells, organ pipes and statues",
+          "note": "Chasing from the front is often used afterwards to sharpen the detail.",
+          "source": "https://en.wikipedia.org/wiki/Repouss%C3%A9_and_chasing"
+        },
+        {
+          "id": 258,
+          "question": "In traditional fire-gilding, gold was applied dissolved in which metal, later driven off by heat?",
+          "option_1": "Mercury",
+          "option_2": "Zinc",
+          "option_3": "Antimony",
+          "option_4": "Tin",
+          "correct_answer": 1,
+          "category": "Bells, organ pipes and statues",
+          "note": "Heating the amalgam evaporated the mercury and left a gold layer behind.",
+          "source": "https://en.wikipedia.org/wiki/Gilding"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "questions": [
+        {
+          "id": 259,
+          "question": "The Iron Bridge in Shropshire, England, completed in the late 18th century, was built of what?",
+          "option_1": "Bronze",
+          "option_2": "Mild steel",
+          "option_3": "Wrought iron",
+          "option_4": "Cast iron",
+          "correct_answer": 4,
+          "category": "Famous structures in metal",
+          "note": "It was the first major bridge in the world to be made of cast iron.",
+          "source": "https://en.wikipedia.org/wiki/The_Iron_Bridge"
+        },
+        {
+          "id": 260,
+          "question": "What material is the structure of the Eiffel Tower made of?",
+          "option_1": "Stainless steel",
+          "option_2": "Puddled wrought iron",
+          "option_3": "Grey cast iron",
+          "option_4": "Structural aluminium",
+          "correct_answer": 2,
+          "category": "Famous structures in metal",
+          "note": "The tower used puddle iron, a form of wrought iron.",
+          "source": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+        },
+        {
+          "id": 261,
+          "question": "The Atomium in Brussels depicts a unit cell of which metal's crystal?",
+          "option_1": "Aluminium",
+          "option_2": "Copper",
+          "option_3": "Iron",
+          "option_4": "Gold",
+          "correct_answer": 3,
+          "category": "Famous structures in metal",
+          "note": "Its nine spheres represent a body-centred cubic iron unit cell.",
+          "source": "https://en.wikipedia.org/wiki/Atomium"
+        },
+        {
+          "id": 262,
+          "question": "What metal cladding gives the crown of New York's Chrysler Building its shine?",
+          "option_1": "Stainless steel",
+          "option_2": "Chrome-plated brass",
+          "option_3": "Polished aluminium",
+          "option_4": "Sheet zinc",
+          "correct_answer": 1,
+          "category": "Famous structures in metal",
+          "note": "The crown was clad in an austenitic stainless steel.",
+          "source": "https://en.wikipedia.org/wiki/Chrysler_Building"
+        },
+        {
+          "id": 263,
+          "question": "The Angel of the North sculpture near Gateshead gets its rusty colour from which material?",
+          "option_1": "Oxidized brass",
+          "option_2": "Weathering steel",
+          "option_3": "Patinated bronze",
+          "option_4": "Painted aluminium",
+          "correct_answer": 2,
+          "category": "Famous structures in metal",
+          "note": "The sculpture is made of COR-TEN, a weathering steel that gives it an oxidised colour.",
+          "source": "https://en.wikipedia.org/wiki/Angel_of_the_North"
+        },
+        {
+          "id": 264,
+          "question": "Which metal forms the shimmering thin cladding panels of the Guggenheim Museum Bilbao?",
+          "option_1": "Titanium",
+          "option_2": "Zinc",
+          "option_3": "Stainless steel",
+          "option_4": "Aluminium",
+          "correct_answer": 1,
+          "category": "Famous structures in metal",
+          "note": "The curved exterior combines titanium with glass and limestone.",
+          "source": "https://en.wikipedia.org/wiki/Guggenheim_Museum_Bilbao"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "questions": [
+        {
+          "id": 265,
+          "question": "Young's modulus of a metal is a measure of its what?",
+          "option_1": "Toughness",
+          "option_2": "Hardness",
+          "option_3": "Melting range",
+          "option_4": "Stiffness",
+          "correct_answer": 4,
+          "category": "Stretching and stiffness",
+          "note": "It relates stress to strain while the material behaves elastically.",
+          "source": "https://en.wikipedia.org/wiki/Young's_modulus"
+        },
+        {
+          "id": 266,
+          "question": "What does Poisson's ratio compare when a metal bar is pulled?",
+          "option_1": "Applied stress to elastic strain",
+          "option_2": "Final length to original length",
+          "option_3": "Sideways strain to lengthwise strain",
+          "option_4": "Yield strength to tensile strength",
+          "correct_answer": 3,
+          "category": "Stretching and stiffness",
+          "note": "Most metals get slightly thinner as they are stretched.",
+          "source": "https://en.wikipedia.org/wiki/Poisson's_ratio"
+        },
+        {
+          "id": 267,
+          "question": "Proof stress for a metal with no sharp yield point is often set at what plastic strain offset?",
+          "option_1": "0.2 percent",
+          "option_2": "2 percent",
+          "option_3": "5 percent",
+          "option_4": "10 percent",
+          "correct_answer": 1,
+          "category": "Stretching and stiffness",
+          "note": "The offset method is used when there is no clear point where yielding starts.",
+          "source": "https://en.wikipedia.org/wiki/Yield_(engineering)"
+        },
+        {
+          "id": 268,
+          "question": "In a tensile test, what is the local narrowing of a ductile specimen called?",
+          "option_1": "Buckling",
+          "option_2": "Necking",
+          "option_3": "Barreling",
+          "option_4": "Spalling",
+          "correct_answer": 2,
+          "category": "Stretching and stiffness",
+          "note": "Deformation concentrates in the narrowed region before fracture.",
+          "source": "https://en.wikipedia.org/wiki/Necking_(engineering)"
+        },
+        {
+          "id": 269,
+          "question": "What does the area under a stress-strain curve up to fracture indicate?",
+          "option_1": "Density",
+          "option_2": "Stiffness",
+          "option_3": "Hardness",
+          "option_4": "Toughness",
+          "correct_answer": 4,
+          "category": "Stretching and stiffness",
+          "note": "It is the energy a unit volume absorbs before breaking.",
+          "source": "https://en.wikipedia.org/wiki/Toughness"
+        },
+        {
+          "id": 270,
+          "question": "What is the Bauschinger effect in a metal that has first been stretched plastically?",
+          "option_1": "It yields sooner in compression",
+          "option_2": "It becomes magnetic on unloading",
+          "option_3": "It regains its original grain size",
+          "option_4": "It loses all of its elastic stiffness",
+          "correct_answer": 1,
+          "category": "Stretching and stiffness",
+          "note": "Cold working a metal in tension lowers its initial yield strength in compression.",
+          "source": "https://en.wikipedia.org/wiki/Bauschinger_effect"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "questions": [
+        {
+          "id": 271,
+          "question": "Under Fick's first law, what drives the diffusion flux?",
+          "option_1": "The surface hardness",
+          "option_2": "The concentration gradient",
+          "option_3": "The total volume of the sample",
+          "option_4": "The electrical resistance",
+          "correct_answer": 2,
+          "category": "How atoms move in metals",
+          "note": "Atoms show a net movement from higher to lower concentration.",
+          "source": "https://en.wikipedia.org/wiki/Fick's_laws_of_diffusion"
+        },
+        {
+          "id": 272,
+          "question": "The Kirkendall effect showed that in a diffusion couple, two metals can do what?",
+          "option_1": "Exchange their crystal symmetry",
+          "option_2": "Melt below room temperature",
+          "option_3": "Stop mixing above a set pressure",
+          "option_4": "Diffuse at different rates",
+          "correct_answer": 4,
+          "category": "How atoms move in metals",
+          "note": "The interface between them appears to move.",
+          "source": "https://en.wikipedia.org/wiki/Kirkendall_effect"
+        },
+        {
+          "id": 273,
+          "question": "As temperature rises, how does the diffusion coefficient in a solid metal typically change?",
+          "option_1": "It falls in direct proportion",
+          "option_2": "It stays exactly constant",
+          "option_3": "It rises at an exponential rate",
+          "option_4": "It drops to zero",
+          "correct_answer": 3,
+          "category": "How atoms move in metals",
+          "note": "In solids it generally follows an Arrhenius-type temperature dependence.",
+          "source": "https://en.wikipedia.org/wiki/Mass_diffusivity"
+        },
+        {
+          "id": 274,
+          "question": "Compared with diffusion through the crystal lattice, diffusion along grain boundaries is usually what?",
+          "option_1": "Faster",
+          "option_2": "Impossible",
+          "option_3": "Slower",
+          "option_4": "Identical",
+          "correct_answer": 1,
+          "category": "How atoms move in metals",
+          "note": "Grain boundary diffusion can dominate the overall rate at lower temperatures.",
+          "source": "https://en.wikipedia.org/wiki/Grain_boundary_diffusion_coefficient"
+        },
+        {
+          "id": 275,
+          "question": "During Ostwald ripening of precipitates, what happens?",
+          "option_1": "Small particles multiply as large ones melt",
+          "option_2": "All particles shrink to one fixed size",
+          "option_3": "Big particles grow as small ones vanish",
+          "option_4": "The particles turn into gas-filled pores",
+          "correct_answer": 3,
+          "category": "How atoms move in metals",
+          "note": "Material from the dissolving small particles redeposits on the larger ones.",
+          "source": "https://en.wikipedia.org/wiki/Ostwald_ripening"
+        },
+        {
+          "id": 276,
+          "question": "Which creep mechanism is named for atoms diffusing through the grain interiors?",
+          "option_1": "Harper-Dorn creep",
+          "option_2": "Nabarro-Herring creep",
+          "option_3": "Coble creep",
+          "option_4": "Dislocation climb-glide creep",
+          "correct_answer": 2,
+          "category": "How atoms move in metals",
+          "note": "Coble creep, by contrast, runs along grain boundaries.",
+          "source": "https://en.wikipedia.org/wiki/Creep_(deformation)"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "questions": [
+        {
+          "id": 277,
+          "question": "Which machining variable is linked with tool life in the basic tool life expectancy equation?",
+          "option_1": "Bed weight",
+          "option_2": "Colour of the chips",
+          "option_3": "Part length",
+          "option_4": "Cutting speed",
+          "correct_answer": 4,
+          "category": "Machining metals",
+          "note": "The equation is used to estimate how long a tool will last at a given speed.",
+          "source": "https://en.wikipedia.org/wiki/Tool_wear"
+        },
+        {
+          "id": 278,
+          "question": "What kind of tool does broaching use to remove material?",
+          "option_1": "A high-pressure water jet",
+          "option_2": "A bonded abrasive wheel",
+          "option_3": "A bare copper electrode",
+          "option_4": "A tool with many teeth",
+          "correct_answer": 4,
+          "category": "Machining metals",
+          "note": "The rise per tooth sets how much material each tooth removes.",
+          "source": "https://en.wikipedia.org/wiki/Broaching_(metalworking)"
+        },
+        {
+          "id": 279,
+          "question": "What removes material in electrical discharge machining?",
+          "option_1": "Repeated electric sparks",
+          "option_2": "A focused beam of light",
+          "option_3": "Fine abrasive slurry",
+          "option_4": "A rotating carbide drill",
+          "correct_answer": 1,
+          "category": "Machining metals",
+          "note": "The tool and workpiece are separated by a dielectric fluid.",
+          "source": "https://en.wikipedia.org/wiki/Electrical_discharge_machining"
+        },
+        {
+          "id": 280,
+          "question": "In machining, what is a built-up edge?",
+          "option_1": "A raised burr left around a drilled hole",
+          "option_2": "Work material stuck to the tool edge",
+          "option_3": "A hard coating applied to a new cutter",
+          "option_4": "A thick rim cast onto the blank",
+          "correct_answer": 2,
+          "category": "Machining metals",
+          "note": "It can change the tool's effective shape and roughen the finish.",
+          "source": "https://en.wikipedia.org/wiki/Built-up_edge"
+        },
+        {
+          "id": 281,
+          "question": "Which finishing process uses abrasive stones to refine the bore of an engine cylinder?",
+          "option_1": "Reaming",
+          "option_2": "Knurling",
+          "option_3": "Honing",
+          "option_4": "Tapping",
+          "correct_answer": 3,
+          "category": "Machining metals",
+          "note": "Honing leaves a crosshatch pattern that helps hold oil.",
+          "source": "https://en.wikipedia.org/wiki/Honing_(metalworking)"
+        },
+        {
+          "id": 282,
+          "question": "What does knurling put on the surface of a metal handle?",
+          "option_1": "A thin layer of soft rubber",
+          "option_2": "A mirror-smooth polish",
+          "option_3": "A patterned texture for grip",
+          "option_4": "A protective oxide film",
+          "correct_answer": 3,
+          "category": "Machining metals",
+          "note": "A pattern of straight, angled or crossed lines is rolled into the surface.",
+          "source": "https://en.wikipedia.org/wiki/Knurling"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "questions": [
+        {
+          "id": 283,
+          "question": "Tin pest occurs when white tin changes into what at low temperatures?",
+          "option_1": "Grey tin",
+          "option_2": "Tin oxide",
+          "option_3": "Liquid tin",
+          "option_4": "Tin chloride",
+          "correct_answer": 1,
+          "category": "Curious metal behaviour",
+          "note": "The change to the grey form makes objects crumble.",
+          "source": "https://en.wikipedia.org/wiki/Tin_pest"
+        },
+        {
+          "id": 284,
+          "question": "What are tin whiskers that can trouble electronic circuits?",
+          "option_1": "Fine hair-like metal growths",
+          "option_2": "Thin cracks in the circuit board",
+          "option_3": "Loose strands of copper wire",
+          "option_4": "Fibres of burnt insulation",
+          "correct_answer": 1,
+          "category": "Curious metal behaviour",
+          "note": "They can bridge conductors and cause short circuits.",
+          "source": "https://en.wikipedia.org/wiki/Whisker_(metallurgy)"
+        },
+        {
+          "id": 285,
+          "question": "Which element's absorption can make high-strength steel crack in a brittle way?",
+          "option_1": "Neon",
+          "option_2": "Helium",
+          "option_3": "Argon",
+          "option_4": "Hydrogen",
+          "correct_answer": 4,
+          "category": "Curious metal behaviour",
+          "note": "Electroplating and welding can introduce it into steel.",
+          "source": "https://en.wikipedia.org/wiki/Hydrogen_embrittlement"
+        },
+        {
+          "id": 286,
+          "question": "The crackling 'tin cry' heard when a bar of tin is bent is caused by what?",
+          "option_1": "Escaping pockets of gas",
+          "option_2": "Melting at the bend",
+          "option_3": "Twinning of its crystals",
+          "option_4": "Cracking of an oxide skin",
+          "correct_answer": 3,
+          "category": "Curious metal behaviour",
+          "note": "Indium makes a similar sound.",
+          "source": "https://en.wikipedia.org/wiki/Tin_cry"
+        },
+        {
+          "id": 287,
+          "question": "What is unusual about a superplastic alloy under the right conditions?",
+          "option_1": "It conducts electricity with no resistance",
+          "option_2": "It can stretch to several times its length",
+          "option_3": "It returns to shape after bending",
+          "option_4": "It gets stronger as it is heated",
+          "correct_answer": 2,
+          "category": "Curious metal behaviour",
+          "note": "The elongation can reach several times the original length.",
+          "source": "https://en.wikipedia.org/wiki/Superplasticity"
+        },
+        {
+          "id": 288,
+          "question": "Which liquid metal readily seeps into the grain boundaries of aluminium and causes severe loss of strength?",
+          "option_1": "Gold",
+          "option_2": "Copper",
+          "option_3": "Nickel",
+          "option_4": "Gallium",
+          "correct_answer": 4,
+          "category": "Curious metal behaviour",
+          "note": "This is an example of liquid metal embrittlement.",
+          "source": "https://en.wikipedia.org/wiki/Gallium"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "questions": [
+        {
+          "id": 289,
+          "question": "In a flame test, which metal gives a strong yellow colour?",
+          "option_1": "Potassium",
+          "option_2": "Copper",
+          "option_3": "Sodium",
+          "option_4": "Strontium",
+          "correct_answer": 3,
+          "category": "Metals that burn and glow",
+          "note": "Sodium's yellow tends to swamp the colours of other elements.",
+          "source": "https://en.wikipedia.org/wiki/Flame_test"
+        },
+        {
+          "id": 290,
+          "question": "Which metal's compounds give many fireworks and flares their red colour?",
+          "option_1": "Strontium",
+          "option_2": "Sodium",
+          "option_3": "Copper",
+          "option_4": "Magnesium",
+          "correct_answer": 1,
+          "category": "Metals that burn and glow",
+          "note": "Strontium salts are widely used in pyrotechnics.",
+          "source": "https://en.wikipedia.org/wiki/Strontium"
+        },
+        {
+          "id": 291,
+          "question": "Classic thermite reacts iron oxide with which metal powder?",
+          "option_1": "Copper",
+          "option_2": "Zinc",
+          "option_3": "Nickel",
+          "option_4": "Aluminium",
+          "correct_answer": 4,
+          "category": "Metals that burn and glow",
+          "note": "The intense reaction has been used to weld railway rails.",
+          "source": "https://en.wikipedia.org/wiki/Thermite"
+        },
+        {
+          "id": 292,
+          "question": "What kind of light does magnesium ribbon give when it burns?",
+          "option_1": "A brilliant white",
+          "option_2": "A deep violet",
+          "option_3": "A dim red",
+          "option_4": "A pale bluish green",
+          "correct_answer": 1,
+          "category": "Metals that burn and glow",
+          "note": "This property led to its use in flares and early flash photography.",
+          "source": "https://en.wikipedia.org/wiki/Magnesium"
+        },
+        {
+          "id": 293,
+          "question": "What does it mean for a finely divided metal to be pyrophoric?",
+          "option_1": "It can only burn under water",
+          "option_2": "It can ignite spontaneously in air",
+          "option_3": "It melts when exposed to sunlight",
+          "option_4": "It gives off no heat when oxidized",
+          "correct_answer": 2,
+          "category": "Metals that burn and glow",
+          "note": "Small metal particles can be especially prone to igniting.",
+          "source": "https://en.wikipedia.org/wiki/Pyrophoricity"
+        },
+        {
+          "id": 294,
+          "question": "The spark-producing 'flint' in most modern lighters is made of what?",
+          "option_1": "Natural quartz",
+          "option_2": "Ferrocerium",
+          "option_3": "Tungsten carbide",
+          "option_4": "Sintered graphite",
+          "correct_answer": 2,
+          "category": "Metals that burn and glow",
+          "note": "Despite the nickname, it is a synthetic alloy and not natural flint.",
+          "source": "https://en.wikipedia.org/wiki/Ferrocerium"
+        }
+      ]
     }
   ]
 }
